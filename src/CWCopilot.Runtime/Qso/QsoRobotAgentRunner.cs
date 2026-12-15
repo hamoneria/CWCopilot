@@ -258,6 +258,7 @@ public sealed class QsoRobotAgentRunner(
 
                 receiveMonitoringConfirmed = false;
                 _sessionControl.HandoffToken.ThrowIfCancellationRequested();
+                sessionTimeout.Token.ThrowIfCancellationRequested();
                 SendCwResponse sent = await agent.SendQsoRobotCwAsync(
                         leaseToken,
                         new SendCwRequest(
@@ -502,6 +503,8 @@ public sealed class QsoRobotAgentRunner(
 
                     Task completed = await Task.WhenAny(waiters).ConfigureAwait(false);
                     _sessionControl.HandoffToken.ThrowIfCancellationRequested();
+                    // При отмене сеанса WhenAny может первым вернуть отменённый таймер CQ.
+                    sessionTimeout.Token.ThrowIfCancellationRequested();
                     if (!softStopObserved &&
                         completed == _sessionControl.StopAfterCurrentQsoRequestedTask)
                     {

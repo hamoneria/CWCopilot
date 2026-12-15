@@ -1078,6 +1078,41 @@ public sealed class AgentCliCommandTests
         Assert.True(client.LeaseWasReleased);
     }
 
+    [Theory]
+    [InlineData(false, false)]
+    [InlineData(true, false)]
+    [InlineData(false, true)]
+    [InlineData(true, true)]
+    public async Task CancellingCqDuringWaitOrArmingNeverSends(bool ai, bool cancelOnArm)
+    {
+        using CancellationTokenSource cancellation = new();
+        FakeAgentClient client = new()
+        {
+            RobotScenarioEvents = [],
+            HoldEventStreamOpen = true,
+            RobotArmed = cancelOnArm ? cancellation.Cancel : null
+        };
+        FixedTimeProvider clock = new(DateTimeOffset.UnixEpoch);
+        int listenSeconds = cancelOnArm ? 0 : 60;
+        Task run = ai
+            ? new AiRobotAgentRunner(client, new OfflineDeterministicAiProvider(), new(), clock)
+                .RunAsync(new(14_060_000, InitiateCq: true, ListenBeforeTransmitSeconds: listenSeconds), cancellation.Token)
+            : new QsoRobotAgentRunner(client, clock)
+                .RunAsync(new(14_060_000, InitiateCq: true, ListenBeforeTransmitSeconds: listenSeconds), cancellation.Token);
+
+        if (!cancelOnArm)
+        {
+            Assert.True(client.AudioMonitoring);
+            cancellation.Cancel();
+        }
+
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() => run.WaitAsync(TimeSpan.FromSeconds(10)));
+        Assert.Equal(0, client.RobotSendCalls);
+        Assert.Equal(cancelOnArm, client.RobotWasArmed);
+        Assert.True(client.StopWasCalled);
+        Assert.True(client.LeaseWasReleased);
+    }
+
     [Fact]
     public async Task CqPatrolSessionTimeoutKeepsConfirmedPassiveReceiveActive()
     {
@@ -1105,6 +1140,8 @@ public sealed class AgentCliCommandTests
                 ListenBetweenCqCyclesSeconds: 5));
 
         Assert.Equal("session_timeout", result.Outcome);
+        Assert.Equal(0, client.RobotSendCalls);
+        Assert.False(client.RobotWasArmed);
         Assert.False(client.StopWasCalled);
         Assert.True(client.RadioConnected);
         Assert.True(client.AudioMonitoring);
@@ -1786,6 +1823,7 @@ public sealed class AgentCliCommandTests
         public bool DisconnectAfterRobotTransmission { get; init; }
         public bool FailRobotRestore { get; init; }
         public bool RevokeLeaseAfterRobotTransmission { get; init; }
+        public Action? RobotArmed { get; init; }
         public Action? RobotTransmissionCompleted { get; init; }
         public int AudioStartCalls { get; private set; }
 
@@ -1937,6 +1975,7 @@ public sealed class AgentCliCommandTests
         {
             RobotWasArmed = true;
             LastArmRequest = request;
+            RobotArmed?.Invoke();
             return Task.FromResult(CreateRobotArmStatus());
         }
 
