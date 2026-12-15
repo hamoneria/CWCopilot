@@ -1,0 +1,3033 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms</value>
+  </resheader>
+  <data name="TakeControl">
+    <value>Steuerung übernehmen</value>
+  </data>
+  <data name="ReleaseControl">
+    <value>Freigeben</value>
+  </data>
+  <data name="Logbook">
+    <value>Logbuch</value>
+  </data>
+  <data name="Settings">
+    <value>Einstellungen</value>
+  </data>
+  <data name="Refresh">
+    <value>Aktualisieren</value>
+  </data>
+  <data name="Station">
+    <value>Station</value>
+  </data>
+  <data name="Connection">
+    <value>Verbindung</value>
+  </data>
+  <data name="Send">
+    <value>Senden</value>
+  </data>
+  <data name="CallCq">
+    <value>CQ vorbereiten</value>
+  </data>
+  <data name="StopAndRestore">
+    <value>Stoppen und wiederherstellen</value>
+  </data>
+  <data name="ResetQso">
+    <value>QSO zurücksetzen</value>
+  </data>
+  <data name="StartQsoRobot">
+    <value>QSO-ROBOT STARTEN</value>
+  </data>
+  <data name="StartAiRobot">
+    <value>AI-ROBOT STARTEN</value>
+  </data>
+  <data name="RadioAndReceive">
+    <value>Funkgerät und Empfang</value>
+  </data>
+  <data name="UsbAudio">
+    <value>USB-Audio</value>
+  </data>
+  <data name="AutomaticTransmission">
+    <value>Automatisches Senden</value>
+  </data>
+  <data name="CwTraffic">
+    <value>CW-Verkehr</value>
+  </data>
+  <data name="Timeline">
+    <value>Zeitverlauf</value>
+  </data>
+  <data name="CwTransmission">
+    <value>CW-Sendung</value>
+  </data>
+  <data name="QsoControl">
+    <value>QSO-Steuerung</value>
+  </data>
+  <data name="OperatingMode">
+    <value>Betriebsart</value>
+  </data>
+  <data name="Band">
+    <value>Band</value>
+  </data>
+  <data name="FrequencyHz">
+    <value>Frequenz, Hz</value>
+  </data>
+  <data name="Mode">
+    <value>Modus</value>
+  </data>
+  <data name="Correspondent">
+    <value>Gegenstation</value>
+  </data>
+  <data name="Callsign">
+    <value>Rufzeichen</value>
+  </data>
+  <data name="Equipment">
+    <value>Ausrüstung</value>
+  </data>
+  <data name="QsoRobotParameters">
+    <value>QSO-Robot-Parameter</value>
+  </data>
+  <data name="AiRobotParameters">
+    <value>AI-Robot-Parameter</value>
+  </data>
+  <data name="Cancel">
+    <value>Abbrechen</value>
+  </data>
+  <data name="Save">
+    <value>Speichern</value>
+  </data>
+  <data name="Operator">
+    <value>Operator</value>
+  </data>
+  <data name="LocalSettings">
+    <value>Einstellungen</value>
+  </data>
+  <data name="AgentEquipment">
+    <value>Funkgerät und Audio der Station</value>
+  </data>
+  <data name="CwStyle">
+    <value>CW-Gabestil</value>
+  </data>
+  <data name="Speed">
+    <value>Tempo</value>
+  </data>
+  <data name="HumanKeying">
+    <value>Handtaste simulieren</value>
+  </data>
+  <data name="Provider">
+    <value>Anbieter</value>
+  </data>
+  <data name="TestApi">
+    <value>API testen</value>
+  </data>
+  <data name="OfflineTest">
+    <value>Offline-Test</value>
+  </data>
+  <data name="PrivateQsoLog">
+    <value>Privates QSO-Logbuch</value>
+  </data>
+  <data name="CopyText">
+    <value>Text kopieren</value>
+  </data>
+  <data name="PrepareReply">
+    <value>Antwort vorbereiten / QSO starten</value>
+  </data>
+  <data name="HowAiWorks">
+    <value>Funktionsweise des AI-Modus</value>
+  </data>
+  <data name="ParameterHelp">
+    <value>Parameterhilfe</value>
+  </data>
+  <data name="Simulator">
+    <value>SIMULATOR</value>
+  </data>
+  <data name="LogbookWindowTitle">
+    <value>QSO-Logbuch — CWCopilot</value>
+  </data>
+  <data name="SettingsWindowTitle">
+    <value>CWCopilot-Einstellungen</value>
+  </data>
+  <data name="NotificationsWindowTitle">
+    <value>CWCopilot-Benachrichtigungen</value>
+  </data>
+  <data name="ConnectionWindowTitle">
+    <value>CWCopilot-Verbindung</value>
+  </data>
+  <data name="StationsWindowTitle">
+    <value>CWCopilot-Stationen</value>
+  </data>
+  <data name="TrafficDescription">
+    <value>Empfangene und gesendete Nachrichten; neueste zuerst · Rechtsklick für Aktionen</value>
+  </data>
+  <data name="AutomationScenario">
+    <value>AUTOMATIKABLAUF</value>
+  </data>
+  <data name="Strategy">
+    <value>STRATEGIE</value>
+  </data>
+  <data name="CqPerSeries">
+    <value>CQ/SERIE</value>
+  </data>
+  <data name="QuietSeconds">
+    <value>RUHE, S</value>
+  </data>
+  <data name="ReplySeconds">
+    <value>ANTWORT, S</value>
+  </data>
+  <data name="BetweenSeconds">
+    <value>DAZWISCHEN, S</value>
+  </data>
+  <data name="SessionSeconds">
+    <value>SITZUNG, S</value>
+  </data>
+  <data name="OptionalCorrespondent">
+    <value>GEGENSTATION (OPTIONAL)</value>
+  </data>
+  <data name="MaximumReplies">
+    <value>MAX. ANTWORTEN</value>
+  </data>
+  <data name="CwStyleSettingsHint">
+    <value>CW-STIL · in Einstellungen ändern</value>
+  </data>
+  <data name="Phase">
+    <value>Phase</value>
+  </data>
+  <data name="InterfaceLanguage">
+    <value>Oberflächensprache</value>
+  </data>
+  <data name="LanguageRestartHint">
+    <value>Beim Speichern einer neuen Sprache wird Desktop automatisch neu gestartet.</value>
+  </data>
+  <data name="NotificationsButton">
+    <value>Benachrichtigungen…</value>
+  </data>
+  <data name="City">
+    <value>Stadt</value>
+  </data>
+  <data name="Name">
+    <value>Name</value>
+  </data>
+  <data name="Country">
+    <value>Land</value>
+  </data>
+  <data name="ApiBaseUrl">
+    <value>API-Basis-URL</value>
+  </data>
+  <data name="ApiKey">
+    <value>Ihr API-Schlüssel / Autorisierungsschlüssel</value>
+  </data>
+  <data name="HistoryTurns">
+    <value>Verlauf, Nachrichten (1–20)</value>
+  </data>
+  <data name="ModelUri">
+    <value>Modell / vollständige Modell-URI</value>
+  </data>
+  <data name="RecentDiagnostics">
+    <value>Letzte Diagnosedateien</value>
+  </data>
+  <data name="AiDisclosure">
+    <value>Für den Anbieter freigegebene Daten</value>
+  </data>
+  <data name="CatPort">
+    <value>CAT-Anschluss am Stationsserver</value>
+  </data>
+  <data name="UsbAudioInput">
+    <value>Audioeingang am Stationsserver</value>
+  </data>
+  <data name="TxBandsAndPower">
+    <value>TX-Bänder und maximale Leistung</value>
+  </data>
+  <data name="DeleteApiKey">
+    <value>Gespeicherten Schlüssel löschen…</value>
+  </data>
+  <data name="Add">
+    <value>Hinzufügen</value>
+  </data>
+  <data name="Delete">
+    <value>Löschen</value>
+  </data>
+  <data name="SaveAndConnect">
+    <value>Speichern und verbinden</value>
+  </data>
+  <data name="LocalAgentOption">
+    <value>Lokal — Desktop und Agent auf diesem Computer</value>
+  </data>
+  <data name="RemoteAgentOption">
+    <value>Remote — Agent läuft beim Funkgerät</value>
+  </data>
+  <data name="TrustedNetworkOption">
+    <value>Vertrauenswürdiges LAN/VPN — ohne Zugriffstoken verbinden</value>
+  </data>
+  <data name="RustDeskCompatibility">
+    <value>Über RustDesk-TCP-Tunnel verbinden</value>
+  </data>
+  <data name="ConnectionNodes">
+    <value>Verbindungsknoten</value>
+  </data>
+  <data name="StationProfiles">
+    <value>Stationsprofile auf Agent</value>
+  </data>
+  <data name="MakeActive">
+    <value>Aktivieren</value>
+  </data>
+  <data name="Destinations">
+    <value>Ziele</value>
+  </data>
+  <data name="DestinationSettings">
+    <value>Zieleinstellungen</value>
+  </data>
+  <data name="NotificationEvents">
+    <value>Zu sendende Ereignisse</value>
+  </data>
+  <data name="NameLabel">
+    <value>Name</value>
+  </data>
+  <data name="Transport">
+    <value>Transport</value>
+  </data>
+  <data name="Enabled">
+    <value>Aktiviert</value>
+  </data>
+  <data name="ApplyToList">
+    <value>Auf Liste anwenden</value>
+  </data>
+  <data name="SyntheticNotificationTest">
+    <value>Test XX0TEST</value>
+  </data>
+  <data name="NotifyDecodedFragments">
+    <value>Jedes Decoderfragment (laut)</value>
+  </data>
+  <data name="NotifyReceivedMessages">
+    <value>Zusammengesetzte Empfangsnachrichten</value>
+  </data>
+  <data name="NotifyCq">
+    <value>Erkanntes CQ</value>
+  </data>
+  <data name="NotifyOwnCallsign">
+    <value>Eigenes Rufzeichen erkannt</value>
+  </data>
+  <data name="NotifyEveryTransmission">
+    <value>Jede Sendung</value>
+  </data>
+  <data name="NotifyQsoStarted">
+    <value>QSO begonnen</value>
+  </data>
+  <data name="NotifyQsoCompleted">
+    <value>Nur QSO-Abschluss</value>
+  </data>
+  <data name="NotifyQsoTranscript">
+    <value>Vollständiges Protokoll des beendeten QSO</value>
+  </data>
+  <data name="NotifyFailures">
+    <value>Fehler, STOP, Agent-/Funkgerät-/Audioverlust</value>
+  </data>
+  <data name="NotifyDigest">
+    <value>Periodische Zusammenfassung</value>
+  </data>
+  <data name="Start">
+    <value>Start</value>
+  </data>
+  <data name="Pause">
+    <value>Pause</value>
+  </data>
+  <data name="Resume">
+    <value>Fortsetzen</value>
+  </data>
+  <data name="Step">
+    <value>Schritt</value>
+  </data>
+  <data name="Reset">
+    <value>Zurücksetzen</value>
+  </data>
+  <data name="InjectCw">
+    <value>CW senden</value>
+  </data>
+  <data name="CheckingLocalPackage">
+    <value>Lokales Paket wird geprüft…</value>
+  </data>
+  <data name="AwaitingCq">
+    <value>Warte auf CQ</value>
+  </data>
+  <data name="AwaitingCqReply">
+    <value>Warte auf CQ-Antwort</value>
+  </data>
+  <data name="ProfileNotConfigured">
+    <value>Profil nicht konfiguriert</value>
+  </data>
+  <data name="AutomationDisabled">
+    <value>Automatik deaktiviert</value>
+  </data>
+  <data name="NoActionsPlanned">
+    <value>Keine Aktionen geplant</value>
+  </data>
+  <data name="Waiting">
+    <value>Warten</value>
+  </data>
+  <data name="RequestingAi">
+    <value>AI wird angefragt</value>
+  </data>
+  <data name="CorrespondentSelected">
+    <value>Gegenstation ausgewählt</value>
+  </data>
+  <data name="WaitingBeforeCq">
+    <value>Warten vor CQ</value>
+  </data>
+  <data name="WaitingNextSeries">
+    <value>Warten auf nächste Serie</value>
+  </data>
+  <data name="AiPreviewProcessing">
+    <value>AI-Vorschau · Verarbeitung</value>
+  </data>
+  <data name="AiPreviewWaiting">
+    <value>AI-Vorschau · Warten</value>
+  </data>
+  <data name="AiPreviewBlocked">
+    <value>AI-Vorschau blockiert</value>
+  </data>
+  <data name="AiPreviewUnavailable">
+    <value>AI-Vorschau nicht verfügbar</value>
+  </data>
+  <data name="AiPreviewRejected">
+    <value>AI-Vorschau abgelehnt</value>
+  </data>
+  <data name="AiPreviewReady">
+    <value>AI-Vorschau bereit</value>
+  </data>
+  <data name="AiRobotCompleted">
+    <value>AI-Robot beendet</value>
+  </data>
+  <data name="AiRobotStarting">
+    <value>AI-Robot startet</value>
+  </data>
+  <data name="AiRobotListening">
+    <value>AI-Robot hört</value>
+  </data>
+  <data name="QsoRobotReady">
+    <value>QSO-Robot bereit zum Aktivieren</value>
+  </data>
+  <data name="Connecting">
+    <value>Verbindung wird hergestellt…</value>
+  </data>
+  <data name="Unknown">
+    <value>Unbekannt</value>
+  </data>
+  <data name="NotConfigured">
+    <value>nicht konfiguriert</value>
+  </data>
+  <data name="NotLoaded">
+    <value>nicht geladen</value>
+  </data>
+  <data name="AdifNotLoaded">
+    <value>ADIF nicht geladen</value>
+  </data>
+  <data name="ManualMode">
+    <value>Manueller Modus</value>
+  </data>
+  <data name="Manual">
+    <value>Manuell</value>
+  </data>
+  <data name="SemiAutomatic">
+    <value>Halbautomatisch</value>
+  </data>
+  <data name="ReplyOnly">
+    <value>Nur auf CQ antworten</value>
+  </data>
+  <data name="ReplyAndCallCq">
+    <value>Antworten und regelmäßig CQ rufen</value>
+  </data>
+  <data name="SemiAutomaticHintsDisabled">
+    <value>Halbautomatische Vorschläge sind deaktiviert</value>
+  </data>
+  <data name="SelectAmateurBand">
+    <value>Amateurfunkband auswählen</value>
+  </data>
+  <data name="ManualSendHint" xml:space="preserve"><value>Senden oder Strg+Enter startet die Übertragung sofort.</value></data>
+  <data name="TxNotStarted">
+    <value>TX nicht gestartet</value>
+  </data>
+  <data name="QsoRobotTxDisabled">
+    <value>QSO-Robot-TX deaktiviert</value>
+  </data>
+  <data name="CqRobotNotStarted">
+    <value>CQ-Robot nicht gestartet</value>
+  </data>
+  <data name="ManualModeUpper">
+    <value>MANUELLER MODUS</value>
+  </data>
+  <data name="AutomaticCallsDisabled">
+    <value>Automatische Antworten und Rufe sind deaktiviert.</value>
+  </data>
+  <data name="StartReceiveOrSendManually">
+    <value>Empfang starten oder den vorbereiteten Text manuell senden.</value>
+  </data>
+  <data name="EachTransmissionExplicit">
+    <value>Jede Sendung erfordert eine ausdrückliche Aktion des Operators.</value>
+  </data>
+  <data name="SelectAutomaticMode">
+    <value>Automatischen Modus auswählen und Sitzung starten.</value>
+  </data>
+  <data name="AutomaticTxInactive">
+    <value>Automatische Sendung ist inaktiv.</value>
+  </data>
+  <data name="ScenarioAfterStart">
+    <value>Der Ablauf erscheint nach dem Start.</value>
+  </data>
+  <data name="StartingInterface">
+    <value>Oberfläche wird gestartet</value>
+  </data>
+  <data name="LoadingControlState">
+    <value>Beobachtung · Steuerungsstatus wird geladen</value>
+  </data>
+  <data name="Scenario">
+    <value>Szenario</value>
+  </data>
+  <data name="ScenarioSpeed">
+    <value>Szenariogeschwindigkeit</value>
+  </data>
+  <data name="ManualCwInjection">
+    <value>Sendetext der Gegenstation</value>
+  </data>
+  <data name="SimulationSafetyBanner">
+    <value>SIMULATION · Virtuelles TX · PTT und echtes Funkgerät sind nicht verfügbar</value>
+  </data>
+  <data name="SimulationTransportSummary">
+    <value>SIMULATION · virtuelles Funkgerät · echte Aussendung ist nicht verfügbar</value>
+  </data>
+  <data name="LogbookLoading">
+    <value>Privates ADIF-Logbuch wird geladen…</value>
+  </data>
+  <data name="LogbookEmpty">
+    <value>Das Logbuch ist leer. Die Datei wird im privaten Agent-Verzeichnis angelegt.</value>
+  </data>
+  <data name="LogbookCountSummary">
+    <value>QSOs insgesamt: {0}. Angezeigt: {1}.</value>
+  </data>
+  <data name="LoadingCancelled">
+    <value>Laden abgebrochen</value>
+  </data>
+  <data name="CredentialPendingSave">
+    <value>Der neue Zugangsnachweis wird nach Auswahl von „Speichern“ gespeichert.</value>
+  </data>
+  <data name="CredentialAlreadySaved">
+    <value>Ein Zugangsnachweis ist bereits gespeichert. Lassen Sie das Feld leer, um ihn beizubehalten.</value>
+  </data>
+  <data name="CredentialNotSaved">
+    <value>Es wurde noch kein Zugangsnachweis gespeichert.</value>
+  </data>
+  <data name="CredentialNotRequired">
+    <value>Für diese Verbindung ist kein Zugangsnachweis erforderlich.</value>
+  </data>
+  <data name="StartupRustDeskCompatibility">
+    <value>RustDesk-Kompatibilität wird gestartet…</value>
+  </data>
+  <data name="StartupCheckingAgentConnection">
+    <value>Agent-Verbindung wird geprüft…</value>
+  </data>
+  <data name="StartupAgentReady">
+    <value>Agent ist bereit.</value>
+  </data>
+  <data name="StartupRemoteAgentUnavailable">
+    <value>Der entfernte Agent ist nicht erreichbar. Prüfen Sie Tunnel, Adresse und Agent-Fenster.</value>
+  </data>
+  <data name="StartupAgentExecutableMissing">
+    <value>CWCopilot.Agent.exe fehlt im Programmpaket.</value>
+  </data>
+  <data name="StartupCheckingRadioSettings">
+    <value>Gespeicherte Funkgeräte-Einstellungen werden geprüft…</value>
+  </data>
+  <data name="StartupCheckingComponents">
+    <value>Erforderliche Komponenten werden geprüft…</value>
+  </data>
+  <data name="StartupStartingLocalAgent">
+    <value>Lokaler Agent wird gestartet…</value>
+  </data>
+  <data name="StartupAgentProcessCreateFailed">
+    <value>Der CWCopilot.Agent-Prozess konnte nicht gestartet werden.</value>
+  </data>
+  <data name="StartupAgentExited">
+    <value>Agent wurde während des Starts beendet. Prüfen Sie die neueste cwcopilot-agent-*.log-Datei im privaten Diagnoseverzeichnis.</value>
+  </data>
+  <data name="StartupAgentTimeout">
+    <value>Agent war nach 60 Sekunden noch nicht bereit. Prüfen Sie das private Diagnoseverzeichnis.</value>
+  </data>
+  <data name="StartupComponentDoctorFailed">
+    <value>Die Komponentenprüfung hat ein kritisches Problem gefunden. Öffnen Sie die neueste cwcopilot-doctor-*.log-Datei im privaten Diagnoseverzeichnis.</value>
+  </data>
+  <data name="RemoteCredentialMissing">
+    <value>Für den entfernten Agent wurde kein gespeicherter Zugangsnachweis gefunden.</value>
+  </data>
+  <data name="LegacyConnectionMigrationFailed">
+    <value>Die alten Einstellungen der Remote-Verbindung konnten nicht übernommen werden. Öffnen Sie die regulären Verbindungseinstellungen.</value>
+  </data>
+  <data name="SelectConnectionNode">
+    <value>Wählen Sie einen Verbindungsknoten.</value>
+  </data>
+  <data name="ConnectionNodeCredentialMissing">
+    <value>Für Knoten „{0}“ ist kein Zugangsnachweis eingerichtet.</value>
+  </data>
+  <data name="ConnectionNodeTokenTooShort">
+    <value>Das Zugriffstoken für Knoten „{0}“ muss mindestens 32 Zeichen enthalten.</value>
+  </data>
+  <data name="ConnectionNodeTokenRequired">
+    <value>Geben Sie das Zugriffstoken für Knoten „{0}“ ein.</value>
+  </data>
+  <data name="NewConnectionNode">
+    <value>Neuer Knoten</value>
+  </data>
+  <data name="ConnectionNodeNumber">
+    <value>Knoten {0}</value>
+  </data>
+  <data name="NotificationNameAndTargetRequired">
+    <value>Geben Sie einen Namen und Empfänger ein.</value>
+  </data>
+  <data name="IntegerRangeRequired">
+    <value>{0}: Geben Sie eine ganze Zahl von {1} bis {2} ein.</value>
+  </data>
+  <data name="ConnectionNodeName">
+    <value>Name des Verbindungsknotens</value>
+  </data>
+  <data name="AgentLocation">
+    <value>Wo läuft Agent?</value>
+  </data>
+  <data name="AgentAddress">
+    <value>Agent-Adresse</value>
+  </data>
+  <data name="ConnectionNodeExplanation">
+    <value>Ein Knoten ist ein Computer mit Agent. LAN, VPN und Tunnel ändern nur den Verbindungsweg; Funkgeräteinstellungen liegen in Stationsprofilen auf Agent.</value>
+  </data>
+  <data name="ConnectionTransportHint">
+    <value>Bei einem normalen VPN die Netzwerkadresse von Agent eingeben und Kompatibilität deaktivieren. Für einen lokalen RustDesk-TCP-Tunnel wird üblicherweise http://127.0.0.1:7310 verwendet.</value>
+  </data>
+  <data name="StationName">
+    <value>Stationsname</value>
+  </data>
+  <data name="RadioModel">
+    <value>Funkgerätemodell</value>
+  </data>
+  <data name="StationProfileExplanation">
+    <value>Ein Profil enthält Operator, Funkgerät, CAT, USB-Audio, TX-Bänder und Leistungsgrenzen. Änderungen gelten erst nach Speichern.</value>
+  </data>
+  <data name="StationSwitchExplanation">
+    <value>Beim Umschalten führt Agent STOP aus, trennt das vorherige CAT und Audio und lädt dann die gewählte Station. Empfang separat starten.</value>
+  </data>
+  <data name="DestinationExplanation">
+    <value>Jedes Ziel hat einen eigenen Transport und Ereignisfilter.</value>
+  </data>
+  <data name="NotificationTarget">
+    <value>Empfänger: chat_id, user:ID, E-Mail oder Webhook-Bezeichnung</value>
+  </data>
+  <data name="NotificationTopic">
+    <value>Topic / Thread (optional)</value>
+  </data>
+  <data name="NotificationEndpoint">
+    <value>Endpunkt: Webhook-URL oder smtp://host; für Standard-Telegram/MAX leer lassen</value>
+  </data>
+  <data name="NotificationCredential">
+    <value>Anmeldedaten: Bot-Token / Discord-Webhook-URL / Bearer / SMTP-Passwort</value>
+  </data>
+  <data name="NotificationMinimumInterval">
+    <value>Mindestintervall zwischen Nachrichten an dieses Ziel, s</value>
+  </data>
+  <data name="SmtpUser">
+    <value>SMTP-Benutzer (nur SMTP)</value>
+  </data>
+  <data name="SmtpPort">
+    <value>SMTP-Port (nur SMTP)</value>
+  </data>
+  <data name="DigestInterval">
+    <value>Globales Zusammenfassungsintervall, Minuten (alle Ziele)</value>
+  </data>
+  <data name="NotificationCredentialHint">
+    <value>Anmeldedaten werden im Windows Credential Manager gespeichert und gelangen nie in JSON oder Diagnose.</value>
+  </data>
+  <data name="EventAgentStarted">
+    <value>Agent gestartet.</value>
+  </data>
+  <data name="EventStatusChanged">
+    <value>Agent-Status geändert.</value>
+  </data>
+  <data name="EventControlAcquired">
+    <value>Steuerung übernommen.</value>
+  </data>
+  <data name="EventControlRenewed">
+    <value>Steuerungslease verlängert.</value>
+  </data>
+  <data name="EventControlReleased">
+    <value>Steuerung freigegeben.</value>
+  </data>
+  <data name="EventHandoffRequested">
+    <value>Steuerungsübergabe angefordert.</value>
+  </data>
+  <data name="EventHandoffResolved">
+    <value>Steuerungsübergabe abgeschlossen.</value>
+  </data>
+  <data name="EventStopRequested">
+    <value>STOP angefordert; sicherer Zustand wird wiederhergestellt.</value>
+  </data>
+  <data name="EventCwDecoded">
+    <value>CW-Nachricht dekodiert.</value>
+  </data>
+  <data name="EventRobotArmed">
+    <value>Robot-TX aktiviert.</value>
+  </data>
+  <data name="EventRobotDisarmed">
+    <value>Robot-TX deaktiviert.</value>
+  </data>
+  <data name="EventWarning">
+    <value>Agent meldet eine Warnung.</value>
+  </data>
+  <data name="EventError">
+    <value>Agent meldet einen Fehler.</value>
+  </data>
+  <data name="EventTxStarted">
+    <value>Physischer CW-Sendestart bestätigt.</value>
+  </data>
+  <data name="EventAudioUpdated">
+    <value>Audioanzeige aktualisiert.</value>
+  </data>
+  <data name="EventQsoLogged">
+    <value>Beendetes QSO zum privaten Logbuch hinzugefügt.</value>
+  </data>
+  <data name="EventUnknown">
+    <value>Agent-Ereignis empfangen.</value>
+  </data>
+  <data name="SafeSimulator">
+    <value>Sicherer Simulator</value>
+  </data>
+  <data name="LanguageSystem">
+    <value>Systemsprache</value>
+  </data>
+  <data name="QsoParametersExplanation">
+    <value>CQ/SERIE ist die Anzahl aufeinanderfolgender Rufe; RUHE ist die Empfangszeit vor dem ersten CQ; ANTWORT ist die Wartezeit nach einem Ruf; DAZWISCHEN ist die Empfangszeit zwischen Serien; SITZUNG ist das gesamte Automatikfenster. Im Modus Nur antworten wird kein eigenes CQ gesendet. Passiver Empfang und Protokollierung laufen danach weiter.</value>
+  </data>
+  <data name="AiModeExplanation">
+    <value>Nur antworten hört ständig auf fremde CQ-Rufe. Antworten und regelmäßig CQ rufen hört zuerst zu, sendet bei freier Frequenz eine CQ-Serie und hört erneut. Für einen eigenen CQ bleibt der Korrespondent leer. AI wird erst nach Auswahl eines Korrespondenten aufgerufen; ein normales CQ entsteht lokal ohne API-Nutzung. Der Schlüssel bleibt im Windows Credential Manager und gelangt weder in Konfiguration noch Diagnose.</value>
+  </data>
+  <data name="CwStyleGlobalExplanation">
+    <value>Tempo und Rhythmus gelten für alle Bänder und Betriebsarten. Der Roboter kann das Tempo für eine einzelne Sendung reduzieren.</value>
+  </data>
+  <data name="HardwareChangeExplanation">
+    <value>Bei einer Hardwareänderung führt Agent zuerst STOP/restore aus. Starten Sie den Empfang nach dem Speichern erneut.</value>
+  </data>
+  <data name="PowerLimitExplanation">
+    <value>Die Grenze wird beim Agent gespeichert und gilt für alle Clients. 100 % entsprechen der vollständigen Leistungsskala des Funkgeräts.</value>
+  </data>
+  <data name="NoTransmitBandExplanation">
+    <value>Agent sperrt jede Sendung, wenn kein Band gewählt ist. Robot-Sitzungen verwenden zusätzlich eigene konservative Grenzen. Empfang auf anderen Bändern bleibt möglich.</value>
+  </data>
+  <data name="AiProviderExplanation">
+    <value>Der Anbieter liefert die Antworten im Gespräch. Zum Üben steht der eingebaute Offline-Modus zur Verfügung.</value>
+  </data>
+  <data name="GigaChatScopeExplanation">
+    <value>GigaChat-Bereich (für normalen persönlichen Zugriff PERS beibehalten)</value>
+  </data>
+  <data name="AllowAddressedCwToAi">
+    <value>Empfangenen adressierten CW-Text an den gewählten Anbieter senden</value>
+  </data>
+  <data name="AllowAiRobot">
+    <value>Automatische Antworten erlauben. Sie bestätigen jede Sitzung vor dem Start.</value>
+  </data>
+  <data name="AiCredentialExplanation">
+    <value>Tragen Sie den Schlüssel des gewählten Anbieters ein. Gespeicherte Schlüssel bleiben verborgen. Ein leeres Feld behält den bisherigen Schlüssel bei.</value>
+  </data>
+  <data name="AiApiTestExplanation">
+    <value>Der Test sendet eine kurze Übungsnachricht an den Anbieter. Der Anbieter kann die Anfrage berechnen.</value>
+  </data>
+  <data name="LocalAgent">
+    <value>lokaler Agent</value>
+  </data>
+  <data name="RemoteAgent">
+    <value>entfernter Agent</value>
+  </data>
+  <data name="ManualModeLocation">
+    <value>Manueller Modus · {0}</value>
+  </data>
+  <data name="SemiAutomaticModeLocation">
+    <value>Halbautomatischer Modus · {0}</value>
+  </data>
+  <data name="QsoRobotModeLocation">
+    <value>QSO-Robot · {0} · automatischer TX erst nach Freigabe</value>
+  </data>
+  <data name="AiRobotModeLocation">
+    <value>AI-Robot · {0} · automatischer TX erst nach Freigabe</value>
+  </data>
+  <data name="HumanKeyingUnavailable">
+    <value>Handtastung nicht verfügbar</value>
+  </data>
+  <data name="EvenRhythm">
+    <value>Gleichmäßiger Rhythmus</value>
+  </data>
+  <data name="SpeedWpm">
+    <value>Tempo · {0:0} WPM</value>
+  </data>
+  <data name="SpeedGuide">
+    <value>Orientierung: {0}</value>
+  </data>
+  <data name="HumanKeyingRequiresMatchingAgent">
+    <value>Für Handtastung Agent auf dieselbe Version aktualisieren</value>
+  </data>
+  <data name="HumanKeyingDescription">
+    <value>Handtastung: {0}</value>
+  </data>
+  <data name="EvenRhythmDescription">
+    <value>Gleichmäßiger Rhythmus: normales Maschinentiming</value>
+  </data>
+  <data name="TransmitPowerFullScale">
+    <value>TX-Leistung · etwa {0} % der Vollskala ({1}/255)</value>
+  </data>
+  <data name="TransmitPowerLimited">
+    <value>Gewünscht etwa {0} % · derzeit auf {1} % begrenzt ({2}/255)</value>
+  </data>
+  <data name="TransmitPowerProfileLimit">
+    <value>Bis etwa {0} % verfügbar · Grenze des Sicherheitsprofils</value>
+  </data>
+  <data name="ApplyAndContinueReceive">
+    <value>Anwenden und Empfang fortsetzen</value>
+  </data>
+  <data name="StartReceive">
+    <value>Empfang starten</value>
+  </data>
+  <data name="SpeedFirstSteps">
+    <value>erste Schritte</value>
+  </data>
+  <data name="SpeedCalm">
+    <value>ruhiges Funktempo</value>
+  </data>
+  <data name="SpeedComfortable">
+    <value>angenehmes Alltagstempo</value>
+  </data>
+  <data name="SpeedConfident">
+    <value>sicheres mittleres Tempo</value>
+  </data>
+  <data name="SpeedExperienced">
+    <value>schnelles erfahrenes Tempo</value>
+  </data>
+  <data name="SpeedHigh">
+    <value>hohes Tempo</value>
+  </data>
+  <data name="SpeedHighSpeed">
+    <value>Hochgeschwindigkeits-CW</value>
+  </data>
+  <data name="HumanizationNoticeable">
+    <value>deutliche Pausen und Temposchwankungen</value>
+  </data>
+  <data name="HumanizationModerate">
+    <value>mäßige Pausen und Temposchwankungen</value>
+  </data>
+  <data name="HumanizationSmall">
+    <value>kleine Pausen und Temposchwankungen</value>
+  </data>
+  <data name="HumanizationLight">
+    <value>leichte Unregelmäßigkeit</value>
+  </data>
+  <data name="HumanizationRare">
+    <value>seltene leichte Unregelmäßigkeit</value>
+  </data>
+  <data name="HumanizationSubtle">
+    <value>kaum merkliche Unregelmäßigkeit</value>
+  </data>
+  <data name="TimelineRemaining">
+    <value>noch {0}</value>
+  </data>
+  <data name="TimelineIn">
+    <value>in {0}</value>
+  </data>
+  <data name="TimelineSessionRemaining">
+    <value>Sitzung: {0}</value>
+  </data>
+  <data name="TimelineSendFirstCq">
+    <value>CQ 1/{0} senden</value>
+  </data>
+  <data name="TimelineTransmittingCq">
+    <value>CQ {0}/{1} wird gesendet</value>
+  </data>
+  <data name="TimelineNoReplyNextCq">
+    <value>Ohne Antwort: CQ {0}/{1}</value>
+  </data>
+  <data name="TimelinePrepareCqSeries">
+    <value>CQ-Serie {0} vorbereiten</value>
+  </data>
+  <data name="TimelinePauseBeforeCqSeries">
+    <value>Pause vor CQ-Serie {0}.</value>
+  </data>
+  <data name="TimelinePauseBeforeNextCqSeries">
+    <value>Pause vor der nächsten CQ-Serie {0}.</value>
+  </data>
+  <data name="TimelineCqSeriesPhysicalTx">
+    <value>CQ-Serie {0} läuft; Agent bestätigt den physischen TX.</value>
+  </data>
+  <data name="TimelineReplyWindow">
+    <value>Antwortfenster: bis zu {0}.</value>
+  </data>
+  <data name="TimelineAfterCqReplyWindow">
+    <value>Nach CQ bis zu {0} auf eine Antwort warten.</value>
+  </data>
+  <data name="TimelineReplyWindowOpensAfterCq">
+    <value>Nach CQ öffnet sich ein Antwortfenster von bis zu {0}.</value>
+  </data>
+  <data name="TimelineNextReplyWindow">
+    <value>Nächstes Antwortfenster: bis zu {0}.</value>
+  </data>
+  <data name="TimelineAfterListeningPause">
+    <value>Nach einer Hörpause von {0}.</value>
+  </data>
+  <data name="TimelineSeriesEndsWithoutReply">
+    <value>Serie {0} endet ohne Antwort.</value>
+  </data>
+  <data name="SimulationScenarioManual">
+    <value>Manuelle Eingabe</value>
+  </data>
+  <data name="SimulationScenarioReplyToSecondCq">
+    <value>Auf den zweiten CQ antworten</value>
+  </data>
+  <data name="SimulationScenarioNoReply">
+    <value>Keine Antwort</value>
+  </data>
+  <data name="SimulationScenarioForeignCq">
+    <value>Andere Station ruft CQ</value>
+  </data>
+  <data name="SimulationScenarioCompleteQso">
+    <value>Vollständiges Standard-QSO</value>
+  </data>
+  <data name="SimulationScenarioPartialDecode">
+    <value>Teilweise Dekodierung</value>
+  </data>
+  <data name="SimulationScenarioMultipleCallers">
+    <value>Mehrere Anrufer</value>
+  </data>
+  <data name="SimulationScenarioTimeout">
+    <value>Antwortzeitüberschreitung</value>
+  </data>
+  <data name="SimulationScenarioAgentError">
+    <value>Agent-Fehler</value>
+  </data>
+  <data name="SimulationScenarioAiChat">
+    <value>AI-Gespräch</value>
+  </data>
+  <data name="SimulationRxInjected">
+    <value>Gegenstation hat CW gesendet: {0}</value>
+  </data>
+  <data name="SimulationPaused">
+    <value>Szenario pausiert.</value>
+  </data>
+  <data name="SimulationResumed">
+    <value>Szenario fortgesetzt.</value>
+  </data>
+  <data name="SimulationStepInjected">
+    <value>Ein Szenarioschritt wurde eingespeist.</value>
+  </data>
+  <data name="SimulationStopConfirmed">
+    <value>Virtueller STOP bestätigt.</value>
+  </data>
+  <data name="SimulationReset">
+    <value>Simulation zurückgesetzt.</value>
+  </data>
+  <data name="SimulationStarted">
+    <value>Szenario gestartet: {0}, {1:0.0}×.</value>
+  </data>
+  <data name="BandRestored">
+    <value>Einstellungen für {0} geladen. Zum Abstimmen im Empfangsbereich übernehmen.</value>
+  </data>
+  <data name="BandSuggested">
+    <value>{0} gewählt. Frequenz prüfen und im Empfangsbereich übernehmen.</value>
+  </data>
+  <data name="WaitNextFragmentFrom">
+    <value>Auf das nächste Fragment von {0} warten.</value>
+  </data>
+  <data name="CqSeriesPostponed">
+    <value>Aktivität erkannt; CQ-Serie {0} verschoben</value>
+  </data>
+  <data name="ListeningBeforeCqSeries">
+    <value>Serie {0}: Hören vor den nächsten CQ-Rufen</value>
+  </data>
+  <data name="TransmittingCqInSeries">
+    <value>CQ {0}/{1} wird gesendet · Serie {2}</value>
+  </data>
+  <data name="CqSentWaitingReply">
+    <value>CQ {0}/{1} gesendet · Serie {2}; warte auf Antwort</value>
+  </data>
+  <data name="NextCqCountdown">
+    <value>Nächster Schritt: CQ {0}/{1} in {2} s.</value>
+  </data>
+  <data name="ReplyOrNextCqCountdown">
+    <value>Bei Antwort QSO starten; sonst CQ {0}/{1} in {2} s.</value>
+  </data>
+  <data name="ReplyOrListenBeforeSeries">
+    <value>Bei Antwort QSO starten; sonst vor Serie {0} erneut hören.</value>
+  </data>
+  <data name="ControlAcquiredUntil">
+    <value>Steuerung bis {0} übernommen.</value>
+  </data>
+  <data name="ControlYouUntil">
+    <value>STEUERUNG · Sie · bis {0}</value>
+  </data>
+  <data name="ControlClientUntil">
+    <value>STEUERUNG · {0} · bis {1}</value>
+  </data>
+  <data name="ObservingControlledBy">
+    <value>BEOBACHTUNG · gesteuert von {0} · {1}</value>
+  </data>
+  <data name="ControlHandoffRequested">
+    <value>Steuerungsübergabe von {0} angefordert; gültig bis {1}.</value>
+  </data>
+  <data name="ControlTransferredTo">
+    <value>Steuerung an {0} übertragen; der neue Besitzer muss den Empfang bestätigen.</value>
+  </data>
+  <data name="ReceiveActiveInput">
+    <value>Empfang aktiv · {0}</value>
+  </data>
+  <data name="AiProviderReady">
+    <value>{0} ist für eine adressierte Nachricht bereit. Automatischer Austausch startet erst nach Start und Freigabe des AI-Robot.</value>
+  </data>
+  <data name="SessionStopped">
+    <value>Sitzung beendet: {0}</value>
+  </data>
+  <data name="AiRobotFinished">
+    <value>AI-Robot beendet: Ergebnis={0}, TX={1}.</value>
+  </data>
+  <data name="CqRobotFinished">
+    <value>CQ-Robot beendet: Ergebnis={0}, TX={1}.</value>
+  </data>
+  <data name="CharactersSentRadioRestored">
+    <value>{0} Zeichen gesendet; CAT bestätigte TX→RX; Funkgerät wiederhergestellt.</value>
+  </data>
+  <data name="TrafficCopied">
+    <value>{0}-Nachricht in die Zwischenablage kopiert.</value>
+  </data>
+  <data name="ConfirmControlHandoffTitle">
+    <value>Steuerung übertragen?</value>
+  </data>
+  <data name="ConfirmControlHandoffBody">
+    <value>Client „{0}“ fordert die Steuerung des Funkgeräts an.
+
+Nach Bestätigung stoppt Agent Empfang und Sendung, deaktiviert den Robot, stellt einen sicheren Zustand wieder her und überträgt die Steuerung.</value>
+  </data>
+  <data name="SimulatorExecutableNotFound">
+    <value>CWCopilot.Desktop.exe wurde nicht gefunden.</value>
+  </data>
+  <data name="RestartFailedBody">
+    <value>Das Profil wurde gespeichert, Desktop konnte aber nicht automatisch neu starten.
+
+{0}</value>
+  </data>
+  <data name="RestartCwcopilotTitle">
+    <value>CWCopilot neu starten</value>
+  </data>
+
+  
+  <data name="ConfirmQsoRobotTitle">
+    <value>QSO-Robot AKTIVIEREN</value>
+  </data>
+  <data name="ConfirmQsoRobotBody">
+    <value>Der QSO-Robot führt reale automatische Sendungen ohne Einzelbestätigung aus.
+
+Strategie: {0}
+Frequenz: {1} MHz
+Tempo: {2} WPM
+Timing: {3}
+HF-Leistung: {4} von 255
+{5}Sitzung: bis {6} s
+
+Die gesamte Sitzung ist auf {7} TX begrenzt. Agent erteilt Hardwarefenster mit höchstens fünf TX und fünf Minuten. Nach normalem Timeout oder Limit wird Auto-TX deaktiviert, passiver RX und Bedienerprotokoll laufen weiter. STOP beendet alles und stellt das Funkgerät wieder her.
+
+Sind die freie zulässige CW-Frequenz, die TX-Antenne für dieses Band und der ausgeschaltete Verstärker geprüft?</value>
+  </data>
+  <data name="ConfirmQsoRobotSimulationBody">
+    <value>Diese Sitzung verwendet ausschließlich den virtuellen Funkkanal. Alle CW-Sendungen werden simuliert: Es wird keine Funkhardware getastet und eine reale HF-Aussendung ist unmöglich.
+
+Strategie: {0}
+Frequenz: {1} MHz
+Tempo: {2} WPM
+Timing: {3}
+Simulierte HF-Leistung: {4} von 255
+{5}Sitzung: bis {6} s
+
+Die Sitzung ist auf {7} simulierte TX-Ereignisse begrenzt. STOP beendet die automatische Simulation sofort und schaltet die virtuelle Station auf Empfang.
+
+Virtuelle QSO-Robot-Sitzung starten?</value>
+  </data>
+  <data name="ConfirmQsoRobotCqDetails">
+    <value>CQ pro Serie: höchstens {0}
+Ruhe vor dem ersten CQ: {1} s
+Antwortwartezeit: {2} s
+RX zwischen CQ-Serien: {3} s
+</value>
+  </data>
+  <data name="ConfirmQsoRobotNoOwnCq">
+    <value>Eigene CQ-Rufe: durch diese Strategie gesperrt
+</value>
+  </data>
+  <data name="ConfirmAiRobotTitle">
+    <value>AI-Robot AKTIVIEREN</value>
+  </data>
+  <data name="AutomaticCorrespondent">
+    <value>automatische Auswahl aus dem ersten CQ/Ruf</value>
+  </data>
+  <data name="ConfirmAiRobotBody">
+    <value>Der AI-Robot sendet reale CW-Antworten ohne Bestätigung jeder Nachricht.
+
+Anbieter: {0}
+Korrespondent: {1}
+Frequenz: {2} MHz
+Tempo: {3} WPM
+Timing: {4}
+HF-Leistung: {5} von 255
+Sitzung: bis {6} s
+Antworten: höchstens {7}
+
+Jede Antwort durchläuft lokale Grenzen für Länge, Dauer und Adressierung. Bei Fehler, Limit oder STOP deaktiviert Agent TX und stellt das Funkgerät wieder her.
+
+Sind die freie CW-Frequenz, die TX-Antenne und die gewählten Berechtigungen zur AI-Datenweitergabe geprüft?</value>
+  </data>
+  <data name="ClipboardBusy">
+    <value>Die Zwischenablage wird von einer anderen Anwendung verwendet. Versuchen Sie es erneut.</value>
+  </data>
+  <data name="CopyFailedTitle">
+    <value>Kopieren fehlgeschlagen</value>
+  </data>
+  <data name="YandexModelUriHint">
+    <value>Für YandexGPT die vollständige URI eingeben: gpt://&lt;folder-id&gt;/yandexgpt-lite</value>
+  </data>
+  <data name="ProviderModelIdHint">
+    <value>Die Modellkennung im Format des gewählten Anbieters eingeben.</value>
+  </data>
+  <data name="AiNetworkNotUsed">
+    <value>Das Netzwerk wird nicht verwendet.</value>
+  </data>
+  <data name="AiEffectiveRequest">
+    <value>Effektive Generierungsanfrage: {0}</value>
+  </data>
+  <data name="AiInvalidBaseUrl">
+    <value>Eine gültige API-Basis-URL eingeben.</value>
+  </data>
+  <data name="NotificationDestinationDefaultName">
+    <value>Ziel {0}</value>
+  </data>
+  <data name="NotificationDraftChanged">
+    <value>Änderungen wurden in den Entwurf übernommen. Zum Festschreiben Speichern wählen.</value>
+  </data>
+  <data name="NotificationTestDelivered">
+    <value>Synthetische Benachrichtigung zugestellt. Funkgerät und TX wurden nicht verwendet.</value>
+  </data>
+  <data name="NotificationTestFailed">
+    <value>Test nicht zugestellt: {0}.</value>
+  </data>
+  <data name="NotificationNoActiveDestination">
+    <value>kein aktives Ziel</value>
+  </data>
+  <data name="StationProfilesRequireControl">
+    <value>Vor Änderungen an Stationsprofilen im Hauptfenster die Steuerung übernehmen.</value>
+  </data>
+  <data name="StationProfilesMaximum">
+    <value>Höchstens 32 Stationsprofile sind zulässig.</value>
+  </data>
+  <data name="StationProfileCannotDeleteOnly">
+    <value>Das einzige Stationsprofil kann nicht gelöscht werden.</value>
+  </data>
+  <data name="StationProfileDeleteBody">
+    <value>Profil „{0}“ beim Speichern löschen?</value>
+  </data>
+  <data name="StationProfileDeleteTitle">
+    <value>Stationsprofil löschen</value>
+  </data>
+  <data name="StationProfileDetails">
+    <value>Rufzeichen: {0} · CAT und Audio: {1}</value>
+  </data>
+  <data name="NotSet">
+    <value>nicht gesetzt</value>
+  </data>
+  <data name="Configured">
+    <value>konfiguriert</value>
+  </data>
+  <data name="TrainingRadioModel"><value>Simulator für {0}</value></data>
+  <data name="X6100CapabilitySummary">
+    <value>CAT steuert den X6100. Für den Empfang den USB-Eingang und für die CW-Übertragung den USB-Ausgang des Funkgeräts wählen. USB-CW arbeitet im Simplexbetrieb.</value>
+  </data>
+  <data name="StationWillBeActive">
+    <value>Diese Station wird nach dem Speichern aktiv.</value>
+  </data>
+  <data name="StationRemainsActive">
+    <value>Nach dem Speichern bleibt folgende Station aktiv: {0}.</value>
+  </data>
+  <data name="SelectActiveStation">
+    <value>Eine aktive Station auswählen.</value>
+  </data>
+  <data name="StationNameLength">
+    <value>Der Stationsname muss 1 bis 80 Zeichen enthalten.</value>
+  </data>
+  <data name="StationNamesUnique">
+    <value>Namen von Stationsprofilen müssen eindeutig sein.</value>
+  </data>
+  <data name="ConnectionCannotDeleteOnly">
+    <value>Der einzige Verbindungsknoten kann nicht gelöscht werden.</value>
+  </data>
+  <data name="ConnectionDeleteBody">
+    <value>Knoten „{0}“ löschen?
+
+Agent-Einstellungen und das Log beim Funkgerät werden nicht gelöscht.</value>
+  </data>
+  <data name="ConnectionDeleteTitle">
+    <value>Verbindungsknoten löschen</value>
+  </data>
+  <data name="DeleteApiKeyBody">
+    <value>Den gespeicherten API-Schlüssel des gewählten Anbieters löschen? Dies ist eine separate irreversible Aktion; Abbrechen kann ihn nicht wiederherstellen.</value>
+  </data>
+  <data name="DeleteApiKeyTitle">
+    <value>API-Schlüssel löschen</value>
+  </data>
+  <data name="ConnectionSavedRestart">
+    <value>Verbindungseinstellungen gespeichert. Sie werden nach einem Neustart von Desktop angewendet.</value>
+  </data>
+  <data name="StartupFailedBody">
+    <value>CWCopilot konnte nicht gestartet werden.
+
+{0}
+
+Details wurden im privaten Diagnoseordner gespeichert.</value>
+  </data>
+  <data name="StartupFailedTitle">
+    <value>CWCopilot-Startfehler</value>
+  </data>
+  <data name="CrashReportWriteFailed">
+    <value>Der Absturzbericht konnte nicht geschrieben werden.</value>
+  </data>
+  <data name="CrashReportSaved">
+    <value>Ein bereinigter Absturzbericht wurde in local/diagnostics gespeichert.</value>
+  </data>
+  <data name="FatalUiErrorBody">
+    <value>CWCopilot hat einen unbehandelten Oberflächenfehler festgestellt und wird beendet.
+
+{0}
+
+{1}</value>
+  </data>
+  <data name="FatalUiErrorTitle">
+    <value>Schwerer CWCopilot-Fehler</value>
+  </data>
+  <data name="AgentProtocolRole">
+    <value>{0} · Protokoll {1} · Rolle {2}</value>
+  </data>
+  <data name="DeviceNotConnected">
+    <value>{0} · nicht verbunden</value>
+  </data>
+  <data name="AudioMonitoringOff">
+    <value>{0} · Überwachung aus</value>
+  </data>
+  <data name="SavedHardwareSummary">
+    <value>{0} · {1} · USB-Audio gespeichert</value>
+  </data>
+  <data name="OperationCompleted">
+    <value>{0}: abgeschlossen</value>
+  </data>
+  <data name="TransmitDurationProgress">
+    <value>{0} / {1} s</value>
+  </data>
+  <data name="AutomaticTransmissionIsOff">
+    <value>Automatische Übertragung ist ausgeschaltet.</value>
+  </data>
+  <data name="TheAutomaticSessionWillContinueInTheSelectedMode">
+    <value>Die automatische Sitzung wird im ausgewählten Modus fortgesetzt.</value>
+  </data>
+  <data name="AutomaticTXFinished">
+    <value>Automatischer Sendevorgang abgeschlossen</value>
+  </data>
+  <data name="AddressingRecognizedAutomationEnteredTheQSO">
+    <value>Adressierung erkannt; Automatisierung trat in das QSO ein.</value>
+  </data>
+  <data name="ActivityDetectedOnTheFrequencyTheNextCQSeriesIsPostponed">
+    <value>Aktivität auf der Frequenz erkannt; die nächste CQ-Serie wird verschoben.</value>
+  </data>
+  <data name="NoTimer">
+    <value>kein Timer</value>
+  </data>
+  <data name="TheSelectedStrategyWillBeUsed">
+    <value>Die ausgewählte Strategie wird verwendet.</value>
+  </data>
+  <data name="ReturnToRX">
+    <value>Zurück zu RX</value>
+  </data>
+  <data name="ReturnToFrequencyPatrol">
+    <value>Zurück zur Frequenzpatrouille</value>
+  </data>
+  <data name="ReturnToListening">
+    <value>Zurück zum Hören</value>
+  </data>
+  <data name="ObserveTheQuietWindow">
+    <value>Beobachten Sie das Ruhefenster</value>
+  </data>
+  <data name="RunningTheAutomaticScenario">
+    <value>Ausführen des automatischen Szenarios</value>
+  </data>
+  <data name="ANewAutomaticSessionRequiresASeparateStart">
+    <value>Eine neue automatische Sitzung erfordert einen separaten Start.</value>
+  </data>
+  <data name="IfNoOtherCallIsReceivedBeforeTheQuietWindowEnds">
+    <value>Wenn kein anderer Anruf eingeht, bevor das Ruhefenster endet.</value>
+  </data>
+  <data name="IfThereIsNoReplyListen">
+    <value>Wenn keine Antwort erfolgt, hören Sie zu</value>
+  </data>
+  <data name="UnlessAnotherCQOrAnAddressedCallIsReceivedFirst">
+    <value>Es sei denn, es wird zuerst ein anderer CQ oder ein adressierter Anruf empfangen.</value>
+  </data>
+  <data name="UnlessAnotherCQIsReceivedFirst">
+    <value>Es sei denn, es wird zuerst ein anderer CQ empfangen.</value>
+  </data>
+  <data name="WaitForAnAddressedReply">
+    <value>Warten Sie auf eine adressierte Antwort</value>
+  </data>
+  <data name="WaitForTheNextCQFromAnotherStation">
+    <value>Warten Sie auf den nächsten CQ von einer anderen Station</value>
+  </data>
+  <data name="WaitForAnotherStationSCQ">
+    <value>Warten Sie auf den CQ einer anderen Station</value>
+  </data>
+  <data name="WaitingForTheCorrespondentSExchange">
+    <value>Warten auf den Austausch des Korrespondenten</value>
+  </data>
+  <data name="WaitingForAReplyToTheLastCQ">
+    <value>Warten auf eine Antwort auf den letzten CQ</value>
+  </data>
+  <data name="WaitingForAnotherStationSCQOrAnAddressedCallOwnCQ">
+    <value>Warten auf den CQ einer anderen Station oder einen adressierten Anruf; Der eigene CQ ist deaktiviert.</value>
+  </data>
+  <data name="Finished">
+    <value>fertig</value>
+  </data>
+  <data name="StartABoundedSession">
+    <value>Starten Sie eine begrenzte Sitzung</value>
+  </data>
+  <data name="Then">
+    <value>dann</value>
+  </data>
+  <data name="ThenLogTheCompletedQSO">
+    <value>Protokollieren Sie dann das abgeschlossene QSO.</value>
+  </data>
+  <data name="CorrespondentDetected">
+    <value>Korrespondent erkannt</value>
+  </data>
+  <data name="WaitingToStart">
+    <value>Warten auf den Start</value>
+  </data>
+  <data name="AReplyWillBePreparedImmediatelyAfterConfidentDecodingAndAddressingValidation">
+    <value>Nach der sicheren Decodierung und Adressvalidierung wird sofort eine Antwort vorbereitet.</value>
+  </data>
+  <data name="ReplyToTheReceivedCQ">
+    <value>Antwort auf den empfangenen CQ</value>
+  </data>
+  <data name="OpenContinuousReceive">
+    <value>Kontinuierlichen Empfang öffnen</value>
+  </data>
+  <data name="Passive">
+    <value>passiv</value>
+  </data>
+  <data name="TransmitTheReply">
+    <value>Senden Sie die Antwort</value>
+  </data>
+  <data name="TransmitRSTAndOperatorDetails">
+    <value>RST- und Betreiberdetails übertragen.</value>
+  </data>
+  <data name="TransmitTUN73SK">
+    <value>TU 73 SK senden</value>
+  </data>
+  <data name="TransmittingTheQSOClosing">
+    <value>Senden des QSO-Abschlusses</value>
+  </data>
+  <data name="TransmittingACQReply">
+    <value>Senden einer CQ-Antwort</value>
+  </data>
+  <data name="TransmittingRSTAndOperatorDetails">
+    <value>Übertragung von RST- und Betreiberdetails</value>
+  </data>
+  <data name="OnCommand">
+    <value>auf Befehl</value>
+  </data>
+  <data name="OnEvent">
+    <value>bei Ereignis</value>
+  </data>
+  <data name="RepeatTheCallInTheCurrentSeries">
+    <value>Wiederholen Sie den Anruf in der aktuellen Serie.</value>
+  </data>
+  <data name="PreparingTheRadio">
+    <value>Vorbereiten des Funkgeräts</value>
+  </data>
+  <data name="PrepareTheQSOClosing">
+    <value>Bereiten Sie den QSO-Abschluss vor</value>
+  </data>
+  <data name="PrepareTheExchange">
+    <value>Bereiten Sie den Austausch vor</value>
+  </data>
+  <data name="PrepareTheStandardCQReply">
+    <value>Bereiten Sie die Standard-CQ-Antwort vor.</value>
+  </data>
+  <data name="ConfirmRXAndLogTheQSO">
+    <value>Bestätigen Sie RX und protokollieren Sie das QSO</value>
+  </data>
+  <data name="AfterSelectingAStrategyAndConfirmingItsParameters">
+    <value>Nach Auswahl einer Strategie und Bestätigung ihrer Parameter.</value>
+  </data>
+  <data name="AfterTheCurrentActionCompletes">
+    <value>Nach Abschluss der aktuellen Aktion.</value>
+  </data>
+  <data name="AfterStart">
+    <value>nach dem Start</value>
+  </data>
+  <data name="AfterTheListeningPause">
+    <value>nach der Hörpause</value>
+  </data>
+  <data name="AfterAgentConfirmsASafeState">
+    <value>Nachdem der Agent einen sicheren Zustand bestätigt hat.</value>
+  </data>
+  <data name="AfterTheConfirmedReturnToRX">
+    <value>Nach der bestätigten Rückkehr zu RX.</value>
+  </data>
+  <data name="AfterChecks">
+    <value>nach Überprüfungen</value>
+  </data>
+  <data name="AfterRecognizingTheCorrespondentSExchange">
+    <value>Nach dem Erkennen des Gesprächspartners.</value>
+  </data>
+  <data name="AfterRecognizingRSTAndTheCorrespondentSDetails">
+    <value>Nach der Erkennung von RST und den Angaben des Korrespondenten.</value>
+  </data>
+  <data name="AfterRX">
+    <value>nach RX</value>
+  </data>
+  <data name="AfterTX">
+    <value>nach TX</value>
+  </data>
+  <data name="AnAddressedReplyStartsTheQSOImmediatelyWithoutWaitingForTheTimer">
+    <value>Eine adressierte Antwort startet das QSO sofort, ohne auf den Timer zu warten.</value>
+  </data>
+  <data name="ReceivingRSTNameAndQTHTheTimerBelowShowsTheWholeSession">
+    <value>Empfang von RST, Name und QTH; Der Timer unten zeigt das gesamte Sitzungslimit.</value>
+  </data>
+  <data name="ReceivedMessagesRemainInTheOperatorLog">
+    <value>Empfangene Nachrichten bleiben im Betreiberprotokoll.</value>
+  </data>
+  <data name="ReceiveTheCorrespondentSExchange">
+    <value>Empfangen Sie den Austausch des Korrespondenten</value>
+  </data>
+  <data name="ReceiveTheCorrespondentSFirstFragment">
+    <value>Empfangen Sie das erste Fragment des Korrespondenten</value>
+  </data>
+  <data name="CheckingCATCWRXUSBAudioAndSafetyInterlocks">
+    <value>Überprüfung von CAT, CW RX, USB-Audio und Sicherheitsverriegelungen.</value>
+  </data>
+  <data name="CheckingThatTheFrequencyIsClearBeforeTheFirstCQSeries">
+    <value>Überprüfung, ob die Frequenz vor der ersten CQ-Serie klar ist.</value>
+  </data>
+  <data name="ConductAStandardQSO">
+    <value>Führen Sie ein Standard-QSO durch</value>
+  </data>
+  <data name="ContinueDecoding">
+    <value>Fahren Sie mit der Dekodierung fort</value>
+  </data>
+  <data name="ContinueTheExchange">
+    <value>Setzen Sie den Austausch fort</value>
+  </data>
+  <data name="ContinueTheQSOScenario">
+    <value>Setzen Sie das QSO-Szenario fort</value>
+  </data>
+  <data name="TheRadioIsInASafeStatePassiveReceiveIsAvailable">
+    <value>Das Funkgerät befindet sich in einem sicheren Zustand; Passiver Empfang ist verfügbar.</value>
+  </data>
+  <data name="Now">
+    <value>jetzt</value>
+  </data>
+  <data name="NextEvent">
+    <value>nächstes Ereignis</value>
+  </data>
+  <data name="TheNextStepDependsOnReceivedCWAndRadioState">
+    <value>Der nächste Schritt hängt vom empfangenen CW- und Funkstatus ab.</value>
+  </data>
+  <data name="ListenAndCallCQPeriodically">
+    <value>Hören Sie zu und rufen Sie regelmäßig CQ</value>
+  </data>
+  <data name="ListeningToTheFrequency">
+    <value>Abhören der Frequenz</value>
+  </data>
+  <data name="Listening">
+    <value>Zuhören</value>
+  </data>
+  <data name="WaitForAReplyAgain">
+    <value>Warten Sie erneut auf eine Antwort</value>
+  </data>
+  <data name="OwnCallsAreDisabledInThisMode">
+    <value>Eigene Anrufe sind in diesem Modus deaktiviert.</value>
+  </data>
+  <data name="OwnCQIsAllowedOnlyAfterListeningToTheFrequency">
+    <value>Eigenes CQ ist nur nach Abhören der Frequenz zulässig.</value>
+  </data>
+  <data name="ImmediatelyAfterTX">
+    <value>unmittelbar nach TX</value>
+  </data>
+  <data name="AgentControlsThePhysicalTransmissionAndReturnToRX">
+    <value>Der Agent steuert die physische Übertragung und die Rückkehr zum RX.</value>
+  </data>
+  <data name="AgentWillConfirmTheEndOfTXAndReopenAudioReceive">
+    <value>Der Agent bestätigt das Ende der Übertragung und öffnet den Audioempfang erneut.</value>
+  </data>
+  <data name="AgentWillVerifyThatTheRadioReturnedToReceive">
+    <value>Der Agent überprüft, ob das Funkgerät zum Empfang zurückgekehrt ist.</value>
+  </data>
+  <data name="QSOLoggedListening">
+    <value>QSO protokolliert; Zuhören</value>
+  </data>
+  <data name="QSORobotIsNotRunning">
+    <value>Der QSO-Roboter läuft nicht</value>
+  </data>
+  <data name="RSTAndOperatorDetailsWillBePreparedByTheScenario">
+    <value>RST und Betreiberdetails werden vom Szenario vorbereitet.</value>
+  </data>
+  <data name="RSTOperatorDetailsClosingAndADIFLogging">
+    <value>RST, Bedienerdetails, Abschluss und ADIF-Protokollierung.</value>
+  </data>
+  <data name="AutomaticSelection">
+    <value>automatische Auswahl</value>
+  </data>
+  <data name="AutomaticExchangeStartsOnlyAfterAIRobotIsStartedAndArmed">
+    <value>Der automatische Austausch beginnt erst, nachdem der KI-Roboter gestartet und scharfgeschaltet wurde.</value>
+  </data>
+  <data name="AutomaticTXFinishedPassiveReceiveContinues">
+    <value>Automatischer Sendevorgang abgeschlossen; Der passive Empfang wird fortgesetzt</value>
+  </data>
+  <data name="WithoutArmingThisWorksAsAnEditableAIAssistant">
+    <value>Ohne Scharfschaltung funktioniert dies als editierbarer KI-Assistent.</value>
+  </data>
+  <data name="SendingAddressedCWTextToTheAIProviderIsNotAllowedIn">
+    <value>Das Senden von adressiertem CW-Text an den AI-Anbieter ist in den Einstellungen nicht zulässig.</value>
+  </data>
+  <data name="AutomaticTXIsDisabledOnAgent">
+    <value>Automatisches Senden ist auf dem Agent deaktiviert.</value>
+  </data>
+  <data name="TakeControlAndSelectSTARTAIROBOT">
+    <value>Übernehmen Sie die Kontrolle und wählen Sie KI-ROBOTER STARTEN.</value>
+  </data>
+  <data name="TakeControlAndSelectSTARTQSOROBOT">
+    <value>Übernehmen Sie die Steuerung und wählen Sie QSO-ROBOTER STARTEN.</value>
+  </data>
+  <data name="SelectAStrategyAndCheckTheCQSchedule">
+    <value>Wählen Sie eine Strategie und überprüfen Sie den CQ-Zeitplan.</value>
+  </data>
+  <data name="HighPrioritySTOP">
+    <value>STOP mit hoher Priorität</value>
+  </data>
+  <data name="WaitForConfirmedRXAndListenForACQReply">
+    <value>Warten Sie auf den bestätigten Empfang und warten Sie auf eine CQ-Antwort.</value>
+  </data>
+  <data name="WaitForConfirmedRXAndReopenAudioReceive">
+    <value>Warten Sie auf den bestätigten Empfang und öffnen Sie den Audioempfang erneut.</value>
+  </data>
+  <data name="WaitForTheNextFragment">
+    <value>Warten Sie auf das nächste Fragment</value>
+  </data>
+  <data name="WaitForACQOrAnAddressedCall">
+    <value>Warten Sie auf einen CQ oder einen adressierten Anruf.</value>
+  </data>
+  <data name="ClosingPrepared">
+    <value>Abschluss vorbereitet</value>
+  </data>
+  <data name="CompletedQSOAddedToThePrivateADIFLog">
+    <value>Abgeschlossenes QSO zum privaten ADIF-Protokoll hinzugefügt.</value>
+  </data>
+  <data name="TheTXWatchdogMarginMustBePositive">
+    <value>Die TX-Watchdog-Marge muss positiv sein.</value>
+  </data>
+  <data name="TheRequestWillUseTheConfiguredAIProvider">
+    <value>Die Anfrage verwendet den konfigurierten AI-Anbieter.</value>
+  </data>
+  <data name="TheControlHandoffRequestExpiredWithoutConfirmation">
+    <value>Die Anforderung zur Steuerungsübergabe ist ohne Bestätigung abgelaufen.</value>
+  </data>
+  <data name="ControlRequestRejectedAnActiveLeaseCannotBeTakenOver">
+    <value>Steuerungsanfrage abgelehnt: Eine aktive Steuerungslease kann nicht übernommen werden.</value>
+  </data>
+  <data name="StartingReceive">
+    <value>Empfang wird gestartet</value>
+  </data>
+  <data name="StartingCWReceiveAndCheckingInterlocks">
+    <value>Starten des CW-Empfangs und Überprüfen der Verriegelungen</value>
+  </data>
+  <data name="StartAISession">
+    <value>KI-Sitzung starten</value>
+  </data>
+  <data name="AIHistoryClearedTheReplyRemainsEditableAutomaticTXIsOff">
+    <value>AI-Verlauf gelöscht. Die Antwort kann weiterhin bearbeitet werden; automatisches Senden ist ausgeschaltet.</value>
+  </data>
+  <data name="TheCallCQButtonIsAvailableInSemiAutomaticMode">
+    <value>Die Schaltfläche „CQ vorbereiten“ ist im halbautomatischen Modus verfügbar.</value>
+  </data>
+  <data name="LocalPolicyWillCheckLengthAddressingAndTXLimits">
+    <value>Lokale Richtlinien prüfen Länge, Adressierung und TX-Grenzwerte.</value>
+  </data>
+  <data name="MonitoringIsOff">
+    <value>Überwachung ist ausgeschaltet</value>
+  </data>
+  <data name="PowerMustBeBetweenN0AndN255TheStationProfileIsApplied">
+    <value>Die Leistung muss zwischen 0 und 255 liegen; Das Stationsprofil wird automatisch angewendet.</value>
+  </data>
+  <data name="OBSERVINGHandoffRequestExpired">
+    <value>BEOBACHTUNG · Übergabeanforderung abgelaufen</value>
+  </data>
+  <data name="OBSERVINGControlHandoffRejected">
+    <value>BEOBACHTUNG · Steuerungsübergabe abgelehnt</value>
+  </data>
+  <data name="OBSERVINGControlIsAvailable">
+    <value>BEOBACHTUNG · Steuerung ist verfügbar</value>
+  </data>
+  <data name="OBSERVINGControlLeaseLost">
+    <value>BEOBACHTUNG · Steuerungslease verloren</value>
+  </data>
+  <data name="Unavailable">
+    <value>Nicht verfügbar</value>
+  </data>
+  <data name="InvalidResponse">
+    <value>Ungültige Antwort</value>
+  </data>
+  <data name="NotConnected">
+    <value>nicht verbunden</value>
+  </data>
+  <data name="ExchangeSentWaitingForTUN73OrSK">
+    <value>Austausch gesendet. Warten auf TU, ​​73 oder SK.</value>
+  </data>
+  <data name="ExchangePrepared">
+    <value>Austausch vorbereitet</value>
+  </data>
+  <data name="AddressedReplyDetectedContinuingTheQSO">
+    <value>Adressierte Antwort erkannt; Fortsetzung des QSOs</value>
+  </data>
+  <data name="RefreshingAgentStatus">
+    <value>Agentenstatus wird aktualisiert</value>
+  </data>
+  <data name="WaitingForClosing">
+    <value>Warten auf den Abschluss</value>
+  </data>
+  <data name="WaitingForExchange">
+    <value>Warten auf Austausch</value>
+  </data>
+  <data name="WaitingForAPI">
+    <value>Warten auf API</value>
+  </data>
+  <data name="WaitingForTheNextReceivedFragment">
+    <value>Warten auf das nächste empfangene Fragment.</value>
+  </data>
+  <data name="OperationCancelledWhileClosingTheApplication">
+    <value>Vorgang wurde beim Schließen der Anwendung abgebrochen</value>
+  </data>
+  <data name="ReleasingControl">
+    <value>Freigabe der Kontrolle</value>
+  </data>
+  <data name="StoppingAndRestoringTheRadio">
+    <value>Stoppen und Wiederherstellen des Funkgeräts</value>
+  </data>
+  <data name="STOPPED">
+    <value>GESTOPPT</value>
+  </data>
+  <data name="AReplyCanBePreparedOnlyFromAReceivedMessage">
+    <value>Eine Antwort kann nur aus einer empfangenen Nachricht vorbereitet werden.</value>
+  </data>
+  <data name="CQReplySentWaitingForAnExchangeAddressedToYourCallsign">
+    <value>CQ-Antwort gesendet. Warten auf einen an Ihr Rufzeichen gerichteten Austausch.</value>
+  </data>
+  <data name="CQReplyPrepared">
+    <value>CQ-Antwort vorbereitet</value>
+  </data>
+  <data name="TheReplyIsPreparedInTheTransmitFieldReviewItBeforeSending">
+    <value>Die Antwort wird im Sendefeld vorbereitet; Überprüfen Sie es, bevor Sie es senden.</value>
+  </data>
+  <data name="ErrorOrTimeoutSTOPRestoreRequested">
+    <value>Fehler oder Zeitüberschreitung: STOP/Wiederherstellung angefordert</value>
+  </data>
+  <data name="PassiveReceive">
+    <value>Passiver Empfang</value>
+  </data>
+  <data name="TransmitApprovedCW">
+    <value>Freigegebenes CW senden</value>
+  </data>
+  <data name="ManualSendAction" xml:space="preserve"><value>zum Senden auf „Senden“ klicken.</value></data>
+  <data name="TransmissionCancelledByTheOperator">
+    <value>Übertragung vom Betreiber abgebrochen</value>
+  </data>
+  <data name="TransmissionIsAllowedOnlyInsideTheSelectedBandSListedCWSegment">
+    <value>Die Übertragung ist nur innerhalb des aufgelisteten CW-Segments des ausgewählten Bandes zulässig.</value>
+  </data>
+  <data name="ControlHandoffConfirmedByThePreviousOperator">
+    <value>Kontrollübergabe vom vorherigen Bediener bestätigt.</value>
+  </data>
+  <data name="TransmittingAIReply">
+    <value>Senden einer KI-Antwort</value>
+  </data>
+  <data name="TransmittingCQ">
+    <value>Senden von CQ</value>
+  </data>
+  <data name="Reconnecting">
+    <value>Verbindung wird wiederhergestellt…</value>
+  </data>
+  <data name="PREPARING">
+    <value>VORBEREITEN</value>
+  </data>
+  <data name="PREPARINGAI">
+    <value>KI VORBEREITEN</value>
+  </data>
+  <data name="PREPARINGTXWaitingForHardwareConfirmation">
+    <value>TX WIRD VORBEREITET · Warten auf Hardware-Bestätigung</value>
+  </data>
+
+  <data name="GeneralCQCallPrepared">
+    <value>CQ ist vorbereitet und bearbeitbar. Zum Übertragen klicken Sie auf „Senden“.</value>
+  </data>
+  <data name="ReplyToTheReceivedTextPrepared">
+    <value>Antwort auf den empfangenen Text vorbereitet.</value>
+  </data>
+  <data name="PreparedCWText">
+    <value>Vorbereiteter CW-Text</value>
+  </data>
+  <data name="SemiAutomaticUpper">
+    <value>HALBAUTOMATISCH</value>
+  </data>
+  <data name="SemiReplyPrepared" xml:space="preserve"><value>Antwort bereit. Text prüfen und auf „Senden“ klicken.</value></data>
+  <data name="SemiAutomaticModeRecognizedTheManuallySentCQAndIsWaitingFor">
+    <value>Der halbautomatische Modus hat den manuell gesendeten CQ erkannt und wartet auf eine Antwort.</value>
+  </data>
+  <data name="AcquiringControl">
+    <value>Übernahme der Kontrolle</value>
+  </data>
+  <data name="AfterTheCurrentStepCompletes">
+    <value>Nach Abschluss des aktuellen Schritts.</value>
+  </data>
+  <data name="AfterTXLogTheQSOAndRunSTOPRestore">
+    <value>Nach dem Senden: Protokollieren Sie das QSO und führen Sie STOP/Restore aus.</value>
+  </data>
+  <data name="AfterTXReturnToRXAndWaitForAnAddressedReply">
+    <value>Nach dem Senden: Zurück zum RX und auf eine adressierte Antwort warten.</value>
+  </data>
+  <data name="AfterTXReturnToRXAndReceiveTheCorrespondentSRST">
+    <value>Nach dem Senden: Zurück zum RX und Empfang des RST des Korrespondenten.</value>
+  </data>
+  <data name="StartTheNextCQSeriesAfterTheInterval">
+    <value>Starten Sie die nächste CQ-Serie nach dem Intervall.</value>
+  </data>
+  <data name="AfterTheAPIReply">
+    <value>nach der API-Antwort</value>
+  </data>
+  <data name="AfterSeparateConfirmationItCanRunABoundedAutomaticExchange">
+    <value>Nach separater Bestätigung kann ein begrenzter automatischer Austausch durchgeführt werden.</value>
+  </data>
+  <data name="AutomaticSTOPRestoreCompletedAfterTheStartupError">
+    <value>Automatischer Stopp/Wiederherstellung nach dem Startfehler abgeschlossen.</value>
+  </data>
+  <data name="AfterReceivingRSTPrepareAndTransmitTUN73SK">
+    <value>Nach dem Empfang von RST: TU 73 SK vorbereiten und senden.</value>
+  </data>
+  <data name="AfterCheckingAddressingAndQSOContext">
+    <value>Nach Überprüfung der Adressierung und des QSO-Kontexts.</value>
+  </data>
+  <data name="AfterChecksObserveTheQuietWindowBeforeTheFirstCQ">
+    <value>Nach den Überprüfungen: Beobachten Sie das Ruhefenster vor dem ersten CQ.</value>
+  </data>
+  <data name="AfterChecksContinuouslyListenForAnotherStationSCQ">
+    <value>Nach Überprüfungen: Kontinuierlich auf den CQ eines anderen Senders achten.</value>
+  </data>
+  <data name="SelectTheCorrespondentOnAReplyOtherwiseReturnToLongReceive">
+    <value>Bei einer Antwort den Korrespondenten auswählen; andernfalls zum längeren Empfang zurückkehren.</value>
+  </data>
+  <data name="SelectTheCorrespondentOnAReplyOtherwiseTransmitTheNextCQ">
+    <value>Wählen Sie den Korrespondenten in einer Antwort aus; Andernfalls senden Sie den nächsten CQ.</value>
+  </data>
+  <data name="TransmitTheFirstCQIfTheFrequencyRemainsQuiet">
+    <value>Senden Sie den ersten CQ, wenn die Frequenz ruhig bleibt.</value>
+  </data>
+  <data name="TheScenarioContinuesImmediatelyAfterAConfidentDecode">
+    <value>Das Szenario wird sofort nach einer sicheren Dekodierung fortgesetzt.</value>
+  </data>
+  <data name="SemiReplyPlan" xml:space="preserve"><value>Antwortvorschlag prüfen, bei Bedarf ändern und auf „Senden“ klicken.</value></data>
+  <data name="ReceiveStartedByTheOperator">
+    <value>Der Empfang wurde vom Bediener gestartet.</value>
+  </data>
+  <data name="ReceiveStoppedTheOriginalRadioStateWasRestored">
+    <value>Empfang gestoppt; der ursprüngliche Radiozustand wurde wiederhergestellt.</value>
+  </data>
+  <data name="ReceivingRSTAndCorrespondentDetails">
+    <value>Empfang von RST und Angaben des Korrespondenten</value>
+  </data>
+  <data name="CheckAddressingAndPrepareTheFirstReply">
+    <value>Überprüfen Sie die Adressierung und bereiten Sie die erste Antwort vor.</value>
+  </data>
+  <data name="ReviewThePreparedText">
+    <value>Überprüfen Sie den vorbereiteten Text</value>
+  </data>
+  <data name="CheckTheReplyAgainstLocalCWPolicyThenPermitTX">
+    <value>Überprüfen Sie die Antwort anhand der lokalen CW-Richtlinien und erlauben Sie dann die Übertragung.</value>
+  </data>
+  <data name="CheckCWPolicy">
+    <value>Überprüfen Sie die CW-Richtlinie</value>
+  </data>
+  <data name="ReviewTheSuggestedReplyAndSelectSend">
+    <value>Überprüfen Sie die vorgeschlagene Antwort und wählen Sie Senden.</value>
+  </data>
+  <data name="CheckThatTheCWFrequencyIsClearAndReviewTheSessionParameters">
+    <value>Überprüfen Sie, ob die CW-Frequenz klar ist, und überprüfen Sie die Sitzungsparameter.</value>
+  </data>
+  <data name="CheckThatTheCWFrequencyIsClearReviewTheSettingsAndStart">
+    <value>Überprüfen Sie, ob die CW-Frequenz frei ist, überprüfen Sie die Einstellungen und starten Sie die begrenzte Sitzung.</value>
+  </data>
+  <data name="CheckFrequencyWPMPOWERAndAIRobotParameters">
+    <value>Überprüfen Sie die Parameter Frequenz, WPM, POWER und AI-Roboter.</value>
+  </data>
+  <data name="CheckTheAIProviderAndBoundedSessionParameters">
+    <value>Überprüfen Sie den AI-Anbieter und die Parameter für begrenzte Sitzungen.</value>
+  </data>
+  <data name="ContinueAIScenario">
+    <value>KI-Szenario fortsetzen</value>
+  </data>
+  <data name="Radio">
+    <value>Funkgerät</value>
+  </data>
+  <data name="TheConversationContinuesWithTheCurrentSessionContext">
+    <value>Das Gespräch wird mit dem aktuellen Sitzungskontext fortgesetzt.</value>
+  </data>
+  <data name="PermissionToSendAddressedCWTextToTheProviderIsOff">
+    <value>Die Berechtigung zum Senden von adressiertem CW-Text an den Anbieter ist deaktiviert.</value>
+  </data>
+  <data name="AllowAddressedCWTextToBeSentToTheSelectedAIProvider">
+    <value>Ermöglicht das Senden von adressiertem CW-Text an den ausgewählten AI-Anbieter.</value>
+  </data>
+  <data name="RecognizeACallOrFragment">
+    <value>Erkennen Sie einen Anruf oder ein Fragment</value>
+  </data>
+  <data name="ManualCWTransmission">
+    <value>Manuelle CW-Übertragung</value>
+  </data>
+  <data name="SessionCompletedRadioRestored">
+    <value>Sitzung abgeschlossen; Funkgerät wiederhergestellt.</value>
+  </data>
+  <data name="TheSessionIsNotActiveCheckStatusAndTimeline">
+    <value>Die Sitzung ist nicht aktiv; Überprüfen Sie den Status und den Zeitplan.</value>
+  </data>
+  <data name="AIRobotSession">
+    <value>KI-Robotersitzung</value>
+  </data>
+  <data name="CQRobotSession">
+    <value>CQ-Robotersitzung</value>
+  </data>
+  <data name="SpeedMustBeAnIntegerFromN6ToN48WPM">
+    <value>Die Geschwindigkeit muss eine ganze Zahl zwischen 6 und 48 WPM sein.</value>
+  </data>
+  <data name="NextStepsDependOnReceivedCWAndTheAIReply">
+    <value>Die nächsten Schritte hängen vom empfangenen CW und der AI-Antwort ab.</value>
+  </data>
+  <data name="NextStepTransmitRSTAndOperatorDetails">
+    <value>Nächster Schritt: RST- und Betreiberdetails übertragen.</value>
+  </data>
+  <data name="ListenAnswerAnotherCQOrSendYourCQSeriesListenAgainQSO">
+    <value>Zuhören → einen weiteren CQ beantworten oder Ihre CQ-Serie senden → erneut zuhören → QSO → STOP.</value>
+  </data>
+  <data name="ListenAndReply">
+    <value>Zuhören und antworten</value>
+  </data>
+  <data name="ListenForTheFirstRecognizedCQOrACallAddressedToYou">
+    <value>Achten Sie auf den ersten erkannten CQ oder einen an Sie gerichteten Anruf.</value>
+  </data>
+  <data name="ListenIfTheFrequencyRemainsQuietProceedWithYourOwnCQ">
+    <value>Hören; Wenn die Frequenz ruhig bleibt, fahren Sie mit Ihrem eigenen CQ fort.</value>
+  </data>
+  <data name="ManualListeningHint" xml:space="preserve"><value>Empfang aktiv. Text eingeben und auf „Senden“ klicken.</value></data>
+  <data name="SemiListeningHint" xml:space="preserve"><value>Empfang aktiv. Der Antwortvorschlag lässt sich vor dem Senden bearbeiten.</value></data>
+  <data name="ListeningBeforeTheFirstCQ">
+    <value>Zuhören vor dem ersten CQ</value>
+  </data>
+  <data name="ListeningAndPreparingEditableSuggestions">
+    <value>Zuhören und bearbeitbare Vorschläge vorbereiten.</value>
+  </data>
+  <data name="TakeControlOfAgentFirst">
+    <value>Übernehmen Sie zuerst die Kontrolle über den Agenten.</value>
+  </data>
+  <data name="SelectAIRobotModeFirst">
+    <value>Wählen Sie zuerst den KI-Robotermodus.</value>
+  </data>
+  <data name="SelectQSORobotModeFirst">
+    <value>Wählen Sie zuerst den QSO-Robotermodus.</value>
+  </data>
+  <data name="ConfigureTheOperatorProfileFirst">
+    <value>Konfigurieren Sie zuerst das Betreiberprofil.</value>
+  </data>
+  <data name="StopTheActiveOperationFirstItsOperatingModeIsFixedUntilCompletion">
+    <value>Stoppen Sie zuerst den aktiven Vorgang. seine Betriebsart ist bis zur Fertigstellung festgelegt.</value>
+  </data>
+  <data name="EnableAIRobotInAISettingsFirst">
+    <value>Aktivieren Sie zuerst den KI-Roboter in den KI-Einstellungen.</value>
+  </data>
+  <data name="SaveTheOperatorCallsignBeforeAIPreview">
+    <value>Speichern Sie das Rufzeichen des Betreibers vor der AI-Vorschau.</value>
+  </data>
+  <data name="SaveTheOperatorCallsignBeforeEnablingSemiAutomaticMode">
+    <value>Speichern Sie das Rufzeichen des Bedieners, bevor Sie den halbautomatischen Modus aktivieren.</value>
+  </data>
+  <data name="TheAICredentialReferenceDoesNotMatchTheSelectedProvider">
+    <value>Die Referenz der AI-Anmeldeinformationen stimmt nicht mit dem ausgewählten Anbieter überein.</value>
+  </data>
+  <data name="PrepareAIReply">
+    <value>KI-Antwort vorbereiten</value>
+  </data>
+  <data name="TheCurrentOperatorRejectedTheControlHandoff">
+    <value>Der aktuelle Betreiber hat die Übergabe der Steuerung abgelehnt.</value>
+  </data>
+  <data name="OnlyAnApprovedReplyCanProceedToAutomaticTX">
+    <value>Nur eine genehmigte Antwort kann zur automatischen Übertragung übergehen.</value>
+  </data>
+  <data name="ControlReleasedDesktopContinuesObserving">
+    <value>Steuerung freigegeben; Desktop beobachtet weiter.</value>
+  </data>
+  <data name="ControlTransferredToThisDesktop">
+    <value>Die Steuerung wurde auf diesen Desktop übertragen.</value>
+  </data>
+  <data name="USBAudioInputLevelUpdated">
+    <value>USB-Audioeingangspegel aktualisiert.</value>
+  </data>
+  <data name="Level">
+    <value>Pegel: —</value>
+  </data>
+  <data name="OnlyAnEditableSuggestionIsGeneratedTXIsNotInvoked">
+    <value>Es wird nur ein bearbeitbarer Vorschlag generiert; TX wird nicht aufgerufen.</value>
+  </data>
+  <data name="FragmentReceivedButAddressedTUN73OrSKHasNotBeenRecognized">
+    <value>Fragment empfangen, aber adressiertes TU, 73 oder SK wurde noch nicht erkannt.</value>
+  </data>
+  <data name="FragmentReceivedButAnAddressedRSTExchangeHasNotBeenRecognizedYet">
+    <value>Fragment empfangen, aber ein adressierter RST-Austausch wurde noch nicht erkannt.</value>
+  </data>
+  <data name="FragmentReceivedButAReplyContainingBothCallsignsHasNotBeenRecognized">
+    <value>Fragment empfangen, aber eine Antwort mit beiden Rufzeichen wurde noch nicht erkannt.</value>
+  </data>
+  <data name="FragmentReceivedButAConfidentCQWithAValidCallsignHasNot">
+    <value>Fragment empfangen, aber ein sicheres CQ mit einem gültigen Rufzeichen wurde noch nicht erkannt.</value>
+  </data>
+  <data name="FrequencyMustBeAnIntegerFromN100000ToN500000000Hz">
+    <value>Die Frequenz muss eine ganze Zahl zwischen 100000 und 500000000 Hz sein.</value>
+  </data>
+  <data name="FrequencyAndModeAppliedAudioDecoderRestarted">
+    <value>Frequenz und Modus angewendet; Audio-Decoder neu gestartet.</value>
+  </data>
+  <data name="QSORobotFrequencyMustBeSpecifiedInHz">
+    <value>Die QSO-Roboterfrequenz muss in Hz angegeben werden.</value>
+  </data>
+  <data name="ADIFUpdated">
+    <value>ADIF aktualisiert</value>
+  </data>
+  <data name="AgentWillTransmitAndConfirmTheReturnToRX">
+    <value>Der Agent führt TX aus und bestätigt die Rückkehr zu RX.</value>
+  </data>
+  <data name="AgentDidNotConfirmFullRadioRestorationAfterTransmission">
+    <value>Der Agent hat die vollständige Funkwiederherstellung nach der Übertragung nicht bestätigt.</value>
+  </data>
+  <data name="AgentConnectsCATConfiguresCWRXAndOpensUSBAudio">
+    <value>Agent verbindet CAT, konfiguriert CW RX und öffnet USB-Audio.</value>
+  </data>
+  <data name="AgentConfirmedSTOPRestore">
+    <value>Agent bestätigte STOP/Wiederherstellung.</value>
+  </data>
+  <data name="AgentWillConfirmTheEndOfTransmissionAndReopenAudioReceive">
+    <value>Der Agent bestätigt das Ende der Übertragung und öffnet den Audioempfang erneut.</value>
+  </data>
+  <data name="AIREADY">
+    <value>KI · BEREIT</value>
+  </data>
+  <data name="AICOMPLETED">
+    <value>KI · ABGESCHLOSSEN</value>
+  </data>
+  <data name="AICORRESPONDENT">
+    <value>AI · KORRESPONDENT</value>
+  </data>
+  <data name="AIPREPARINGREPLY">
+    <value>KI · ANTWORT WIRD VORBEREITET</value>
+  </data>
+  <data name="AIReceivesOnlyOperatorApprovedDataTheKeyRemainsInWindowsCredential">
+    <value>AI empfängt nur vom Betreiber genehmigte Daten; Der Schlüssel verbleibt im Windows-Anmeldeinformationsmanager.</value>
+  </data>
+  <data name="AIIsPreparingAReply">
+    <value>AI bereitet eine Antwort vor</value>
+  </data>
+  <data name="AIRobotReady">
+    <value>KI-Roboter bereit</value>
+  </data>
+  <data name="AudioIsNotConfigured">
+    <value>Audio ist nicht konfiguriert</value>
+  </data>
+  <data name="AudioMonitorIsNotRunning">
+    <value>Audiomonitor läuft nicht.</value>
+  </data>
+  <data name="AutoTXIsOffRadioRestored">
+    <value>Auto-TX ist ausgeschaltet; Funkgerät wiederhergestellt.</value>
+  </data>
+  <data name="AutoTXDisarmedDecodingAndTheOperatorLogContinueRepliesAreNot">
+    <value>Auto-TX deaktiviert. Die Dekodierung und das Bedienerprotokoll werden fortgesetzt; Antworten werden nicht übermittelt.</value>
+  </data>
+  <data name="CATIsNotConfigured">
+    <value>CAT ist nicht konfiguriert</value>
+  </data>
+  <data name="CATConfirmedTXRXRadioRestored">
+    <value>CAT bestätigt TX→RX; Funkgerät wiederhergestellt</value>
+  </data>
+  <data name="CQIsNotPreparedCWReceiveMustStartSuccessfullyFirst">
+    <value>CQ ist nicht vorbereitet: Der CW-Empfang muss zuerst erfolgreich gestartet werden.</value>
+  </data>
+  <data name="CQSentManuallyListeningForAReplyContainingBothCallsigns">
+    <value>CQ manuell gesendet. Warten auf eine Antwort, die beide Rufzeichen enthält.</value>
+  </data>
+  <data name="CQSentListeningForAReplyAddressedToYourCallsign">
+    <value>CQ gesendet. Warten auf eine an Ihr Rufzeichen gerichtete Antwort.</value>
+  </data>
+  <data name="CQPrepared">
+    <value>CQ vorbereitet</value>
+  </data>
+  <data name="CQRobotStopped">
+    <value>CQ-Roboter gestoppt</value>
+  </data>
+  <data name="CQRobotIsAllowedOnlyInsideTheListedCWSegment">
+    <value>CQ-Roboter sind nur innerhalb des aufgeführten CW-Segments erlaubt.</value>
+  </data>
+  <data name="CWSENTReturnToRXNotConfirmed">
+    <value>CW GESENDET · Rückkehr zu RX nicht bestätigt</value>
+  </data>
+  <data name="CWSEQUENCECOMPLETEWaitingForRX">
+    <value>CW-SEQUENZ ABGESCHLOSSEN · Warten auf RX</value>
+  </data>
+  <data name="RadioIsNotConnected">
+    <value>Funkgerät ist nicht verbunden.</value>
+  </data>
+  <data name="QSOCompleted">
+    <value>QSO abgeschlossen</value>
+  </data>
+  <data name="QSOCompletedAndLoggedToADIF">
+    <value>QSO abgeschlossen und im ADIF protokolliert</value>
+  </data>
+  <data name="QSOCompletedResetTheScenarioAndWaitForTheNextCQ">
+    <value>QSO abgeschlossen. Nach dem Speichern im Logbuch können Sie ein neues CQ vorbereiten. Ein laufender Austausch bleibt erhalten.</value>
+  </data>
+  <data name="QSOLoggedWaitingForTheNextCQFromAnotherStation">
+    <value>QSO protokolliert; Warten auf den nächsten CQ von einer anderen Station.</value>
+  </data>
+  <data name="QSOLoggedListeningBeforeTheNextCQSeries">
+    <value>QSO protokolliert; Hören vor der nächsten CQ-Serie.</value>
+  </data>
+  <data name="QsoRobotReadyUpper">
+    <value>QSO-ROBOTER · BEREIT</value>
+  </data>
+  <data name="QSORobotCapabilityIsAvailableButTXIsNotArmed">
+    <value>QSO-Roboterfunktion ist verfügbar, aber TX ist nicht scharfgeschaltet</value>
+  </data>
+  <data name="QSORobotCapabilityIsUnavailableRestartCWCopilotAgentExe">
+    <value>Die QSO-Roboterfunktion ist nicht verfügbar. Starten Sie CWCopilot.Agent.exe neu.</value>
+  </data>
+  <data name="QSORobotTXIsDisabledOnAgent">
+    <value>QSO-Roboter-TX ist auf dem Agent deaktiviert</value>
+  </data>
+  <data name="RXPASSIVERECEIVE">
+    <value>RX · PASSIVEMPFANG</value>
+  </data>
+  <data name="RXNOTTRANSMITTING">
+    <value>RX · KEINE SENDUNG</value>
+  </data>
+  <data name="RXRECEIVE">
+    <value>RX · EMPFANG</value>
+  </data>
+  <data name="RXTEXTNOTREADY">
+    <value>RX · TEXT NOCH NICHT BEREIT</value>
+  </data>
+  <data name="RXSelectCorrespondentAIReplyLocalPolicyTXRXSTOP">
+    <value>RX → Korrespondenten auswählen → AI-Antwort → lokale Richtlinie → TX → RX → STOP.</value>
+  </data>
+  <data name="SQLMustBeAnIntegerFromN0ToN255">
+    <value>SQL muss eine Ganzzahl von 0 bis 255 sein.</value>
+  </data>
+  <data name="STOPAcceptedByAgent">
+    <value>STOP vom Agenten akzeptiert.</value>
+  </data>
+  <data name="TXTRANSMITTING">
+    <value>TX · SENDUNG</value>
+  </data>
+  <data name="TXONAIR">
+    <value>TX · AUF SENDUNG</value>
+  </data>
+  <data name="TXCOMPLETECATConfirmedReturnToRX">
+    <value>TX ABGESCHLOSSEN · CAT bestätigte Rückkehr zu RX</value>
+  </data>
+  <data name="TXSTOPPEDRestoring">
+    <value>TX GESTOPPT · Wiederherstellung läuft</value>
+  </data>
+  <data name="TXSTOPPEDCATConfirmedReturnToRX">
+    <value>TX GESTOPPT · CAT bestätigte Rückkehr zu RX</value>
+  </data>
+  <data name="TXREJECTEDTransmissionNotConfirmed">
+    <value>TX ABGELEHNT · Übertragung nicht bestätigt</value>
+  </data>
+  <data name="TXINTERRUPTEDRadioRestorationNotConfirmed">
+    <value>TX UNTERBROCHEN · Wiederherstellung des Funkgeräts nicht bestätigt</value>
+  </data>
+  <data name="TXINTERRUPTEDRunningSTOPRestore">
+    <value>TX UNTERBRECHT · STOP/Restore wird ausgeführt</value>
+  </data>
+  <data name="TXWatchdogExceededTheEstimatedDeadlineAndRequestedSTOPRestore">
+    <value>TX-Watchdog hat die geschätzte Frist überschritten und STOP/Wiederherstellung angefordert.</value>
+  </data>
+  <data name="Loading">
+    <value>Wird geladen…</value>
+  </data>
+  <data name="LoadingTheActiveStation">
+    <value>Laden der aktiven Station…</value>
+  </data>
+  <data name="LocalValuesAreNeverIncludedInThePublicRepository">
+    <value>Lokale Werte werden niemals in das öffentliche Repository aufgenommen.</value>
+  </data>
+  <data name="TheSelectedAPIConnectionHasNotBeenTestedYet">
+    <value>Die ausgewählte API-Verbindung wurde noch nicht getestet.</value>
+  </data>
+  <data name="NoKeyIsRequired">
+    <value>Es ist kein Schlüssel erforderlich.</value>
+  </data>
+  <data name="TheOfflineTestHasNotBeenRunYet">
+    <value>Der Offline-Test wurde noch nicht durchgeführt.</value>
+  </data>
+  <data name="EvenMachineTimingWithoutPausesOrSpeedDrift">
+    <value>Gleichmäßiges Maschinentiming ohne Pausen oder Geschwindigkeitsabweichungen.</value>
+  </data>
+  <data name="USBAudioInputIsNotConfigured">
+    <value>Der USB-Audioeingang ist nicht konfiguriert</value>
+  </data>
+  <data name="OptionalKeySaved">
+    <value>Optionaler Schlüssel gespeichert.</value>
+  </data>
+  <data name="KeySavedInWindowsCredentialManager">
+    <value>Schlüssel im Windows-Anmeldeinformations-Manager gespeichert.</value>
+  </data>
+  <data name="YourAPIKeyIsRequired">
+    <value>Ihr API-Schlüssel ist erforderlich.</value>
+  </data>
+  <data name="SavedUSBAudioInput">
+    <value>Gespeicherter USB-Audioeingang</value>
+  </data>
+  <data name="SelectTheCOMPortAndUSBAudioInputNearAgent">
+    <value>Wählen Sie den COM-Port und den USB-Audioeingang in der Nähe von Agent aus.</value>
+  </data>
+  <data name="AISettingsSavedTheUserKeyIsStoredInWindowsCredentialManager">
+    <value>AI-Einstellungen gespeichert; Der Benutzerschlüssel wird im Windows-Anmeldeinformationsmanager gespeichert.</value>
+  </data>
+  <data name="AIHistoryMustContainFromN1ToN20Turns">
+    <value>Der AI-Verlauf muss 1 bis 20 Runden umfassen.</value>
+  </data>
+  <data name="OperationCancelled">
+    <value>Vorgang abgebrochen</value>
+  </data>
+  <data name="CWSpeedMustBeAnIntegerFromN6ToN48WPM">
+    <value>Die CW-Geschwindigkeit muss eine ganze Zahl zwischen 6 und 48 WPM sein.</value>
+  </data>
+  <data name="CATSpeedMustBeFromN300ToN921600">
+    <value>Die CAT-Geschwindigkeit muss zwischen 300 und 921600 liegen.</value>
+  </data>
+  <data name="OfflineProviderReadyAutomaticExchangeStartsOnlyAfterAIRobotIsStarted">
+    <value>Offline-Anbieter bereit. Der automatische Austausch beginnt erst, nachdem der KI-Roboter gestartet und scharfgeschaltet wurde.</value>
+  </data>
+  <data name="StationSummary">
+    <value>Station: {0} · {1}</value>
+  </data>
+  <data name="LoadingSettings">
+    <value>Einstellungen werden geladen</value>
+  </data>
+  <data name="CWCopilotOfflineTest">
+    <value>CWCopilot-Offline-Test</value>
+  </data>
+  <data name="OllamaLocal">
+    <value>Ollama (lokal)</value>
+  </data>
+  <data name="LMStudioLocal">
+    <value>LM Studio (lokal)</value>
+  </data>
+  <data name="LlamaCppServerLocal">
+    <value>llama.cpp-Server (lokal)</value>
+  </data>
+  <data name="OtherOpenAICompatibleServer">
+    <value>Anderer OpenAI-kompatibler Server</value>
+  </data>
+  <data name="ConnectionLocalSimulationMode"><value>Virtuelle Station — Simulator läuft auf diesem Computer</value></data>
+  <data name="ConnectionRemoteSimulationMode"><value>Entfernte virtuelle Station — Simulator läuft über das Netzwerk</value></data>
+  <data name="LegacySimulationConnectionRequiresReconfiguration"><value>Diese alte Simulator-Verbindung muss durch die Adresse eines normalen Virtual Agent ersetzt werden. Wählen Sie Lokal oder Entfernt, prüfen Sie die Agent-Adresse und speichern Sie.</value></data>
+  <data name="AccessToken"><value>Zugriffstoken</value></data>
+  <data name="SimulatorRequiresVirtualStationTitle"><value>Virtuelle Station erforderlich</value></data>
+  <data name="SimulatorRequiresVirtualStationHeading"><value>Der Testkorrespondent benötigt ein virtuelles Funkgerät</value></data>
+  <data name="SimulatorRequiresVirtualStationBody"><value>Der aktuelle Agent steuert ein echtes Funkgerät. Wählen Sie eine virtuelle Station, um die Steuerung des Testkorrespondenten zu öffnen.</value></data>
+  <data name="ChooseVirtualStation"><value>Virtuelle Station wählen</value></data>
+  <data name="StartupSimulatorExecutableMissing"><value>Die ausführbare Simulator-Datei fehlt im Paket.</value></data>
+  <data name="StartupStartingLocalSimulator"><value>Lokaler Simulator wird gestartet…</value></data>
+  <data name="SimulatorControlConnecting"><value>Verbindung zur Simulatorsteuerung wird hergestellt…</value></data>
+  <data name="DefaultVirtualStationName"><value>Virtuelle Station</value></data>
+  <data name="StationTransportRemote"><value>{0} · {1} · entfernt</value></data>
+  <data name="StationTransportLocal"><value>{0} · {1} · lokal</value></data>
+  <data name="SavingProfile"><value>Profil wird gespeichert</value></data>
+  <data name="SavingCwStyle"><value>CW-Stil wird gespeichert</value></data>
+  <data name="SavingAiSettings"><value>AI-Einstellungen werden gespeichert</value></data>
+  <data name="DeletingAiKey"><value>AI-Schlüssel wird gelöscht</value></data>
+  <data name="RunningAiOfflineTest"><value>AI-Offline-Test wird ausgeführt</value></data>
+  <data name="TestingAiConnection"><value>AI-Verbindung wird geprüft</value></data>
+  <data name="AiOfflineAuditSummary"><value>Richtlinie: {0}; Netzwerk: {1}; TX: nicht verfügbar; {2} Zeichen; {3:0.0} s; freigegebene Profilfelder: {4}.</value></data>
+  <data name="AiConnectionTestSummary"><value>{0}: Verbindung funktioniert; {1:0.0} s, Antwort empfangen ({2} Zeichen). TX wurde nicht verwendet.</value></data>
+  <data name="RadioComPortNotConfigured"><value>{0}: COM-Port ist nicht konfiguriert</value></data>
+  <data name="NewStation"><value>Neue Station</value></data>
+  <data name="NewStationNumber"><value>Neue Station {0}</value></data>
+  <data name="StationNumber"><value>Station {0}</value></data>
+  <data name="DigestIntervalLabel"><value>Zusammenfassungsintervall</value></data>
+  <data name="MinimumIntervalLabel"><value>Mindestintervall</value></data>
+  <data name="FrequencyUnknown"><value>Frequenz unbekannt</value></data>
+  <data name="ControlHandoffAwaitingReply"><value>ÜBERGABEANFRAGE · Antwort von {0} wird erwartet</value></data>
+  <data name="SimulationCorrespondentExplanation"><value>Dies ist die Gegenstation. Das hier gesendete CW wird im CWCopilot-Hauptfenster – Ihrer Station – empfangen. Beide Fenster können gleichzeitig bedient werden; echtes Funkgerät und PTT werden nicht verwendet.</value></data>
+  <data name="VirtualCorrespondent"><value>Virtuelle Gegenstation</value></data>
+  <data name="CorrespondentStation"><value>Station der Gegenstelle</value></data>
+  <data name="CorrespondentReady"><value>Sendebereit</value></data>
+  <data name="CorrespondentTransmitting"><value>CW wird gesendet · {0:0}% · insgesamt {1:0.0} s</value></data>
+  <data name="CorrespondentPaused"><value>Szenario pausiert</value></data>
+  <data name="CorrespondentUnavailable"><value>Simulator nicht erreichbar</value></data>
+  <data name="ScenarioGeneratedCw"><value>Vom Szenario erzeugtes CW</value></data>
+  <data name="CorrespondentTransmissionText"><value>Sendetext der Gegenstation</value></data>
+  <data name="TransmitVirtualCw"><value>CW senden</value></data>
+  <data name="StartCorrespondentScenario"><value>Szenario der Gegenstation starten</value></data>
+  <data name="EventSimulationRxStarted"><value>Das virtuelle CW-Signal wird gesendet.</value></data>
+  <data name="EventSimulationRxCompleted"><value>Die Übertragung des virtuellen CW-Signals ist abgeschlossen.</value></data>
+  <data name="EventSimulationRxCancelled"><value>Die Übertragung des virtuellen CW-Signals wurde abgebrochen.</value></data>
+  <data name="EventSimulationRxDecoded"><value>Die virtuelle CW-Nachricht wurde dekodiert.</value></data>
+  <data name="SimulationCorrespondentWpm"><value>WPM der Gegenstation</value></data>
+  <data name="SimulationAutomaticReplies"><value>Automatische Antworten</value></data>
+  <data name="SimulationCorrespondentCallsignInvalid"><value>Das synthetische Rufzeichen der Gegenstation muss 3–16 ASCII-Buchstaben, Ziffern oder '/' enthalten.</value></data>
+  <data name="SimulationCorrespondentWpmInvalid"><value>Die Geschwindigkeit der Gegenstation muss zwischen 5 und 60 WPM liegen.</value></data>
+  <data name="QsoSuggestionCallCq"><value>CQ ist vorbereitet und bearbeitbar. Zum Übertragen klicken Sie auf „Senden“.</value></data>
+  <data name="QsoSuggestionAnswerCq"><value>CQ und das Rufzeichen der rufenden Station wurden erkannt. Eine Antwort ist vorbereitet.</value></data>
+  <data name="QsoSuggestionSendExchange"><value>Ihr Rufzeichen wurde im empfangenen Text erkannt. RST und Profildaten sind vorbereitet.</value></data>
+  <data name="QsoSuggestionCloseQso"><value>Der Abschlussaustausch ist vorbereitet.</value></data>
+  <data name="CqRobotArmingCancelled"><value>Das Aktivieren des CQ-Robots wurde vom Operator abgebrochen.</value></data>
+  <data name="AiRobotArmingCancelled"><value>Das Aktivieren des AI-Robots wurde vom Operator abgebrochen.</value></data>
+  <data name="QsoRobotCqPlan"><value>1. Frequenz abhören; der erste CQ ist nach {0} Sekunden Ruhe erlaubt.&#xA;2. Bei einem fremden CQ sofort eine Antwort vorbereiten und ein QSO durchführen.&#xA;3. Bleibt die Frequenz frei, bis zu {1} CQ-Rufe senden und jeweils {2} Sekunden auf Antwort warten.&#xA;4. Ohne Antwort erneut {3} Sekunden hören und dann eine neue CQ-Serie starten.&#xA;5. Nach jedem QSO wieder warten; Auto-TX nur durch STOP, eine Sperre oder das Sitzungslimit beenden.</value></data>
+  <data name="QsoRobotReplyOnlyPlan"><value>1. Frequenz dauerhaft abhören und dekodieren; eigene CQ-Rufe sind deaktiviert.&#xA;2. Bei einem fremden CQ automatisch ein Standard-QSO durchführen.&#xA;3. Das QSO in ADIF protokollieren und auf den nächsten CQ warten.&#xA;4. Auto-TX nur durch STOP, eine Sperre oder das Sitzungslimit beenden.</value></data>
+  <data name="RobotPassiveResult"><value>Ergebnis: {0}. Auto-TX deaktiviert; CAT und USB-Audioempfang bleiben aktiv.</value></data>
+  <data name="RobotRestoredResult"><value>Ergebnis: {0}. STOP/Wiederherstellung abgeschlossen; das Audit enthält nur Metadaten.</value></data>
+  <data name="CqRobotDisarmedAudit"><value>CQ-Robot deaktiviert: Ergebnis={0}, TX={1}; passiver RX läuft weiter.</value></data>
+  <data name="AiRobotNotReady"><value>AI-Robot ist nicht bereit: {0}</value></data>
+  <data name="ListenOnlyFor"><value>Nur auf {0} hören.</value></data>
+  <data name="AiRobotOwnCqPlanLine"><value>2. Bleibt die Frequenz frei, bis zu {0} CQ-Rufe pro Serie senden und zu RX zurückkehren.</value></data>
+  <data name="AiRobotNoOwnCqPlanLine"><value>2. Keinen eigenen CQ senden; auf einen fremden Ruf warten.</value></data>
+  <data name="AiRobotPlan"><value>1. CW abhören und dekodieren.&#xA;{0}&#xA;3. Eine Gegenstation für das aktuelle Gespräch auswählen.&#xA;4. Antworten über {1} erzeugen und die lokale CW-Richtlinie anwenden.&#xA;5. Höchstens {2} AI-Antworten senden und danach jeweils zu RX zurückkehren.&#xA;6. Bei STOP, Fehler, Limit oder Zeitüberschreitung TX deaktivieren und das Funkgerät wiederherstellen.</value></data>
+  <data name="AiRobotResult"><value>Ergebnis: {0}; gesendete Antworten: {1}.</value></data>
+  <data name="UsbAudioSaved"><value>USB-Audio gespeichert</value></data>
+  <data name="CwTextLength"><value>CW-Text muss zwischen 1 und {0} Zeichen enthalten.</value></data>
+  <data name="CwMaximumDuration"><value>Die geschätzte CW-Dauer darf {0} Sekunden nicht überschreiten.</value></data>
+  <data name="CqRobotLimits"><value>Grenzen prüfen: WPM 6–48, Leistung 0–255, CQ 1–3, Ruhe 0–3600, Antwort 5–120, Pause 5–7200 und Sitzung 30–28800 Sekunden.</value></data>
+  <data name="AiRobotLimits"><value>Prüfen Sie die CW-Frequenz und die Einstellungen. Tempo 6–48 WPM, Leistung 0–255, Sitzung 30–28800 s, Antworten 1–{0}, CQ-Rufe 1–3, Ruhe 0–3600 s, Wartezeit 5–120 s und Zyklus 5–7200 s. Für regelmäßige CQ-Rufe das Rufzeichen der Gegenstation leer lassen.</value></data>
+  <data name="AiReplyLimitLabel"><value>Antworten (1–{0})</value></data>
+  <data name="RobotRemainingSeconds"><value> · noch {0:0} s</value></data>
+  <data name="QsoRobotActiveState"><value>QSO-ROBOT AKTIV · {0}{1}</value></data>
+  <data name="NextCqWithoutCountdown"><value>Nächster Schritt: CQ {0}/{1}.</value></data>
+  <data name="ReplyOrNextCqWithoutCountdown"><value>Bei Antwort QSO starten; sonst CQ {0}/{1}.</value></data>
+  <data name="AiRobotTransmittingCq"><value>AI-Robot sendet CQ</value></data>
+  <data name="AiRobotTransmitting"><value>AI-Robot sendet</value></data>
+  <data name="AiTxInterruptedRestoreNotConfirmed"><value>AI TX UNTERBROCHEN · Funkgerätwiederherstellung nicht bestätigt</value></data>
+  <data name="AiTxCompleteRxConfirmed"><value>AI TX ABGESCHLOSSEN · CAT bestätigte Rückkehr zu RX</value></data>
+  <data name="AiCwSentRxNotConfirmed"><value>AI CW GESENDET · Rückkehr zu RX nicht bestätigt</value></data>
+  <data name="AiRobotTxRxConfirmed"><value>AI-Robot · TX→RX bestätigt</value></data>
+  <data name="AiRobotRestoreNotConfirmed"><value>AI-Robot · Funkgerätwiederherstellung nicht bestätigt</value></data>
+  <data name="RestoreClosingFailed"><value>Wiederherstellung beim Schließen nicht bestätigt: {0}</value></data>
+  <data name="ControlLost"><value>Steuerung verloren: {0}</value></data>
+  <data name="HandoffResultFailed"><value>Das Ergebnis der Steuerungsübergabe konnte nicht abgerufen werden: {0}</value></data>
+  <data name="HandoffFailed"><value>Steuerungsübergabe nicht abgeschlossen: {0}</value></data>
+  <data name="QsoAssistantRejectedFragment"><value>Der QSO-Assistent hat das Fragment abgelehnt: {0}</value></data>
+  <data name="LocalPolicyNoTxText"><value>Die lokale Richtlinie hat keinen TX-Text vorbereitet: {0}.</value></data>
+  <data name="TxControlEstimate"><value>TX-Steuerung: geschätzte Signaldauer {0:F1} s; Notfallgrenze {1:F1} s</value></data>
+  <data name="TxControlElapsed"><value>TX-Steuerung: {0:F1} s vergangen; Notfall-STOP in {1:F1} s</value></data>
+  <data name="QsoRobotTxRxConfirmed"><value>QSO-Roboter · TX→RX bestätigt</value></data>
+  <data name="QsoRobotRestoreNotConfirmed"><value>QSO-Roboter · Wiederherstellung des Funkgeräts nicht bestätigt</value></data>
+  <data name="QsoLogCount"><value>{0} QSO · ADIF</value></data>
+  <data name="WorkedBeforeBadge"><value>BEREITS GEARBEITET</value></data>
+  <data name="WorkedBeforeReason"><value>{1}</value></data>
+  <data name="WorkedBeforeReasonAt"><value>{1} · {2:dd.MM HH:mm}</value></data>
+  <data name="WorkedBeforeReservedBadge"><value>BELEGT</value></data>
+  <data name="WorkedBeforeReservedReason"><value>{1} · andere automatische Sitzung</value></data>
+  <data name="WorkedBeforeOtherBandBadge"><value>ANDERES BAND</value></data>
+  <data name="WorkedBeforeOtherBandReason"><value>{1} → aktuell {2}</value></data>
+  <data name="UnknownBand"><value>unbekanntes Band</value></data>
+  <data name="SemiWorkedBeforeWarning"><value>{0} wurde auf {1} bereits gearbeitet. Die Antwort ist zur Prüfung vorbereitet; das Senden ist eine ausdrückliche Bedienerfreigabe.</value></data>
+  <data name="SemiWorkedBeforeTimeline"><value>Worked-before-Warnung für {0} auf {1}; halbautomatische Freigabe bleibt möglich.</value></data>
+  <data name="WorkedBeforeWindowLabel"><value>Worked-before-Zeitfenster, Stunden</value></data>
+  <data name="WorkedBeforeWindowHint"><value>Automatische Modi überspringen dasselbe normalisierte Rufzeichen auf demselben Band in diesem Zeitfenster. Null deaktiviert den gespeicherten Verlauf; der Schutz der aktuellen Sitzung bleibt aktiv.</value></data>
+  <data name="WorkedBeforeWindowInvalid"><value>Das Worked-before-Zeitfenster muss zwischen 0 und 8760 Stunden liegen.</value></data>
+  <data name="RobotWorkedBeforeSkipped"><value>{0} auf {1} übersprungen: diese Station wurde auf diesem Band bereits gearbeitet.</value></data>
+  <data name="RepeatedQsoPolicy"><value>Richtlinie für wiederholte QSOs</value></data>
+  <data name="SavingOperatingPreferences"><value>Betriebseinstellungen werden gespeichert</value></data>
+  <data name="StopAfterCurrentQso"><value>Nach aktuellem QSO stoppen</value></data>
+  <data name="StopAfterCurrentQsoRequested"><value>Stopp nach aktuellem QSO angefordert</value></data>
+  <data name="StopAfterCurrentQsoCompleted"><value>Sanfter Stopp abgeschlossen</value></data>
+  <data name="RobotWillStopAfterCurrentQso"><value>Der Roboter beendet das aktuelle QSO, kehrt zu RX zurück und wählt keinen neuen Partner.</value></data>
+  <data name="RobotRetryAndCooldown"><value>Wiederholungen und Schutzpause</value></data>
+  <data name="ExchangeTimeoutSeconds"><value>Exchange-Timeout, Sekunden</value></data>
+  <data name="ClosingTimeoutSeconds"><value>Closing-Timeout, Sekunden</value></data>
+  <data name="MaximumPhaseRetries"><value>Wiederholungen je Phase</value></data>
+  <data name="CooldownSeconds"><value>Schutzpause, Sekunden</value></data>
+  <data name="RobotRetrySettingsHint"><value>Fehlerhafte oder fremde Decodes setzen den Phasentimer nicht zurück. Nach dem Limit folgt eine sichere RX-Pause.</value></data>
+  <data name="RobotRetrySettingsInvalid"><value>Timeouts müssen 5–300 Sekunden, Wiederholungen 0–5 und die Schutzpause 1–300 Sekunden betragen.</value></data>
+  <data name="WaitingForCorrespondentExchange"><value>Auf den Austausch der Gegenstation warten</value></data>
+  <data name="WaitingForCorrespondentClosing"><value>Auf den Abschluss der Gegenstation warten</value></data>
+  <data name="RepeatingCurrentQsoPhase"><value>Aktuelle QSO-Phase wiederholen</value></data>
+  <data name="WaitingAfterQsoPhaseRetry"><value>Nach Wiederholung der QSO-Phase warten</value></data>
+  <data name="RobotCooldown"><value>RX-Schutzpause</value></data>
+  <data name="WaitForExchangeOrRepeatCurrentPhase"><value>Auf einen adressierten Austausch warten; die Phase erst nach Timeout wiederholen.</value></data>
+  <data name="WaitForClosingOrRepeatCurrentPhase"><value>Auf einen adressierten Abschluss warten; die Phase erst nach Timeout wiederholen.</value></data>
+  <data name="AfterRetryReturnToRXAndContinueTheSamePhase"><value>Nach der Wiederholung zu RX zurückkehren und dieselbe Phase fortsetzen.</value></data>
+  <data name="WaitForValidAddressedResponseBeforeRetryLimit"><value>Bis zum begrenzten Wiederholungslimit auf eine gültige adressierte Antwort warten.</value></data>
+  <data name="AfterCooldownReturnToSafeListening"><value>Nach der Schutzpause zum sicheren Empfang zurückkehren.</value></data>
+  <data name="RepeatCurrentQsoPhase"><value>Aktuelle QSO-Phase wiederholen</value></data>
+  <data name="OnlyIfThePhaseTimerExpires"><value>Nur wenn der Phasentimer ohne gültige adressierte Antwort abläuft.</value></data>
+  <data name="EnterSafeCooldown"><value>Sichere RX-Schutzpause beginnen</value></data>
+  <data name="AfterTheConfiguredRetryLimit"><value>Nach Ausschöpfen des eingestellten Wiederholungslimits.</value></data>
+  <data name="IfExhausted"><value>Wenn ausgeschöpft</value></data>
+  <data name="TheSamePhaseDeadlineStartsAgain"><value>Der begrenzte Timer derselben Phase startet erneut.</value></data>
+  <data name="AutomaticRepliesArePausedToPreventAnImmediateRepeat"><value>Automatische Antworten pausieren, um eine sofortige Wiederholung zu verhindern.</value></data>
+  <data name="CooldownExchangeRetriesExhausted"><value>Nach allen Wiederholungen wurde kein adressierter Austausch empfangen. Automatisches TX pausiert bis zum erneuten Empfang.</value></data>
+  <data name="CooldownClosingRetriesExhausted"><value>Nach allen Wiederholungen wurde keine adressierte QSO-Abschlussbestätigung empfangen. Automatisches TX pausiert bis zum erneuten Empfang.</value></data>
+  <data name="CooldownQsoRetriesExhausted"><value>Nach allen Wiederholungen wurde keine gültige adressierte Antwort empfangen. Automatisches TX pausiert bis zum erneuten Empfang.</value></data>
+  <data name="CooldownDuplicatePrevented"><value>{0} auf {1} wurde zum Schutz vor einem doppelten QSO übersprungen. Während der Pause bleibt der Roboter auf RX.</value></data>
+  <data name="CooldownAfterSuccessfulQso"><value>Das QSO wurde abgeschlossen und protokolliert. Eine kurze RX-Pause verhindert eine sofortige Doppelverbindung.</value></data>
+  <data name="ReturnToSafeListening"><value>Zum sicheren Empfang zurückkehren</value></data>
+  <data name="NoAutomaticTXOccursDuringCooldown"><value>Während der Schutzpause findet kein automatisches TX statt.</value></data>
+  <data name="TheScenarioRestartsFromListening"><value>Das Szenario startet wieder im Empfang.</value></data>
+  <data name="OnCompletion"><value>Nach Abschluss</value></data>
+  <data name="CompleteCurrentQso"><value>Aktuelles QSO abschließen</value></data>
+  <data name="NoNewCorrespondentWillBeSelected"><value>Keine neue Gegenstation wird gewählt.</value></data>
+  <data name="CurrentQso"><value>Aktuelles QSO</value></data>
+  <data name="AutomaticTXWillBeDisarmed"><value>Automatisches TX wird deaktiviert.</value></data>
+  <data name="AiRobotConfigurationRequired"><value>AI-Einrichtung erforderlich</value></data>
+  <data name="OpenAiSettings"><value>AI-Einstellungen öffnen</value></data>
+  <data name="AiRobotModelMissing"><value>Wählen Sie in den AI-Einstellungen die genaue Modellkennung.</value></data>
+  <data name="AiRobotCredentialMissing"><value>Speichern Sie den API-Schlüssel des gewählten Anbieters in den AI-Einstellungen.</value></data>
+  <data name="AiRobotEndpointMissing"><value>Geben Sie den Endpunkt des lokalen oder kompatiblen Anbieters an.</value></data>
+  <data name="QsoCompletionBannerTitle"><value>QSO ABGESCHLOSSEN</value></data>
+  <data name="QsoCompletionBannerTitleWithCallsign"><value>QSO MIT {0} ABGESCHLOSSEN</value></data>
+  <data name="QsoCompletionLoggedDetail"><value>Zurück auf RX und in ADIF protokolliert. Das Sendefeld wurde geleert, um eine versehentliche Wiederholung zu verhindern.</value></data>
+  <data name="QsoCompletionNotLoggedDetail"><value>Zurück auf RX. Die ADIF-Protokollierung ist fehlgeschlagen; das Sendefeld wurde geleert.</value></data>
+  <data name="QsoCompletionLoggedRobotListening"><value>Zurück auf RX und in ADIF protokolliert. Vor dem weiteren Empfang läuft ein kurzes Abschluss-Schutzfenster.</value></data>
+  <data name="RepeatedClosingDetected"><value>Die Gegenstation hat 73/SK wiederholt. Eine Abschlusswiederholung ist vorbereitet; ADIF wird nicht doppelt geschrieben.</value></data>
+  <data name="RepeatedClosingSentStillListening"><value>Der Abschluss wurde ohne neuen ADIF-Eintrag wiederholt. Zurück auf RX.</value></data>
+  <data name="Repeated73WillReceiveOneClosingReply"><value>Das QSO wird nicht doppelt protokolliert. Während des Schutzfensters ist eine Antwort auf ein erneut adressiertes 73/SK zulässig.</value></data>
+  <data name="AiReplyNotSent"><value>AI · ANTWORT NICHT GESENDET</value></data>
+  <data name="AiReplyRejectedByLocalPolicy"><value>Der Anbieter hat geantwortet, aber die lokale CW-Sicherheitsrichtlinie hat den Text abgelehnt.</value></data>
+  <data name="AiPolicyEmptyReply"><value>Der AI-Anbieter hat leer geantwortet. Es wurde nichts gesendet; der Empfang läuft weiter.</value></data>
+  <data name="AiPolicyBodyTooLong"><value>Die AI-Antwort ist länger als der zulässige CW-Text. Es wurde nichts gesendet.</value></data>
+  <data name="AiPolicyUnsupportedCharacter"><value>Die AI-Antwort enthält Zeichen, die nicht sicher als CW gesendet werden können.</value></data>
+  <data name="AiPolicyUnexpectedCallsign"><value>Die AI-Antwort enthält ein Rufzeichen außerhalb der erwarteten Hülle. Zur Vermeidung falscher Adressierung wurde nichts gesendet.</value></data>
+  <data name="AiPolicyMessageTooLong"><value>Die vollständige adressierte AI-Antwort überschreitet die Nachrichtenbegrenzung.</value></data>
+  <data name="AiPolicyMessageNotCwSafe"><value>Die AI-Antwort konnte nicht in einen sicheren CW-Tastplan umgesetzt werden.</value></data>
+  <data name="AiPolicyDurationTooLong"><value>Die AI-Antwort würde TX länger als zulässig aktiv halten. Es wurde nichts gesendet.</value></data>
+  <data name="AiPolicyNotAddressed"><value>Das decodierte Fragment ist nicht sicher an das aktuelle AI-QSO adressiert. Der Empfang läuft weiter.</value></data>
+  <data name="AiPolicyGenericRejection"><value>Die AI-Antwort hat die lokale CW-Richtlinie nicht bestanden. Der Diagnosecode wurde protokolliert.</value></data>
+  <data name="AiRobotControlRoleRequired"><value>Diese Verbindung darf keinen Roboter starten. Verwenden Sie die Rolle Robot oder ändern Sie die vertrauenswürdige LAN-Zugriffsrichtlinie des Agent.</value></data>
+  <data name="ProductStartupTitle" xml:space="preserve"><value>CWCopilot — Start</value></data>
+  <data name="ProductTrainingRoom" xml:space="preserve"><value>Trainingsfunk</value></data>
+  <data name="ProductTrainingHeading" xml:space="preserve"><value>Echtes CW. Virtueller Funk.</value></data>
+  <data name="ProductTrainingExplanation" xml:space="preserve"><value>Das normale Funkgerät, der Decoder und das Logbuch nutzen virtuelles Audio. Ihr eigenes Rufzeichen bleibt privat gespeichert und wird an die Teilnehmer dieses Trainingsfunks gesendet.</value></data>
+  <data name="ProductCreateOrJoin" xml:space="preserve"><value>Trainingsfunk erstellen / beitreten</value></data>
+  <data name="ProductSecondStation" xml:space="preserve"><value>Zweite Station öffnen</value></data>
+  <data name="ProductSecondStationOpening" xml:space="preserve"><value>Eine weitere Station mit eigenem Rufzeichen, Einstellungen und Trainingslogbuch wird geöffnet.</value></data>
+  <data name="ProductConditions" xml:space="preserve"><value>Funkbedingungen</value></data>
+  <data name="ProductCleanSignal" xml:space="preserve"><value>Sauberes Signal</value></data>
+  <data name="ProductNoisySignal" xml:space="preserve"><value>Verrauschter Funk</value></data>
+  <data name="ProductFading" xml:space="preserve"><value>Fading</value></data>
+  <data name="ProductApplyConditions" xml:space="preserve"><value>Bedingungen anwenden</value></data>
+  <data name="ProductFaultTesting" xml:space="preserve"><value>Ausfälle dieser Trainingsstation testen</value></data>
+  <data name="ProductCatDisconnected" xml:space="preserve"><value>CAT getrennt</value></data>
+  <data name="ProductAudioDisconnected" xml:space="preserve"><value>USB-Audio getrennt</value></data>
+  <data name="ProductCatDelayed" xml:space="preserve"><value>CAT-Antwort um 3 Sekunden verzögert</value></data>
+  <data name="ProductCatStalledDuringTx" xml:space="preserve"><value>CAT-Status hängt während TX</value></data>
+  <data name="ProductStuckTransmit" xml:space="preserve"><value>Funkgerät bleibt in TX und ignoriert STOP</value></data>
+  <data name="ProductApplyDevices" xml:space="preserve"><value>Geräte anwenden / wiederherstellen</value></data>
+  <data name="ProductStartReceive" xml:space="preserve"><value>Empfang starten</value></data>
+  <data name="ProductReceiveHint" xml:space="preserve"><value>Im Hauptfenster die Steuerung übernehmen und den Empfang starten. Das Rufzeichen wird in den Operatoreinstellungen geändert.</value></data>
+  <data name="ProductTrainingStationNumber" xml:space="preserve"><value>Trainingsstation {0}</value></data>
+  <data name="ProductConditionsApplied" xml:space="preserve"><value>Angewendet. Nach der Gerätewiederherstellung den Empfang erneut starten.</value></data>
+  <data name="ProductConditionsFailed" xml:space="preserve"><value>Änderungen konnten nicht angewendet werden. Verbindung und Steuerungsrechte prüfen.</value></data>
+  <data name="ProductUnknownArgument" xml:space="preserve"><value>Unbekannter Startparameter für CWCopilot.</value></data>
+  <data name="ProductProfileMissing" xml:space="preserve"><value>Startprofil nicht gefunden.</value></data>
+  <data name="ProductProfileNotSelected" xml:space="preserve"><value>Kein Profil ausgewählt.</value></data>
+  <data name="ProductExecutableMissing" xml:space="preserve"><value>Die gemeinsame CWCopilot.exe erstellen.</value></data>
+  <data name="ProductProcessFailed" xml:space="preserve"><value>CWCopilot konnte nicht gestartet werden.</value></data>
+  <data name="ProductServerExited" xml:space="preserve"><value>Der Server wurde beim Start beendet. Diagnose der ausgewählten Station prüfen.</value></data>
+  <data name="ProductServerTimeout" xml:space="preserve"><value>Der Server hat nicht rechtzeitig geantwortet.</value></data>
+  <data name="ProductPortOccupied" xml:space="preserve"><value>Eine andere Station nutzt diesen Port. Den Port im Startprofil ändern.</value></data>
+  <data name="ProductServerProfileRequired" xml:space="preserve"><value>Für den Server ist ein gespeichertes Profil erforderlich.</value></data>
+  <data name="ProductClientCannotHost" xml:space="preserve"><value>Ein Clientprofil kann keinen Server starten.</value></data>
+  <data name="ProductNetworkCodeRequired" xml:space="preserve"><value>Ein Netzwerkserver benötigt den Zugangscode des Startprofils.</value></data>
+  <data name="ProductLaunchProfile" xml:space="preserve"><value>Startprofil</value></data>
+  <data name="ProductTrainingTitleSuffix" xml:space="preserve"><value> · TRAININGSFUNK</value></data>
+  <data name="ProductTrainingBadge" xml:space="preserve"><value>TRAININGSFUNK · keine HF-Aussendung</value></data>
+  <data name="ProductMonitorTitleSuffix" xml:space="preserve"><value> · MONITOR</value></data>
+  <data name="ProductLocalRole" xml:space="preserve"><value>Lokaler Betrieb</value></data>
+  <data name="ProductServerRole" xml:space="preserve"><value>Stationsserver</value></data>
+  <data name="ProductClientRole" xml:space="preserve"><value>Remote-Client</value></data>
+  <data name="ProductTrainingMode" xml:space="preserve"><value>Trainingsfunk — ohne Hardware</value></data>
+  <data name="ProductHostRoom" xml:space="preserve"><value>Trainingsfunk auf diesem Computer bereitstellen</value></data>
+  <data name="ProductAllowNetwork" xml:space="preserve"><value>Zusätzlich direkter Zugriff über LAN oder VPN</value></data>
+  <data name="ProductMonitorMode" xml:space="preserve"><value>Als Aktivitätsmonitor öffnen</value></data>
+  <data name="ProductAutostart" xml:space="preserve"><value>Dieses Profil bei der Windows-Anmeldung starten</value></data>
+  <data name="ProductProfilesTitle" xml:space="preserve"><value>CWCopilot · Start und Verbindungen</value></data>
+  <data name="ProductProfilesHeading" xml:space="preserve"><value>Wo und wie arbeiten</value></data>
+  <data name="ProductNewProfile" xml:space="preserve"><value>Neues Profil</value></data>
+  <data name="ProductCreateRoom" xml:space="preserve"><value>Trainingsfunk erstellen</value></data>
+  <data name="ProductJoinRoom" xml:space="preserve"><value>Trainingsfunk beitreten</value></data>
+  <data name="ProductTrainingStation" xml:space="preserve"><value>Trainingsstation</value></data>
+  <data name="ProductProfileName" xml:space="preserve"><value>Name des Startprofils</value></data>
+  <data name="ProductApplicationRole" xml:space="preserve"><value>Anwendungsrolle</value></data>
+  <data name="ProductServerPort" xml:space="preserve"><value>Serverport der Station</value></data>
+  <data name="ProductServerAddress" xml:space="preserve"><value>Stationsadresse (Remote-Client)</value></data>
+  <data name="ProductRoomAddress" xml:space="preserve"><value>Adresse des Trainingsfunks (eigene Trainingsstation verbinden)</value></data>
+  <data name="ProductAccessCode" xml:space="preserve"><value>Zugangscode · in der Windows-Anmeldeinformationsverwaltung gespeichert</value></data>
+  <data name="ProductShowAccessCode" xml:space="preserve"><value>Verbindungscode anzeigen</value></data>
+  <data name="ProductSaveForCode" xml:space="preserve"><value>Profil speichern, um einen Zugangscode zu erstellen.</value></data>
+  <data name="ProductConnectionCodeTitle" xml:space="preserve"><value>Code für Trainingsfunk / Station</value></data>
+  <data name="ProductShowMonitorCode" xml:space="preserve"><value>Code nur zum Beobachten anzeigen</value></data>
+  <data name="ProductSaveServerFirst" xml:space="preserve"><value>Zuerst das Serverprofil speichern.</value></data>
+  <data name="ProductMonitorCodeTitle" xml:space="preserve"><value>Monitorcode · ohne Steuerung und STOP</value></data>
+  <data name="ProductProfileScope" xml:space="preserve"><value>Das Startprofil liegt auf diesem Computer: Rolle, Verbindung und Autostart. Operatordaten, Funkgerät und Logbuch liegen auf dem Stationsrechner und sind im Hauptfenster erreichbar. Trainingsstationen sind von Hardwarestationen getrennt.</value></data>
+  <data name="ProductCancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="ProductSaveOpen" xml:space="preserve"><value>Speichern und öffnen</value></data>
+  <data name="ProductMyStation" xml:space="preserve"><value>Meine Station</value></data>
+  <data name="ProductSaveHint" xml:space="preserve"><value>Änderungen werden nach dem Speichern übernommen. Ein laufender Server arbeitet bis zum ausdrücklichen Neustart weiter.</value></data>
+  <data name="ProductPortRequired" xml:space="preserve"><value>Serverport eingeben.</value></data>
+  <data name="ProductSeparateEnvironment" xml:space="preserve"><value>Für eine andere Umgebung ein neues Profil erstellen. Hardware- und Trainingsdaten bleiben getrennt.</value></data>
+  <data name="ProductRoomCodeRequired" xml:space="preserve"><value>Zugangscode für den Trainingsfunk eingeben.</value></data>
+  <data name="ProductCodeLength" xml:space="preserve"><value>Der Zugangscode muss mindestens 32 Zeichen enthalten.</value></data>
+  <data name="ProductImportStation" xml:space="preserve"><value>Bisherige Station importieren</value></data>
+  <data name="ProductImportedStation" xml:space="preserve"><value>Importierte Station</value></data>
+  <data name="ProductImportComplete" xml:space="preserve"><value>Station und Logbuch kopiert. Originaldateien bleiben erhalten. Einstellungen prüfen und Startprofil speichern.</value></data>
+  <data name="AccessPassword" xml:space="preserve"><value>Passwort</value></data>
+  <data name="AccessTrusted" xml:space="preserve"><value>Ohne Passwort — vertrauenswürdiges Netz / VPN</value></data>
+  <data name="AccessTokenAdvanced" xml:space="preserve"><value>Token — erweiterte Option</value></data>
+  <data name="AccessMethod" xml:space="preserve"><value>Verbindungsmethode</value></data>
+  <data name="AccessSecret" xml:space="preserve"><value>Verbindungspasswort (oder Token im erweiterten Modus)</value></data>
+  <data name="AccessMonitorPassword" xml:space="preserve"><value>Separates Beobachterpasswort (optional)</value></data>
+  <data name="AccessNetworkInterface" xml:space="preserve"><value>Verbindungen über diese Schnittstelle zulassen</value></data>
+  <data name="AccessNetworkMonitor" xml:space="preserve"><value>Ohne Passwort nur Beobachtung erlauben</value></data>
+  <data name="AccessAdvanced" xml:space="preserve"><value>Erweitert</value></data>
+  <data name="AccessShowToken" xml:space="preserve"><value>Gespeichertes Token anzeigen</value></data>
+  <data name="AccessShowMonitorToken" xml:space="preserve"><value>Beobachtertoken anzeigen</value></data>
+  <data name="AccessLocalAutomatic" xml:space="preserve"><value>Verbindungen auf diesem Computer erfolgen automatisch. Kein Passwort nötig.</value></data>
+  <data name="AccessTrustedHint" xml:space="preserve"><value>Kein Passwort erforderlich. Am Server die VPN- oder vertrauenswürdige Netzwerkschnittstelle auswählen. Alle Verbindungen ohne Passwort erhalten dieselben Rechte.</value></data>
+  <data name="AccessPasswordHint" xml:space="preserve"><value>Der Serverbetreiber legt das Passwort fest; beim Verbinden dasselbe Passwort eingeben. Ein leeres Feld behält das gespeicherte Passwort bei. Für Beobachtung das separate Beobachterpasswort verwenden.</value></data>
+  <data name="AccessPasswordRequired" xml:space="preserve"><value>Serverpasswort festlegen oder Zugang ohne Passwort wählen.</value></data>
+  <data name="AccessPasswordsDiffer" xml:space="preserve"><value>Steuerungs- und Beobachterpasswort müssen unterschiedlich sein.</value></data>
+  <data name="QsoReplyContinue" xml:space="preserve"><value>Antworten / QSO fortsetzen</value></data>
+  <data name="QsoModeSwitchPending" xml:space="preserve"><value>Moduswechsel: laufende Sendung abschließen; keine weitere automatisch starten.</value></data>
+  <data name="QsoCustomMessageSent" xml:space="preserve"><value>Text gesendet. Die QSO-Phase bleibt erhalten; der erwartete Austausch steht noch aus.</value></data>
+  <data name="QsoTimelineListening" xml:space="preserve"><value>QSO-Verlauf · Empfang</value></data>
+  <data name="QsoTimelineWith" xml:space="preserve"><value>QSO mit {0}</value></data>
+  <data name="QsoTimelineReceived" xml:space="preserve"><value>✓ Empfangen</value></data>
+  <data name="QsoTimelineSent" xml:space="preserve"><value>✓ Gesendet</value></data>
+  <data name="QsoTimelineTransmitting" xml:space="preserve"><value>Sendung läuft</value></data>
+  <data name="QsoTimelineReview" xml:space="preserve"><value>Sie sind dran · Text prüfen und Senden wählen</value></data>
+  <data name="QsoTimelineExpected" xml:space="preserve"><value>◷ Erwartet · voraussichtlicher Schritt</value></data>
+  <data name="QsoTimelineExpectedExchange" xml:space="preserve"><value>Antwort der Gegenstation und RST … BK-Austausch</value></data>
+  <data name="QsoTimelineExpectedClosing" xml:space="preserve"><value>Bestätigung der Gegenstation · TU 73 SK</value></data>
+  <data name="QsoTimelineFinish" xml:space="preserve"><value>◷ QSO abschließen</value></data>
+  <data name="QsoTimelineFinishDetail" xml:space="preserve"><value>Abschlussaustausch → bestätigte Sendung → Logbucheintrag</value></data>
+  <data name="QsoTechnicalDetails" xml:space="preserve"><value>Technische Details</value></data>
+<data name="QsoTimelineInterrupted" xml:space="preserve"><value>QSO nicht abgeschlossen</value></data>
+<data name="QsoTimelineResume" xml:space="preserve"><value>Austausch unterbrochen. Aktuelle Phase fortsetzen oder QSO zurücksetzen.</value></data>
+<data name="QsoModeSwitchComplete" xml:space="preserve"><value>Modus geändert. QSO-Phase und Verlauf bleiben erhalten; der gewählte Modus steuert die nächste Sendung.</value></data>
+  <data name="RobotTxSessionConfirmation" xml:space="preserve"><value>Automatisches Senden nach Bestätigung des Roboterstarts. STOP beendet die Sitzung.</value></data>
+  <data name="QsoTimelineExpectedRx" xml:space="preserve"><value>Erwarteter Empfang · voraussichtlicher Text</value></data>
+  <data name="QsoTimelineExpectedTx" xml:space="preserve"><value>Geplantes Senden · voraussichtlicher Text</value></data>
+  <data name="NetworkAdvanced" xml:space="preserve"><value>Erweiterte Netzwerkeinstellungen</value></data>
+  <data name="NetworkAny" xml:space="preserve"><value>Alle verfügbaren Verbindungen (einschließlich VPN)</value></data>
+  <data name="NetworkUnavailable" xml:space="preserve"><value>derzeit nicht verfügbar</value></data>
+  <data name="RefreshNetwork" xml:space="preserve"><value>Verbindungen aktualisieren</value></data>
+  <data name="RoleServerHint" xml:space="preserve"><value>Das Funkgerät ist hier angeschlossen. Der Server bleibt nach Schließen des Fensters im Infobereich aktiv.</value></data>
+  <data name="RoleClientHint" xml:space="preserve"><value>Für eine direkte Verbindung die Serveradresse einfügen. Für RustDesk die lokale Tunneladresse eingeben und unten RustDesk auswählen.</value></data>
+  <data name="RoleLocalHint" xml:space="preserve"><value>Das Funkgerät ist an diesem Computer angeschlossen. Fenster und Server starten und schließen gemeinsam.</value></data>
+  <data name="NetworkTrustedHint" xml:space="preserve"><value>Ohne Passwort können alle zugreifen, die den Server über die ausgewählten Verbindungen erreichen, auch über WLAN und Ethernet. Alle Verbindungen umfasst auch später gestartete VPN-Verbindungen.</value></data>
+  <data name="ServerOpenOperator" xml:space="preserve">
+    <value>Operatorpanel öffnen</value>
+  </data>
+  <data name="ServerHide" xml:space="preserve"><value>Server im Infobereich weiterlaufen lassen</value></data>
+  <data name="ServerKeepsRunning" xml:space="preserve"><value>Das Schließen dieses Fensters beendet den Server nicht. Beenden über das CWCopilot-Symbol im Infobereich.</value></data>
+  <data name="ServerConnectHelp" xml:space="preserve"><value>Auf dem anderen Computer Remote-Client wählen und eine Adresse unten einfügen. Für VPN dessen Verbindungsadresse verwenden. Die Liste aktualisiert sich automatisch. Windows kann eine Firewall-Freigabe anfordern: Eingehender Zugriff ist erforderlich, damit sich andere Computer verbinden können.</value></data>
+  <data name="ServerNetworkOff" xml:space="preserve"><value>Netzwerkverbindungen sind deaktiviert. Die Bedienoberfläche ist auf diesem Computer verfügbar.</value></data>
+  <data name="ServerPasswordHelp" xml:space="preserve"><value>Im Client dieselbe Zugriffsart wählen und das festgelegte Passwort eingeben. Bei Verbindungsproblemen VPN und eingehenden Zugriff in der Windows-Firewall prüfen.</value></data>
+  <data name="ServerRunning" xml:space="preserve"><value>Server läuft</value></data>
+  <data name="ServerCopyAddress" xml:space="preserve"><value>Adresse für Client kopieren</value></data>
+  <data name="ServerWaitingNetwork" xml:space="preserve"><value>Noch keine Netzwerkverbindung verfügbar. Netzwerk oder VPN verbinden; die Adresse erscheint hier automatisch.</value></data>
+  <data name="ServerUnavailable" xml:space="preserve"><value>Server antwortet nicht · Verbindung wird geprüft…</value></data>
+  <data name="ServerOldVersionRestart" xml:space="preserve"><value>Eine ältere Serverversion läuft. Einmal über das Symbol im Infobereich beenden und neu starten. Gespeicherte Einstellungen bleiben erhalten.</value></data>
+<data name="ClientCannotConnectHelp"><value>Server nicht erreichbar. Serverstart, Adresse und Port, VPN und Firewall prüfen. Adresse unter Startprofil ändern.</value></data>
+<data name="ClientAccessHelp"><value>Server erreichbar, aber Zugriff abgelehnt. Unter Startprofil dieselbe Zugriffsart wie auf dem Server wählen und das Passwort prüfen.</value></data>
+<data name="ServerOtherAddresses"><value>Weitere Adressen · IPv6 und virtuelle Netzwerke</value></data>
+<data name="SettingsSaveFailed"><value>Nicht alle Einstellungen konnten gespeichert werden</value></data>
+<data name="OperatorCallsignRequired"><value>Geben Sie im Abschnitt Operator ein Rufzeichen ein. Bei der ersten reinen Hardwareeinrichtung kann der gesamte Operatorabschnitt leer bleiben.</value></data>
+<data name="SettingsOperationTimedOut"><value>Der Server hat nicht rechtzeitig geantwortet. Prüfen Sie die Verbindung und versuchen Sie es erneut. Einige Einstellungen wurden möglicherweise gespeichert.</value></data>
+<data name="ClientOfflineHelp"><value>Keine Verbindung zur Station. Starten Sie den Server und aktivieren Sie gegebenenfalls Ihr VPN oder den RustDesk-Tunnel. Klicken Sie danach auf Verbinden. Die Anwendung kann geöffnet bleiben.</value></data>
+<data name="ClientConnectingHelp"><value>Verbindung zur Station wird hergestellt… Zugang wird geprüft und Einstellungen werden geladen.</value></data>
+<data name="ClientConnectButton"><value>Verbinden</value></data>
+<data name="ClientEditConnection"><value>Verbindung bearbeiten</value></data>
+<data name="ClientTunnelAccessHelp"><value>Der Server antwortet, verweigert aber den Zugang. Prüfen Sie Verbindungsmethode und Passwort im Profil. RustDesk ohne Passwort benötigt einen aktualisierten Stationsserver mit aktiviertem Netzwerkzugang und dem Modus ohne Passwort für vertrauenswürdige Netze / VPN.</value></data>
+<data name="ClientInvalidHttpHelp"><value>Der Server hat eine ungültige Antwort gesendet. Aktivieren Sie bei einem RustDesk-Tunnel die RustDesk-Kompatibilität im Startprofil. Prüfen Sie auch, ob der Tunnelport zu CWCopilot führt.</value></data>
+  <data name="StationConnected" xml:space="preserve">
+    <value>Mit Station verbunden</value>
+  </data>
+  <data name="StationDisconnected" xml:space="preserve">
+    <value>Keine Verbindung zur Station</value>
+  </data>
+  <data name="QsoTimelineIdleTitle" xml:space="preserve">
+    <value>QSO · Empfang ausgeschaltet</value>
+  </data>
+  <data name="QsoTimelineOfflineTitle" xml:space="preserve">
+    <value>QSO · nicht verbunden</value>
+  </data>
+  <data name="QsoReceiveOffObserver" xml:space="preserve">
+    <value>Der Empfang ist aus. „Empfang starten“ drücken; die Steuerung muss nicht übernommen werden.</value>
+  </data>
+  <data name="ReceiveStartedWithoutControl" xml:space="preserve"><value>Stationsempfang ohne Übernahme der Sendesteuerung gestartet.</value></data>
+  <data name="StoppingUpper" xml:space="preserve"><value>STOPPE…</value></data>
+  <data name="SafeRxNotConfirmed" xml:space="preserve"><value>STOP wurde gesendet, aber sicherer RX nicht bestätigt. Der Funkgerätezustand ist unbekannt; neues TX ist gesperrt.</value></data>
+  <data name="QsoReceiveOffOperator" xml:space="preserve">
+    <value>Der Empfang ist aus. Klicken Sie auf Empfang starten.</value>
+  </data>
+  <data name="QsoDisconnectedDetail" xml:space="preserve">
+    <value>Keine Verbindung zur Station. Angezeigte Daten können veraltet sein.</value>
+  </data>
+  <data name="ServerConfigureHardware" xml:space="preserve">
+    <value>Funkgerät und Audio einrichten</value>
+  </data>
+  <data name="HardwareSelectionPending" xml:space="preserve">
+    <value>Die Auswahl unten ist noch nicht gespeichert. Mit Speichern wird sie auf die Station angewendet.</value>
+  </data>
+  <data name="HardwareSelectionSaved" xml:space="preserve">
+    <value>Die Geräteeinstellungen sind gespeichert. Der Empfang kann noch ausgeschaltet sein.</value>
+  </data>
+  <data name="SavedAudioInputUnavailable" xml:space="preserve">
+    <value>Gespeicherter Audioeingang · derzeit nicht verfügbar</value>
+  </data>
+  <data name="ObserverReadOnlyDetail" xml:space="preserve">
+    <value>Beobachtungsmodus: Stationssteuerung ist nicht verfügbar.</value>
+  </data>
+  <data name="DeviceNotConfigured" xml:space="preserve">
+    <value>nicht eingerichtet</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>eingerichtet · nicht verbunden</value>
+  </data>
+  <data name="DeviceConnecting" xml:space="preserve">
+    <value>Verbindung wird hergestellt…</value>
+  </data>
+  <data name="DeviceConnected" xml:space="preserve">
+    <value>verbunden</value>
+  </data>
+  <data name="DeviceFaulted" xml:space="preserve">
+    <value>Gerätefehler</value>
+  </data>
+  <data name="MonitorProfileCommandDenied" xml:space="preserve">
+    <value>Dieses Profil ist schreibgeschützt. Nur health, status und watch sind verfügbar.</value>
+  </data>
+  <data name="HardwareSelectionUnavailable" xml:space="preserve">
+    <value>Gespeicherte Geräte sind derzeit nicht verfügbar. Prüfen Sie die Anschlüsse am Stationscomputer.</value>
+  </data>
+  <data name="TargetFrequencyHz" xml:space="preserve">
+    <value>Einzustellende Frequenz, Hz</value>
+  </data>
+  <data name="ClientInitializationHelp" xml:space="preserve">
+    <value>Mit der Station verbunden, aber die Client-Einstellungen konnten nicht geladen werden. Korrigieren Sie die lokalen Einstellungen und klicken Sie auf Verbinden.</value>
+  </data>
+  <data name="LocalProfileAlreadyOpen" xml:space="preserve">
+    <value>Dieses lokale Profil ist bereits geöffnet. Für gemeinsamen Betrieb verwenden Sie einen Stationsserver und separate Clients.</value>
+  </data>
+  <data name="LiveAir" xml:space="preserve"><value>Live-Empfang</value></data>
+  <data name="AutoTone" xml:space="preserve"><value>Automatisch</value></data>
+  <data name="RecentTraffic" xml:space="preserve"><value>Empfangene und gesendete Nachrichten</value></data>
+  <data name="OperationDetails" xml:space="preserve"><value>Sitzungsparameter und Details</value></data>
+  <data name="WorkspaceRadioFault" xml:space="preserve"><value>Funkgerät prüfen · TX gesperrt</value></data>
+  <data name="WorkspaceRadioFaultDetail" xml:space="preserve"><value>Funkzustand unbestätigt. Neue Sendungen sind gesperrt. STOP drücken, um erneut zu stoppen und RX zu bestätigen.</value></data>
+  <data name="WorkspaceOffline" xml:space="preserve"><value>Keine Verbindung zur Station</value></data>
+  <data name="WorkspaceTransmitting" xml:space="preserve"><value>TX · Senden</value></data>
+  <data name="WorkspaceReceiving" xml:space="preserve"><value>RX · Empfang</value></data>
+  <data name="WorkspaceReceiveOff" xml:space="preserve"><value>Verbunden · Empfang aus</value></data>
+  <data name="WorkspaceRadioTransmitting" xml:space="preserve"><value>Funkgerät meldet Sendebetrieb. STOP bleibt verfügbar.</value></data>
+  <data name="WorkspaceOperatorListening" xml:space="preserve"><value>Empfang aktiv. Sie steuern die Station.</value></data>
+  <data name="WorkspaceObserverListening" xml:space="preserve"><value>Empfang aktiv. Sie beobachten; Steuerung ist nicht nötig.</value></data>
+  <data name="WorkspaceStartReceive" xml:space="preserve"><value>Empfang starten. Zur Beobachtung ist keine Steuerungsübernahme nötig.</value></data>
+  <data name="LiveReceiveOff" xml:space="preserve"><value>Empfang starten für Live-CW</value></data>
+  <data name="LiveWaitingForCw" xml:space="preserve"><value>Empfang · warte auf CW…</value></data>
+  <data name="LiveSignalSummary" xml:space="preserve"><value>{0:0} Hz · {1:0} WPM · {2:0}% Sicherheit</value></data>
+  <data name="LiveSelectSignal" xml:space="preserve"><value>Signal im Wasserfall anklicken</value></data>
+  <data name="LiveObservingSignals" xml:space="preserve"><value>Live-Vorschau · Beobachtung</value></data>
+  <data name="LiveSelectingSignal" xml:space="preserve"><value>Empfangssignal wählen</value></data>
+  <data name="TrainingExercises" xml:space="preserve"><value>Empfangsübungen</value></data>
+  <data name="TrainingExercisesExplanation" xml:space="preserve"><value>Starten Sie den Empfang im Hauptfenster. Die Übung erzeugt echtes CW-Audio auf der aktuellen Frequenz der Trainingsstation. Dieselbe Variante behält Bedingungen und Taststil bei.</value></data>
+  <data name="TrainingTwoSignals" xml:space="preserve"><value>Zwei Stationen · 520 und 940 Hz</value></data>
+  <data name="TrainingDriftingHand" xml:space="preserve"><value>Ungleichmäßige Tastung und Tondrift</value></data>
+  <data name="TrainingImpulses" xml:space="preserve"><value>Impulsstörungen</value></data>
+  <data name="TrainingSeed" xml:space="preserve"><value>Variante</value></data>
+  <data name="TrainingPlay" xml:space="preserve"><value>Übung starten</value></data>
+  <data name="TrainingStop" xml:space="preserve"><value>Übung stoppen</value></data>
+  <data name="TrainingStopped" xml:space="preserve"><value>Übung gestoppt.</value></data>
+  <data name="TrainingInvalidParameters" xml:space="preserve"><value>Geben Sie 8–40 WPM und eine ganzzahlige Variantennummer ein.</value></data>
+  <data name="TrainingPlaying" xml:space="preserve"><value>Übung gestartet · {0:F1} s. Referenztext: {1}</value></data>
+  <data name="LogManagePage" xml:space="preserve"><value>Seite {0} von {1}</value></data>
+  <data name="LogManageSummary" xml:space="preserve"><value>QSOs gesamt: {0} · Gefunden: {1} · Zeitangaben in UTC</value></data>
+  <data name="LogManageSearchHint" xml:space="preserve"><value>Suche nach Rufzeichen, Datum (JJJJ-MM-TT), Betriebsart, Frequenz oder Kommentar</value></data>
+  <data name="LogManageSearch" xml:space="preserve"><value>Suchen</value></data>
+  <data name="LogManageRefresh" xml:space="preserve"><value>Aktualisieren</value></data>
+  <data name="LogManageUtc" xml:space="preserve"><value>Datum und Uhrzeit · UTC</value></data>
+  <data name="LogManageCallsign" xml:space="preserve"><value>Rufzeichen</value></data>
+  <data name="LogManageFrequency" xml:space="preserve"><value>MHz</value></data>
+  <data name="LogManageMode" xml:space="preserve"><value>Betriebsart</value></data>
+  <data name="LogManageSent" xml:space="preserve"><value>RST gesendet</value></data>
+  <data name="LogManageReceived" xml:space="preserve"><value>RST empfangen</value></data>
+  <data name="LogManageStation" xml:space="preserve"><value>Operator</value></data>
+  <data name="LogManageComment" xml:space="preserve"><value>Kommentar</value></data>
+  <data name="LogManageEditTitle" xml:space="preserve"><value>QSO bearbeiten</value></data>
+  <data name="LogManageUtcFormat" xml:space="preserve"><value>UTC · JJJJ-MM-TT HH:MM:SS</value></data>
+  <data name="LogManageEditHint" xml:space="preserve"><value>Vor dem Speichern wird der ursprüngliche Eintrag gesichert. Zusätzliche ADIF-Felder bleiben erhalten.</value></data>
+  <data name="LogManageSave" xml:space="preserve"><value>Änderungen speichern</value></data>
+  <data name="LogManageCancel" xml:space="preserve"><value>Abbrechen</value></data>
+  <data name="LogManagePrevious" xml:space="preserve"><value>← Zurück</value></data>
+  <data name="LogManageNext" xml:space="preserve"><value>Weiter →</value></data>
+  <data name="LogManageEdit" xml:space="preserve"><value>Bearbeiten</value></data>
+  <data name="LogManageDelete" xml:space="preserve"><value>Löschen</value></data>
+  <data name="LogManageImport" xml:space="preserve"><value>ADIF importieren</value></data>
+  <data name="LogManageExport" xml:space="preserve"><value>Treffer exportieren</value></data>
+  <data name="LogManageBackups" xml:space="preserve"><value>Sicherungen und Wiederherstellung</value></data>
+  <data name="LogManageBackupsHint" xml:space="preserve"><value>Die Station behält die letzten 30 Sicherungen. Vor jeder Bearbeitung, Löschung, jedem Import und jeder Wiederherstellung wird automatisch gesichert. Mit dem Export speichern Sie eine zusätzliche Kopie auf Ihrem Computer.</value></data>
+  <data name="LogManageRestore" xml:space="preserve"><value>Auswahl wiederherstellen</value></data>
+  <data name="LogManageBackup" xml:space="preserve"><value>Sicherung erstellen</value></data>
+  <data name="LogManageInvalidDate" xml:space="preserve"><value>UTC-Datum und Uhrzeit im Format JJJJ-MM-TT HH:MM:SS eingeben.</value></data>
+  <data name="LogManageInvalidFrequency" xml:space="preserve"><value>Positive Frequenz in MHz eingeben, zum Beispiel 14.060.</value></data>
+  <data name="LogManageSaved" xml:space="preserve"><value>Änderungen gespeichert. Die vorherige Fassung ist in den Sicherungen verfügbar.</value></data>
+  <data name="LogManageDeleted" xml:space="preserve"><value>QSO gelöscht. Es kann aus der letzten Sicherung wiederhergestellt werden.</value></data>
+  <data name="LogManageTooLarge" xml:space="preserve"><value>Eine ADIF-Datei mit maximal 20 MB auswählen.</value></data>
+  <data name="LogManageImported" xml:space="preserve"><value>Importiert: {0}. Bereits vorhandene QSOs übersprungen: {1}. Vorhandene Einträge wurden beibehalten.</value></data>
+  <data name="LogManageExported" xml:space="preserve"><value>{0} gefundene QSOs von allen Seiten exportiert.</value></data>
+  <data name="LogManageBackupSaved" xml:space="preserve"><value>Eine Sicherung des Stationslogbuchs wurde erstellt.</value></data>
+  <data name="LogManageRestored" xml:space="preserve"><value>Logbuch wiederhergestellt. Der vorherige Zustand wurde ebenfalls gesichert.</value></data>
+  <data name="LogManageConflict" xml:space="preserve"><value>Ein anderer Client hat diesen Eintrag verändert oder gelöscht. Bearbeitung abbrechen, Logbuch aktualisieren und erneut versuchen.</value></data>
+  <data name="LogManageReadOnly" xml:space="preserve"><value>Diese Verbindung erlaubt nur das Lesen. Für Änderungen eine Verbindung mit Operatorrechten verwenden.</value></data>
+  <data name="LogManageInvalidData" xml:space="preserve"><value>Nichts gespeichert. Rufzeichen (A–Z, 0–9, /), UTC-Datum, positive Frequenz und ADIF-Datei prüfen. Das bearbeitete QSO darf keinen anderen Eintrag duplizieren.</value></data>
+  <data name="LogManageOldServer" xml:space="preserve"><value>Diese Stationsversion unterstützt die Logbuchverwaltung noch nicht. Stationsanwendung aktualisieren.</value></data>
+  <data name="LogManageConnectionError" xml:space="preserve"><value>Die Station hat den Vorgang nicht bestätigt. Verbindung wiederherstellen und vor einem erneuten Versuch das Logbuch aktualisieren.</value></data>
+  <data name="LogManageFileError" xml:space="preserve"><value>Die Datei konnte nicht gelesen oder gespeichert werden. Zugriff und freien Speicherplatz prüfen.</value></data>
+  <data name="LogManageChangedWhileEditing" xml:space="preserve"><value>Das Stationslogbuch wurde verändert. Ihr Entwurf bleibt erhalten; beim Speichern wird auf Konflikte geprüft.</value></data>
+  <data name="LogManageLiveDisconnected" xml:space="preserve"><value>Live-Aktualisierungen sind nicht verfügbar. Mit „Aktualisieren“ das aktuelle Logbuch laden.</value></data>
+  <data name="LogManageDiscardPrompt" xml:space="preserve"><value>Ohne Speichern der Änderungen schließen?</value></data>
+  <data name="LogManageDeletePrompt" xml:space="preserve"><value>QSO mit {0} vom {1:yyyy-MM-dd HH:mm:ss} UTC löschen? Vorher wird eine Sicherung erstellt.</value></data>
+  <data name="LogManageImportPrompt" xml:space="preserve"><value>QSOs aus dieser Datei zum aktuellen Stationslogbuch hinzufügen? Vorhandene QSOs werden übersprungen. Vorher wird eine Sicherung erstellt.</value></data>
+  <data name="LogManageRestorePrompt" xml:space="preserve"><value>Aktuelles Logbuch durch die Sicherung vom {0:yyyy-MM-dd HH:mm:ss} UTC ersetzen? Das aktuelle Logbuch wird vorher gesichert.</value></data>
+  <data name="AudioStopUnconfirmedHelp" xml:space="preserve"><value>Audio-Stopp unbestätigt. USB-Audio-Verbindung prüfen und STOP erneut drücken.</value></data>
+  <data name="FollowCurrentStep" xml:space="preserve"><value>Aktueller Schritt</value></data>
+  <data name="LiveUncertainReception" xml:space="preserve"><value>Unsicherer Empfang · keine automatische Antwort</value></data>
+  <data name="AudioListen" xml:space="preserve"><value>Ton einschalten</value></data>
+  <data name="AudioMute" xml:space="preserve"><value>Stummschalten</value></data>
+  <data name="AudioVolume" xml:space="preserve"><value>Lautstärke dieses Clients</value></data>
+  <data name="AudioRecord" xml:space="preserve"><value>Audio aufnehmen</value></data>
+  <data name="AudioStopRecording" xml:space="preserve"><value>Aufnahme beenden</value></data>
+  <data name="AudioOpenRecording" xml:space="preserve"><value>Aufnahme öffnen</value></data>
+  <data name="AudioRecordingSaved" xml:space="preserve"><value>Aufnahme gespeichert. Sie kann erneut abgespielt und dekodiert werden.</value></data>
+  <data name="AudioWaitingForReceive" xml:space="preserve"><value>Empfang ist ausgeschaltet. Starten Sie zuerst den Empfang.</value></data>
+  <data name="AudioSoundOff" xml:space="preserve"><value>Ton ist aus · Wiedergabe nur auf diesem Client.</value></data>
+  <data name="AudioConnecting" xml:space="preserve"><value>Audio wird verbunden…</value></data>
+  <data name="AudioRecordingTime" xml:space="preserve"><value>● Aufnahme · {0}</value></data>
+  <data name="AudioLiveBuffer" xml:space="preserve"><value>Live-Audio · Puffer {0:F0} ms</value></data>
+  <data name="AudioStreamEnded" xml:space="preserve"><value>Audiostream beendet. Zum Verbinden Ton erneut einschalten.</value></data>
+  <data name="AudioStreamFailed" xml:space="preserve"><value>Audio konnte nicht empfangen oder abgespielt werden. Verbindung und Ausgabegerät prüfen; die Aufnahme wurde geschlossen.</value></data>
+  <data name="AudioReviewTitle" xml:space="preserve"><value>CWCopilot · Aufnahmeanalyse</value></data>
+  <data name="AudioPlayRecording" xml:space="preserve"><value>▶ Abspielen</value></data>
+  <data name="AudioPauseRecording" xml:space="preserve"><value>Pause</value></data>
+  <data name="AudioDecodeRecording" xml:space="preserve"><value>Aufnahme dekodieren</value></data>
+  <data name="AudioDecodeTone" xml:space="preserve"><value>Ton, Hz</value></data>
+  <data name="AudioReviewPosition" xml:space="preserve"><value>Position · {0}</value></data>
+  <data name="AudioReviewFailed" xml:space="preserve"><value>WAV konnte nicht geöffnet oder verarbeitet werden. Datei und Wiedergabegerät prüfen.</value></data>
+  <data name="AudioInvalidTone" xml:space="preserve"><value>Wählen Sie einen Ton zwischen 300 und 1200 Hz.</value></data>
+  <data name="AudioDecodingRecording" xml:space="preserve"><value>Aufnahme wird dekodiert. Die Station arbeitet unabhängig weiter.</value></data>
+  <data name="AudioDecodedCount" xml:space="preserve"><value>Dekodierte Abschnitte: {0}. Doppelklick auf eine Zeile springt zum Audio.</value></data>
+  <data name="AudioReviewExplanation" xml:space="preserve"><value>Aufnahme geöffnet. Position zum Abspielen oder Ton zum Dekodieren wählen. Ergebnisse werden nicht an den Roboter gesendet und ändern kein QSO.</value></data>
+  <data name="AudioNoFreshData" xml:space="preserve"><value>Keine aktuellen Audiodaten. Verbindung und Empfang prüfen.</value></data>
+  <data name="AudioGaps" xml:space="preserve"><value>Audioaussetzer: {0}</value></data>
+  <data name="EditorKeyboardHelp" xml:space="preserve"><value>Strg+Enter sendet sofort. F6 wechselt zum Editor.</value></data>
+  <data name="StopKeyboardHelp" xml:space="preserve"><value>Sendung stoppen und zu RX zurückkehren. Während TX ist auch Esc verfügbar.</value></data>
+  <data name="LiveDecoderBand" xml:space="preserve"><value>CW 300–1200 Hz · Signal wählen</value></data>
+  <data name="TrainingReplayWave" xml:space="preserve"><value>WAV im Trainingsfunk abspielen</value></data>
+  <data name="TrainingReplayStarted" xml:space="preserve"><value>Aufnahme läuft ausschließlich im Trainingsfunk · {0:F1} s.</value></data>
+  <data name="TrainingReplayFailed" xml:space="preserve"><value>Aufnahme kann nicht abgespielt werden. Eine gültige WAV bis 60 Sekunden wählen und Trainingsverbindung prüfen.</value></data>
+  <data name="AudioServerUpdateNeeded" xml:space="preserve"><value>Dieser Server unterstützt noch keinen Audiostream. Aktualisieren Sie CWCopilot auf dem Stationsrechner.</value></data>
+  <data name="SettingsRadioTab" xml:space="preserve"><value>Funkgerät</value></data>
+  <data name="SettingsApplicationTab" xml:space="preserve"><value>Anwendung</value></data>
+  <data name="SettingsOperatorScope" xml:space="preserve"><value>Rufzeichen und Operatordaten werden im aktiven Stationsprofil auf dem Stationsrechner gespeichert und mit den Clients geteilt. Sie sind von der Hardware getrennt. Bei reiner Geräteeinrichtung können alle Operatorfelder leer bleiben.</value></data>
+  <data name="SettingsHardwareScope" xml:space="preserve"><value>Diese Anschlüsse und Audioeingänge gehören zum Stationsrechner, auch bei Fernverbindung. Hardware und TX-Grenzen werden dort gespeichert und gelten für alle Clients.</value></data>
+  <data name="SettingsCwScope" xml:space="preserve"><value>Die Stationen auf diesem Computer verwenden normalerweise denselben CW-Gabestil. Ein aus einer Sicherung mit eigenem Stil wiederhergestelltes Profil speichert ihn separat. QSO- und Wiederholungsoptionen gelten für die gewählte Station.</value></data>
+  <data name="SettingsApplicationScope" xml:space="preserve"><value>Sprache und Benachrichtigungen gelten auf diesem Computer. Startprofile und Verbindungsadressen sind über die Verbindungsschaltfläche unten erreichbar.</value></data>
+  <data name="SettingsMonitorScope" xml:space="preserve"><value>Aktivitätsmonitor: Stationseinstellungen sind schreibgeschützt. Lokale Anwendungsoptionen bleiben änderbar.</value></data>
+  <data name="SettingsReviewHint" xml:space="preserve"><value>Wählen Sie einen Bereich. Änderungen werden mit Speichern übernommen.</value></data>
+  <data name="AiSettingsServerScope" xml:space="preserve"><value>KI-Einstellungen und Zugangsdaten liegen auf dem Stationsserver. Der API-Test läuft dort. Änderungen gelten beim nächsten Roboterstart.</value></data>
+  <data name="AiSettingsLocalScope" xml:space="preserve"><value>KI-Einstellungen werden für die Kompatibilität mit der vorherigen Stationsversion auf diesem Computer gespeichert.</value></data>
+  <data name="AiServerKeyCheck" xml:space="preserve"><value>Ein vorhandener Schlüssel dieses Anbieters auf der Station wird verwendet. Führen Sie den API-Test aus.</value></data>
+  <data name="AiServerKeySaved" xml:space="preserve"><value>Der Schlüssel liegt auf der Station; dieses Fenster erhält ihn nicht.</value></data>
+  <data name="AiServerNotEnabled" xml:space="preserve"><value>Aktivieren Sie in den KI-Einstellungen der Station den KI-Roboter und erlauben Sie das Senden empfangener Texte an den Anbieter.</value></data>
+  <data name="ServerSessionUnavailable" xml:space="preserve"><value>Der QSO-Status der Station wird nicht aktualisiert. Senden ist bis zur Wiederherstellung der Verbindung gesperrt.</value></data>
+  <data name="ServerSessionWaiting" xml:space="preserve"><value>Empfang läuft. Wählen Sie eine empfangene Nachricht, um eine Antwort vorzubereiten.</value></data>
+  <data name="ServerSessionRestartPaused" xml:space="preserve"><value>Die Station wurde neu gestartet. Der QSO-Verlauf wurde gespeichert; automatische Sendungen sind angehalten. Starten Sie den Roboter zum Fortsetzen.</value></data>
+  <data name="ServerSessionFaulted" xml:space="preserve"><value>Die Sitzung wurde nach einem Fehler angehalten. Prüfen Sie den Funkgerätestatus; ein Neustart erfordert Ihre Aktion.</value></data>
+  <data name="ServerSessionPaused" xml:space="preserve"><value>Der QSO-Verlauf ist gespeichert. Bearbeiten und senden Sie eine Antwort oder setzen Sie mit dem Roboter fort.</value></data>
+  <data name="ServerSessionRunning" xml:space="preserve"><value>Der Roboter läuft auf der Station. Das Schließen eines entfernten Fensters unterbricht die Sitzung nicht.</value></data>
+  <data name="ServerSessionPausedTitle" xml:space="preserve"><value>Roboter pausiert</value></data>
+  <data name="ServerSessionUnconfirmed" xml:space="preserve"><value>Sendung nicht bestätigt</value></data>
+  <data name="ServerSessionOtherOperator" xml:space="preserve"><value>Ein anderer Bediener steuert die Station. "Steuerung anfragen" wählen.</value></data>
+  <data name="ServerSessionDraftConflict" xml:space="preserve"><value>Die Station hat während Ihrer Bearbeitung eine neue Antwort vorbereitet. Ihr Text bleibt im Feld; prüfen Sie ihn vor dem Senden.</value></data>
+  <data name="ServerSessionDraftUnsaved" xml:space="preserve"><value>Der Text bleibt in diesem Fenster, ist aber noch nicht auf der Station gespeichert. Prüfen Sie die Verbindung.</value></data>
+  <data name="ServerSessionMessageExpired" xml:space="preserve"><value>Die Nachricht ist nicht mehr im Stationsverlauf. Aktualisieren Sie den Status und wählen Sie eine aktuelle Nachricht.</value></data>
+  <data name="ServerAiProvider" xml:space="preserve"><value>KI-Anbieter der Station</value></data>
+  <data name="ServerSessionStarting" xml:space="preserve"><value>Roboter auf der Station wird gestartet</value></data>
+  <data name="ServerSessionCannotStart" xml:space="preserve"><value>Zum Starten sind Stationssteuerung, Roboterzugriff und ein aktueller QSO-Status erforderlich.</value></data>
+  <data name="SettingsConnectionButton" xml:space="preserve"><value>Verbindung…</value></data>
+  <data name="ServerSessionStationSettingsInvalid" xml:space="preserve"><value>Stationseinstellungen sind beschädigt oder nicht verfügbar. Öffnen Sie Station, um das Profil wiederherzustellen. Senden ist gesperrt.</value></data>
+  <data name="ServerSessionRecoveryNotice" xml:space="preserve"><value>Der QSO-Status ist nicht verfügbar. Sie können ihn zur Diagnose archivieren und eine neue Sitzung beginnen. Das Logbuch bleibt erhalten.</value></data>
+  <data name="ServerSessionRecovering" xml:space="preserve"><value>Sitzung wiederherstellen</value></data>
+  <data name="ServerSessionRecoveryConfirm" xml:space="preserve"><value>Die aktuelle Sitzung wird im privaten Diagnosearchiv der Station gespeichert. Eine neue manuelle Sitzung wird ohne Sendung erstellt. Ein unvollständiges QSO muss neu begonnen werden. Logbuch und Funkgeräteeinstellungen bleiben erhalten. Fortfahren?</value></data>
+  <data name="SettingsValidatingAll" xml:space="preserve"><value>Alle Einstellungen prüfen</value></data>
+  <data name="ServerSessionRecoverButton" xml:space="preserve"><value>Sitzung wiederherstellen</value></data>
+  <data name="SettingsSavedOperating" xml:space="preserve"><value>QSO-Einstellungen auf diesem Computer</value></data>
+  <data name="SettingsSavedHardware" xml:space="preserve"><value>Funkgeräteverbindung</value></data>
+  <data name="WorkspaceRoleLocal" xml:space="preserve"><value>Station auf diesem Computer</value></data>
+  <data name="SettingsAiScopeInvalid" xml:space="preserve"><value>Gültigen GigaChat-Zugriffstyp wählen.</value></data>
+  <data name="WorkspaceStationFallback" xml:space="preserve"><value>Meine Station</value></data>
+  <data name="SettingsSavedAi" xml:space="preserve"><value>KI-Einstellungen</value></data>
+  <data name="SettingsPartiallySaved" xml:space="preserve"><value>Gespeichert: {0}. Ein Fehler ist aufgetreten: {1}</value></data>
+  <data name="WorkspaceRoleRemote" xml:space="preserve"><value>Remote-Client</value></data>
+  <data name="SettingsSavedOperator" xml:space="preserve"><value>Operator</value></data>
+  <data name="SettingsSavedCwStyle" xml:space="preserve"><value>CW-Tempo und Rhythmus auf diesem Computer</value></data>
+  <data name="SettingsSavedTxLimits" xml:space="preserve"><value>Sendebänder und Leistungsgrenzen</value></data>
+  <data name="SettingsNothingChanged" xml:space="preserve"><value>Die Einstellungen sind bereits gespeichert; keine Änderungen.</value></data>
+  <data name="SettingsSavedAiCredential" xml:space="preserve"><value>KI-Schlüssel</value></data>
+  <data name="SettingsSavedSections" xml:space="preserve"><value>Gespeichert: {0}.</value></data>
+  <data name="WorkspaceRoleMonitor" xml:space="preserve"><value>Aktivitätsmonitor</value></data>
+  <data name="SettingsAiInputInvalid" xml:space="preserve"><value>Länge der KI-Felder und des Schlüssels prüfen. Der Schlüssel darf keine Zeilenumbrüche enthalten.</value></data>
+  <data name="SavedSessionDraftTitle" xml:space="preserve"><value>Ungespeicherter Entwurf vorhanden</value></data>
+  <data name="SavedSessionDraftRestore" xml:space="preserve"><value>In Eingabefeld übernehmen</value></data>
+  <data name="SavedSessionDraftDiscard" xml:space="preserve"><value>Entwurf verwerfen</value></data>
+  <data name="AiSettingsMigrationFailed" xml:space="preserve"><value>Die bisherigen KI-Einstellungen konnten nicht übernommen werden. Geben Sie sie hier ein und speichern Sie sie. Die Originaldatei und Zugangsdaten bleiben erhalten.</value></data>
+  <data name="UsbCwOutput" xml:space="preserve"><value>USB-Audioausgang des X6100 für CW</value></data>
+  <data name="UsbCwReceiveOnly" xml:space="preserve"><value>Nur Empfang</value></data>
+  <data name="UsbCwUnavailable" xml:space="preserve"><value>Gespeicherter Ausgang nicht verfügbar</value></data>
+  <data name="UsbCwHint" xml:space="preserve"><value>Wählen Sie wie in WSJT-X den USB-Ausgang des Transceivers. Beim Senden verwendet die Station U-DIG. Angezeigt wird die CW-Signalfrequenz. Nach der Rückkehr zum Empfang bleibt SPLIT ausgeschaltet.</value></data>
+  <data name="UsbCwLevel" xml:space="preserve"><value>Tonpegel</value></data>
+  <data name="UsbCwReady" xml:space="preserve"><value>X6100 · CW-Senden über USB-Audio</value></data>
+  <data name="UsbCwSetup" xml:space="preserve"><value>X6100 · Empfang verfügbar. Wählen Sie zum Senden den USB-Audioausgang in den Funkeinstellungen.</value></data>
+  <data name="ServerOpenBrowser" xml:space="preserve"><value>Bedienoberfläche im Browser öffnen</value></data>
+  <data name="ServerCopyBrowserAddress" xml:space="preserve"><value>Browser-Adresse kopieren</value></data>
+  <data name="ServerBrowserUnavailable" xml:space="preserve"><value>Browser konnte nicht geöffnet werden. Kopieren Sie die Adresse und öffnen Sie sie manuell.</value></data>
+  <data name="AutomationPolicyTitle" xml:space="preserve"><value>Zeitplan und Regeln</value></data>
+  <data name="AutomationUseSchedule" xml:space="preserve"><value>Automatische Sendungen auf Zeitfenster begrenzen</value></data>
+  <data name="AutomationTimeZone" xml:space="preserve"><value>Zeitzone des Zeitplans</value></data>
+  <data name="AutomationFrom" xml:space="preserve"><value>Von</value></data>
+  <data name="AutomationUntil" xml:space="preserve"><value>Bis</value></data>
+  <data name="AutomationRemoveWindow" xml:space="preserve"><value>Zeitfenster entfernen</value></data>
+  <data name="AutomationAddWindow" xml:space="preserve"><value>Zeitfenster hinzufügen</value></data>
+  <data name="AutomationWindowHint" xml:space="preserve"><value>Der Zeitplan gilt für die Dauer der von Ihnen gestarteten Sitzung. Zwischen den Zeitfenstern hört der Roboter mit. Liegt das Ende vor dem Beginn, endet das Zeitfenster am Folgetag. Gleiche Zeiten ergeben 24 Stunden.</value></data>
+  <data name="AutomationPriority" xml:space="preserve"><value>Vorrangige Antworten · Rufzeichen in der gewünschten Reihenfolge</value></data>
+  <data name="AutomationExcluded" xml:space="preserve"><value>Zu überspringende Rufzeichen · durch Leerzeichen oder Zeilenumbrüche trennen</value></data>
+  <data name="AutomationAllBands" xml:space="preserve"><value>Wiederholte QSOs auf allen Bändern prüfen</value></data>
+  <data name="AutomationTransmitLimit" xml:space="preserve"><value>Höchstens so viele Sendungen pro Sitzung</value></data>
+  <data name="AutomationLimitInvalid" xml:space="preserve"><value>Eine Sendegrenze zwischen 1 und {0} eingeben.</value></data>
+  <data name="AutomationTimeInvalid" xml:space="preserve"><value>Eine Uhrzeit wie 09:30 eingeben.</value></data>
+  <data name="AutomationReadOnly" xml:space="preserve"><value>Die Regeln können angesehen werden. Änderungen sind möglich, sobald der Roboter ruht und die Bedienung frei ist.</value></data>
+  <data name="AutomationChanged" xml:space="preserve"><value>Die Stationseinstellungen wurden geändert. Die Regeln erneut öffnen, um die aktuellen Werte zu laden.</value></data>
+  <data name="AutomationTakeControlSave" xml:space="preserve"><value>Bedienung übernehmen und speichern</value></data>
+  <data name="AutomationDecisions" xml:space="preserve"><value>Letzte Entscheidungen des Roboters</value></data>
+  <data name="AutomationDecisionsEmpty" xml:space="preserve"><value>Nach dem Start wird hier angezeigt, warum ein Ruf gewählt oder übersprungen wurde.</value></data>
+  <data name="AutomationWaiting" xml:space="preserve"><value>Warte auf das Zeitfenster</value></data>
+  <data name="AutomationWaitingDetail" xml:space="preserve"><value>Empfang aktiv. Der Roboter hört bis zum Beginn des Zeitfensters mit.</value></data>
+  <data name="AutomationWindowOpens" xml:space="preserve"><value>Beginn des Zeitfensters</value></data>
+  <data name="AutomationListenBeforeTx" xml:space="preserve"><value>Vor dem Rufen prüft der Roboter, ob die Frequenz frei ist.</value></data>
+  <data name="TrainingReadFailed" xml:space="preserve"><value>Der Status der Trainingsstation konnte nicht geladen werden. Verbindung prüfen und Aktualisieren wählen.</value></data>
+  <data name="BrowserAdditionalHost" xml:space="preserve"><value>Zusätzlicher Hostname für VPN / Reverse Proxy (optional, ohne Port)</value></data>
+  <data name="AiConversationStyleLabel" xml:space="preserve"><value>Art der Funkverbindung</value></data>
+  <data name="AiStyleFormal" xml:space="preserve"><value>Standard-QSO · funktioniert offline</value></data>
+  <data name="AiStyleChat" xml:space="preserve"><value>Freies Gespräch</value></data>
+  <data name="AiStyleCustom" xml:space="preserve"><value>Gespräch nach meinen Vorgaben</value></data>
+  <data name="AiInstructionsLabel" xml:space="preserve"><value>Gesprächsthemen und gewünschter Stil</value></data>
+  <data name="AiStyleInvalid" xml:space="preserve"><value>Beschreiben Sie den Gesprächsstil in bis zu 1000 Zeichen oder wählen Sie einen anderen Stil.</value></data>
+  <data name="AiLimitsLabel" xml:space="preserve"><value>Anfragen pro Sitzung begrenzen</value></data>
+  <data name="AiLimitsHint" xml:space="preserve"><value>Jeder erneute Versuch zählt. Ist das Limit erreicht, pausiert der Roboter die Aussendung und hört weiter mit.</value></data>
+  <data name="AiRequestsLabel" xml:space="preserve"><value>Anfragen pro Sitzung (1–100)</value></data>
+  <data name="AiTokensLabel" xml:space="preserve"><value>Token pro Antwort (64–2048)</value></data>
+  <data name="AiRetriesLabel" xml:space="preserve"><value>Wiederholungen bei Fehler (0–2)</value></data>
+  <data name="AiLimitsInvalid" xml:space="preserve"><value>Zulässig sind 1–100 Anfragen, 64–2048 Token pro Antwort und 0–2 Wiederholungen.</value></data>
+  <data name="AiEnableAtStation" xml:space="preserve"><value>Aktivieren Sie den Roboter in den KI-Einstellungen der Station.</value></data>
+  <data name="AiRequestCount" xml:space="preserve"><value>KI-Anfragen in dieser Sitzung: {0} verbraucht, {1} übrig.</value></data>
+  <data name="AiRequestLimitReached" xml:space="preserve"><value>Alle KI-Anfragen für diese Sitzung sind aufgebraucht. Die Aussendung pausiert und der Empfang läuft weiter.</value></data>
+  <data name="Close" xml:space="preserve"><value>Schließen</value></data>
+  <data name="ServerAiSettingsUnavailable" xml:space="preserve"><value>Die KI-Einstellungen der Station konnten nicht geladen werden. Prüfen Sie die Verbindung und öffnen Sie die Einstellungen erneut.</value></data>
+  <data name="JumpToAir" xml:space="preserve"><value>Funkbetrieb</value></data>
+  <data name="JumpToRadio" xml:space="preserve"><value>Funkgerät</value></data>
+  <data name="JumpToDraft" xml:space="preserve"><value>CW-Text</value></data>
+  <data name="ServerTxNotConfirmed" xml:space="preserve"><value>Die Station hat den Abschluss dieser Aussendung noch nicht bestätigt.</value></data>
+  <data name="ProfileBackupCreate" xml:space="preserve"><value>Profil sichern…</value></data>
+  <data name="ProfileBackupOpen" xml:space="preserve"><value>Profilsicherung öffnen…</value></data>
+  <data name="ProfileBackupSaveFirst" xml:space="preserve"><value>Speichern Sie zuerst das Profil. Die Sicherung enthält nur seine gespeicherten Einstellungen.</value></data>
+  <data name="ProfileBackupFilter" xml:space="preserve"><value>CWCopilot-Profilsicherung (*.cwprofile)|*.cwprofile</value></data>
+  <data name="ProfileBackupSaved" xml:space="preserve"><value>Sicherung gespeichert. Verwenden Sie auf dem anderen Computer „Profilsicherung öffnen“.</value></data>
+  <data name="ProfileBackupImportedClient" xml:space="preserve"><value>Ein neues Clientprofil wurde erstellt. Prüfen Sie die Adresse und geben Sie bei Bedarf das Passwort ein. Es wurde keine Verbindung hergestellt; vorhandene Profile bleiben erhalten.</value></data>
+  <data name="ProfileBackupImportedStation" xml:space="preserve"><value>Ein neues Profil wurde erstellt. Wählen Sie vor dem Betrieb CAT und Audiogeräte neu. Netzwerkzugriff und Autostart sind aus. Es wurde nichts gestartet oder gesendet; vorhandene Profile bleiben erhalten.</value></data>
+  <data name="ProfileBackupWorking" xml:space="preserve"><value>Profilsicherung wird vorbereitet…</value></data>
+  <data name="ProfileBackupFailed" xml:space="preserve"><value>Übertragung fehlgeschlagen. Prüfen Sie Datei, freien Speicher und Ordnerzugriff. Die Profilliste wurde möglicherweise in einem anderen Fenster geändert; öffnen Sie sie erneut. Vorhandene Profile bleiben erhalten.</value></data>
+  <data name="ProfileBackupHardware" xml:space="preserve"><value>Funkstation</value></data>
+  <data name="ProfileBackupSummary" xml:space="preserve"><value>Profil: {0}&#10;Verwendung: {1} · {2}&#10;Sicherungsdatum: {3:g}&#10;Stationskonfigurationen: {4}&#10;Logbucheinträge: {5}</value></data>
+  <data name="ProfileBackupClientScope" xml:space="preserve"><value>Enthalten: die gespeicherte Verbindung dieses Clients (Adresse, Beobachtermodus, RustDesk-Kompatibilität), Sprache und CW-Stil. Einstellungen und Logbuch des entfernten Servers sind nicht enthalten.</value></data>
+  <data name="ProfileBackupStationScope" xml:space="preserve"><value>Falls vorhanden: Stationskonfigurationen, Operatordaten, Funkgeräte- und Decodereinstellungen, Automatikparameter und Zeitplan, ADIF-Logbücher, Sprache, CW-Stil und Bandeinstellungen.</value></data>
+  <data name="ProfileBackupExclusions" xml:space="preserve"><value>Nicht enthalten: Passwörter, KI- und Benachrichtigungsschlüssel, externe Dienste, CAT-/Audiogerätezuordnungen, aktive Sitzung und Entwürfe, Steuerrechte, Autostart, Diagnosedateien und ältere einzelne Logbuchsicherungen.</value></data>
+  <data name="ProfileBackupImportSafety" xml:space="preserve"><value>Es wird ein separates neues Profil erstellt. Vorhandene Daten werden nicht ersetzt. Die Station erhält neue Kennungen; Netzwerkzugriff wird deaktiviert. Es wird keine Verbindung hergestellt und nicht gesendet. Prüfen Sie die Einstellungen, bevor Sie das Profil öffnen.</value></data>
+  <data name="ProfileBackupPrivate" xml:space="preserve"><value>Die Sicherung enthält gespeicherte Operatordaten und Funkkontakte. Wählen Sie einen eigenen Ordner und geben Sie die Datei nur an vertrauenswürdige Personen weiter. Nicht gespeicherte Änderungen in diesem Fenster sind nicht enthalten.</value></data>
+  <data name="ProfileBackupImportNew" xml:space="preserve"><value>Neues Profil erstellen</value></data>
+  <data name="ProfileBackupChooseFile" xml:space="preserve"><value>Datei wählen…</value></data>
+  <data name="UpdateVersionsTitle" xml:space="preserve"><value>Versionen und Update</value></data>
+  <data name="UpdateThisComputerHelp" xml:space="preserve"><value>Aktualisiert wird das Programm auf diesem Computer. Dasselbe Fenster auf dem Stationscomputer öffnen. Das Paket kann über RustDesk übertragen werden; es enthält nur geänderte EXE-Teile.</value></data>
+  <data name="UpdateOpenPackage" xml:space="preserve"><value>Update-Paket öffnen…</value></data>
+  <data name="UpdateInstallRestart" xml:space="preserve"><value>Installieren und neu starten</value></data>
+  <data name="UpdateRestorePrevious" xml:space="preserve"><value>Vorherige Version wiederherstellen</value></data>
+  <data name="UpdateCloseInstancesHelp" xml:space="preserve"><value>Profile und Logbuch bleiben erhalten. Sendung beenden und andere CWCopilot-Fenster dieser Installation schließen. Server beenden sich erst nach bestätigtem Empfang. Bei einer Sperre bleibt die EXE unverändert.</value></data>
+  <data name="UpdateThisComputer" xml:space="preserve"><value>Dieser Computer</value></data>
+  <data name="UpdateLegacyBuildId" xml:space="preserve"><value>älterer Server: Build-ID fehlt</value></data>
+  <data name="UpdateStationUnavailable" xml:space="preserve"><value>Station nicht erreichbar</value></data>
+  <data name="UpdateSignatureHelp" xml:space="preserve"><value>Signatur und Build-IDs werden vor der Installation geprüft.</value></data>
+  <data name="UpdatePublishedExeRequired" xml:space="preserve"><value>Zum Aktualisieren die veröffentlichte einzelne CWCopilot.exe starten.</value></data>
+  <data name="UpdateInstalledResult" xml:space="preserve"><value>Update installiert. Profile und Logbuch erhalten.</value></data>
+  <data name="UpdateRolledBackResult" xml:space="preserve"><value>Vorherige Version wiederhergestellt. Profile und Logbuch erhalten.</value></data>
+  <data name="UpdateNotInstalledResult" xml:space="preserve"><value>Update nicht installiert. Andere Fenster schließen, TX-Status prüfen und wiederholen. Das bisherige Programm blieb erhalten.</value></data>
+  <data name="UpdateReadingPackage" xml:space="preserve"><value>Paketsignatur und Daten werden geprüft…</value></data>
+  <data name="UpdateAlreadyInstalled" xml:space="preserve"><value>Dieser Build ist bereits installiert. Eine erneute Installation ist nicht erforderlich.</value></data>
+  <data name="UpdateSignatureMatches" xml:space="preserve"><value>Signatur bestätigt. Paket passt zu diesem Build.</value></data>
+  <data name="UpdateWrongPackage" xml:space="preserve"><value>Paket für einen anderen Build. Gleiche Versionsnummern können unterschiedliche Build-IDs haben.</value></data>
+  <data name="UpdatePreparingRestart" xml:space="preserve"><value>Stationsstatus wird geprüft und Neustart vorbereitet…</value></data>
+  <data name="UpdateConfirmReceiveFirst" xml:space="preserve"><value>Zuerst TX beenden und Empfang bestätigen.</value></data>
+  <data name="UpdateVerificationFailed" xml:space="preserve"><value>Paketprüfung fehlgeschlagen. Ein signierter Release für diesen Build wird benötigt.</value></data>
+  <data name="UpdateStationStateUnavailable" xml:space="preserve"><value>Stationsstatus konnte nicht bestätigt werden. Verbindung prüfen und wiederholen.</value></data>
+  <data name="UpdateInstallFailure" xml:space="preserve"><value>Update nicht durchgeführt. Paket prüfen, andere Programmfenster schließen und Schreibrechte des Ordners prüfen.</value></data>
+  <data name="UpdateWindowTitle" xml:space="preserve"><value>CWCopilot aktualisieren</value></data>
+  <data name="UpdateWaitForWindow" xml:space="preserve"><value>Warte auf das Schließen des Bedienfensters…</value></data>
+  <data name="UpdateVerifyInstalled" xml:space="preserve"><value>Signatur und installierter Build werden geprüft…</value></data>
+  <data name="UpdateFileInUse" xml:space="preserve"><value>Die Programmdatei wird noch verwendet</value></data>
+  <data name="UpdateInstalling" xml:space="preserve"><value>Geprüfter Build wird installiert…</value></data>
+  <data name="UpdateRestarting" xml:space="preserve"><value>Fertig. CWCopilot wird gestartet…</value></data>
+  <data name="UpdateNotCompleted" xml:space="preserve"><value>Update nicht durchgeführt</value></data>
+  <data name="UpdateWaitForInstances" xml:space="preserve"><value>Sendung beenden und andere Fenster dieser Installation schließen. Server mit aktivem TX oder unbestätigtem Empfang laufen weiter. Maximale Wartezeit: 90 Sekunden.</value></data>
+  <data name="UpdateKeepComputerOn" xml:space="preserve"><value>Profile und Logbuch bleiben erhalten. Den Computer bis zum Abschluss eingeschaltet lassen.</value></data>
+  <data name="UpdateWaitTimedOut" xml:space="preserve"><value>Das Programm war nach 90 Sekunden noch belegt. Die bisherige EXE wurde nicht ersetzt. Andere Fenster schließen, TX prüfen und erneut versuchen.</value></data>
+  <data name="UpdateDirectoryDenied" xml:space="preserve"><value>Windows verweigert den Schreibzugriff auf den Programmordner. Der bisherige Build blieb erhalten. Ordnerberechtigungen prüfen.</value></data>
+  <data name="UpdateDataInvalid" xml:space="preserve"><value>Signatur, Paket oder Basis-Build haben die Prüfung nicht bestanden. Das bisherige Programm blieb erhalten; ein passendes signiertes Paket verwenden.</value></data>
+  <data name="UpdateFileReplaceFailed" xml:space="preserve"><value>Die Programmdatei konnte nicht ersetzt werden. Freien Speicher und Ordnerzugriff prüfen. Der aktuelle oder vorherige geprüfte Build bleibt in dieser Installation verfügbar.</value></data>
+  <data name="UpdateExecutableUnknown" xml:space="preserve"><value>Das installierte Programm wurde nicht gefunden.</value></data>
+  <data name="UpdateSingleExeOnly" xml:space="preserve"><value>Starten Sie die veröffentlichte CWCopilot.exe für das Update.</value></data>
+  <data name="UpdatePreviousUnavailable" xml:space="preserve"><value>Es ist kein geprüfter früherer Build vorhanden.</value></data>
+  <data name="UpdateBaseMismatch" xml:space="preserve"><value>Das Paket ist für einen anderen Build bestimmt.</value></data>
+  <data name="UpdateHelperStartFailed" xml:space="preserve"><value>Die Aktualisierung konnte nicht gestartet werden.</value></data>
+  <data name="UpdateRequestEmpty" xml:space="preserve"><value>Die Aktualisierungsanfrage ist leer.</value></data>
+  <data name="UpdateRequestInvalid" xml:space="preserve"><value>Die Aktualisierungsanfrage ist ungültig.</value></data>
+  <data name="SessionDraftCloseUnconfirmed" xml:space="preserve"><value>Die Station hat das Speichern des Entwurfs vor dem Schließen des Fensters nicht bestätigt.</value></data>
+  <data name="OperatorBrowserButton" xml:space="preserve"><value>Browser</value></data>
+  <data name="CwReplyAudioOff"><value>Der Audioempfang ist aus. Prüfen Sie den Audioeingang der Station, um die Antwort zu hören.</value></data>
+  <data name="CwReceivePreparationFailed"><value>Der Empfang konnte nicht starten. Es wurde kein Text gesendet. Prüfen Sie die Verbindung zum Funkgerät und den Audioeingang der Station.</value></data>
+  <data name="CwTextNotSent"><value>Es wurde kein Text gesendet.</value></data>
+  <data name="AutomaticReceive"><value>Empfang automatisch starten und nach Ausfällen wiederherstellen</value></data>
+  <data name="DraftTools" xml:space="preserve"><value>Langer Text und Vorlagen (F4)</value></data>
+  <data name="DraftHelp" xml:space="preserve"><value>Text teilen, einen Teil auswählen und in den Editor laden. Jeden Teil einzeln mit Strg+Enter senden.</value></data>
+  <data name="DraftSplit" xml:space="preserve"><value>Teilen</value></data>
+  <data name="DraftLatin" xml:space="preserve"><value>In lateinische Schrift</value></data>
+  <data name="DraftUse" xml:space="preserve"><value>In den Editor</value></data>
+  <data name="DraftRepeat" xml:space="preserve"><value>Wiederholen (F7)</value></data>
+  <data name="DraftInvalid" xml:space="preserve"><value>Zeichen und Wortlänge prüfen. Lange Wörter kürzen oder Geschwindigkeit erhöhen.</value></data>
+  <data name="DraftReplace" xml:space="preserve"><value>Aktuellen Sendetext ersetzen?</value></data>
+  <data name="DraftNoRepeat" xml:space="preserve"><value>Noch keine bestätigte manuelle Sendung.</value></data>
+  <data name="ServerAlerts" xml:space="preserve"><value>Fehler-, STOP- und QSO-Meldungen auch ohne geöffnetes Fenster vom Server senden</value></data>
+  <data name="AlertLogged" xml:space="preserve"><value>QSO protokolliert</value></data>
+  <data name="AlertStop" xml:space="preserve"><value>STOP angefordert</value></data>
+  <data name="AlertCat" xml:space="preserve"><value>Funkgerät getrennt</value></data>
+  <data name="AlertAudio" xml:space="preserve"><value>Audioeingang getrennt</value></data>
+  <data name="AlertWarning" xml:space="preserve"><value>Stationswarnung</value></data>
+  <data name="WindowsStartupUnavailable" xml:space="preserve"><value>Kein Zugriff auf die Autostart-Einstellungen. Der vorhandene Eintrag bleibt erhalten.</value></data>
+  <data name="SecretStoreUnavailable" xml:space="preserve"><value>Die Windows-Anmeldeinformationsverwaltung ist nicht verfügbar. Prüfen Sie den Zugriff vor der Verwendung des Schlüssels.</value></data>
+  <data name="ProductFirstProfile" xml:space="preserve"><value>Das erste Profil ist geöffnet. Rechts ausfüllen und "Speichern und öffnen" wählen.</value></data>
+  <data name="ProductTunnelOnly" xml:space="preserve"><value>Dieser Computer und RustDesk-TCP-Tunnel</value></data>
+  <data name="TunnelServerHint" xml:space="preserve"><value>RustDesk-Tunnel an 127.0.0.1 weiterleiten, entfernter Port {0}. Direkter LAN- und VPN-Zugriff ist aus.</value></data>
+  <data name="TunnelClientHint" xml:space="preserve"><value>http://127.0.0.1 mit Doppelpunkt und lokalem RustDesk-Port eingeben, z. B. http://127.0.0.1:17310.</value></data>
+  <data name="TunnelTrustedHint" xml:space="preserve"><value>Jeder mit Zugriff auf diesen Computer oder den Tunnel kann sich ohne Passwort verbinden.</value></data>
+  <data name="StationTuning" xml:space="preserve"><value>Übungsbetrieb</value></data>
+  <data name="CatReadback" xml:space="preserve"><value>Per CAT bestätigt</value></data>
+  <data name="ReceiveTargetBand" xml:space="preserve"><value>Zielband</value></data>
+  <data name="OutsideBand" xml:space="preserve"><value>Außerhalb der Bandliste</value></data>
+  <data name="TuningPending" xml:space="preserve"><value>Änderungen noch nicht übernommen. Die aktuelle Frequenz der Station steht oben.</value></data>
+  <data name="FollowStation" xml:space="preserve"><value>Stationswerte übernehmen</value></data>
+  <data name="ToneTraceHelp" xml:space="preserve"><value>Pegel des gewählten CW-Tons der letzten 4 Sekunden einschließlich Hintergrundrauschen.</value></data>
+  <data name="ReceiveBlockedTitle" xml:space="preserve"><value>Empfang aus · Steuerung belegt</value></data>
+  <data name="RequestControl" xml:space="preserve"><value>Steuerung anfragen</value></data>
+  <data name="HandoffWaiting" xml:space="preserve"><value>Warte auf Antwort</value></data>
+  <data name="HandoffWaitingForOwner" xml:space="preserve"><value>Warte auf Bestätigung im anderen Fenster ({0}).</value></data>
+  <data name="ReceiveOwned" xml:space="preserve"><value>Ein anderes Fenster steuert die Station ({0}). Hier anfragen oder dort freigeben.</value></data>
+  <data name="ReceiveOwnedReadOnly" xml:space="preserve"><value>Ein anderes Fenster steuert die Station ({0}). Der Bediener stellt den Empfang ein.</value></data>
+  <data name="ReceiveAutomationBusy" xml:space="preserve"><value>Der Roboter steuert die Station. Für manuelle Abstimmung die Steuerung übernehmen.</value></data>
+  <data name="ReceiveControlChanged" xml:space="preserve"><value>Beim Empfangsstart war die Steuerung belegt. Jetzt erneut versuchen.</value></data>
+  <data name="ReceiveNotConfirmed" xml:space="preserve"><value>Die Station hat den Empfang mit gewählter Frequenz und Betriebsart nicht bestätigt. Funkstatus prüfen.</value></data>
+  <data name="OwnerRemote" xml:space="preserve"><value>Remote-Client</value></data>
+  <data name="OwnerAtStation" xml:space="preserve"><value>Stationsfenster</value></data>
+  <data name="TunnelAccessHelp" xml:space="preserve"><value>Im Client dieselbe Anmeldemethode wählen. Für RustDesk den lokalen Tunnelport eingeben und "Über RustDesk-TCP-Tunnel verbinden" wählen.</value></data>
+  <data name="ReceiveOtherOwner" xml:space="preserve"><value>Die Steuerung ist belegt. Hier anfragen oder im anderen Fenster freigeben.</value></data>
+  <data name="RadioResponseTimeout" xml:space="preserve"><value>{0} antwortet nicht. Stromversorgung, CAT-Port und Baudrate prüfen.</value></data>
+  <data name="RadioPortBusy" xml:space="preserve"><value>Der CAT-Port für {0} ist nicht verfügbar oder wird bereits verwendet.</value></data>
+  <data name="RadioPortOpen" xml:space="preserve"><value>Der CAT-Port für {0} konnte nicht geöffnet werden.</value></data>
+  <data name="RadioPortFailed" xml:space="preserve"><value>CAT-Verbindung mit {0} unterbrochen. Kabel und Porteinstellungen prüfen.</value></data>
+  <data name="RadioOpenFailed" xml:space="preserve"><value>Keine Verbindung zu {0}. Stromversorgung und CAT-Einstellungen prüfen.</value></data>
+  <data name="AudioDeviceBusy" xml:space="preserve"><value>Eine andere Anwendung verwendet den USB-Audioeingang.</value></data>
+  <data name="AudioFormatUnsupported" xml:space="preserve"><value>Das Format des USB-Audioeingangs wird nicht unterstützt.</value></data>
+  <data name="AudioInputFailed" xml:space="preserve"><value>Kein Audiosignal. Ausgewählten USB-Audioeingang prüfen.</value></data>
+  <data name="AudioReconnectFailed" xml:space="preserve"><value>Empfang konnte nicht fortgesetzt werden. CAT und USB-Audio prüfen.</value></data>
+  <data name="AudioReconnected" xml:space="preserve"><value>Automatischer Empfang ist aktiv.</value></data>
+  <data name="EventMessageTooLong" xml:space="preserve"><value>Maximale CW-Länge erreicht. Dekodierung wird nach einer Pause fortgesetzt.</value></data>
+  <data name="EventSignalBreak" xml:space="preserve"><value>Audiolücke erkannt. Die unvollständige CW-Nachricht wurde verworfen.</value></data>
+  <data name="EventRadioDisconnected" xml:space="preserve"><value>Verbindung zum Funkgerät getrennt.</value></data>
+  <data name="EventAudioStopped" xml:space="preserve"><value>Audioempfang beendet.</value></data>
+  <data name="ErrorTimeout" xml:space="preserve"><value>Die Station antwortet nicht. Verbindung prüfen und Status aktualisieren.</value></data>
+  <data name="ErrorConflict" xml:space="preserve"><value>Stationszustand geändert. Aktualisieren und prüfen, wer die Steuerung hat.</value></data>
+  <data name="ErrorReadOnly" xml:space="preserve"><value>Keine Berechtigung. Rolle und Anmeldemethode im Profil prüfen.</value></data>
+  <data name="ErrorService" xml:space="preserve"><value>Anfrage abgelehnt (HTTP {0}). Einstellungen und Stationsstatus prüfen.</value></data>
+  <data name="ErrorInput" xml:space="preserve"><value>Eingaben und Einstellungen prüfen.</value></data>
+  <data name="ErrorFiles" xml:space="preserve"><value>Daten konnten nicht gelesen oder gespeichert werden. Dateizugriff prüfen.</value></data>
+  <data name="ErrorDesktop" xml:space="preserve"><value>Vorgang fehlgeschlagen. Einstellungen und Stationsstatus prüfen.</value></data>
+  <data name="OperationError" xml:space="preserve"><value>{0} fehlgeschlagen. {1}</value></data>
+  <data name="OperationFailedReason" xml:space="preserve"><value>Fehler. {0}</value></data>
+  <data name="ProtocolIssue" xml:space="preserve"><value>Stationsantwort konnte nicht gelesen werden. {0}</value></data>
+  <data name="RestoreError" xml:space="preserve"><value>Wiederherstellung nach STOP fehlgeschlagen. {0}</value></data>
+  <data name="HandoffRefused" xml:space="preserve"><value>Steuerungsanfrage von {0} abgelehnt.</value></data>
+  <data name="AudioDbLevels" xml:space="preserve"><value>RMS {0:F1} dBFS · Spitze {1:F1} dBFS</value></data>
+  <data name="RobotTxArmed" xml:space="preserve"><value>QSO-Roboter darf bis {0} senden. Verbleibende Nachrichten - {1}.</value></data>
+  <data name="AdifWriteError" xml:space="preserve"><value>QSO beendet, Speichern in ADIF fehlgeschlagen. {0}</value></data>
+  <data name="AiReviewBeforeSend" xml:space="preserve"><value>Die Antwort hat die CW-Prüfung bestanden. Sie kann vor dem Senden bearbeitet werden.</value></data>
+  <data name="DigestTitle" xml:space="preserve"><value>CWCopilot-Übersicht</value></data>
+  <data name="NotifyDecoderTitle" xml:space="preserve"><value>CWCopilot-Dekoder</value></data>
+  <data name="NotifyCompleteTitle" xml:space="preserve"><value>CWCopilot · QSO beendet</value></data>
+  <data name="NotifyTranscriptTitle" xml:space="preserve"><value>CWCopilot · QSO-Verlauf</value></data>
+  <data name="NotifyDisconnectedTitle" xml:space="preserve"><value>CWCopilot · Stationsverbindung verloren</value></data>
+  <data name="NotifyConnectingBody" xml:space="preserve"><value>Der Client stellt die Verbindung wieder her.</value></data>
+  <data name="NotifyStartTitle" xml:space="preserve"><value>CWCopilot · QSO begonnen</value></data>
+  <data name="NotifyStartBody" xml:space="preserve"><value>QSO mit {0} begonnen.</value></data>
+  <data name="ReceiveErrorDetail" xml:space="preserve"><value>Empfang wurde nicht gestartet. {0}</value></data>
+  <data name="AiPreviewAudit" xml:space="preserve"><value>{0} · {1} Zeichen empfangen, {2} vorbereitet · {3}. Keine Sendung.</value></data>
+  <data name="AiStepSummary" xml:space="preserve"><value>KI-Schritt {0} · {1} · {2} · {3}</value></data>
+  <data name="RobotStepSummary" xml:space="preserve"><value>Roboterschritt {0} · {1} Zeichen · {2} · {3}</value></data>
+  <data name="TxAccepted" xml:space="preserve"><value>Sendeauftrag angenommen</value></data>
+  <data name="TxNotAccepted" xml:space="preserve"><value>Sendung nicht bestätigt</value></data>
+  <data name="RestoreConfirmed" xml:space="preserve"><value>Einstellungen wiederhergestellt</value></data>
+  <data name="RestoreUnconfirmed" xml:space="preserve"><value>Wiederherstellung nicht bestätigt</value></data>
+  <data name="RobotTimeout" xml:space="preserve"><value>Sitzungszeit abgelaufen</value></data>
+  <data name="RobotTxLimit" xml:space="preserve"><value>Sendelimit erreicht</value></data>
+  <data name="RobotAttemptLimit" xml:space="preserve"><value>Rufversuche aufgebraucht</value></data>
+  <data name="RobotFinished" xml:space="preserve"><value>Sitzung beendet</value></data>
+  <data name="RobotInterrupted" xml:space="preserve"><value>Sitzung unterbrochen</value></data>
+  <data name="StateTrue" xml:space="preserve"><value>ja</value></data>
+  <data name="StateFalse" xml:space="preserve"><value>nein</value></data>
+  <data name="RadioBaudDescription" xml:space="preserve"><value>{0} · {1} · {2} Baud</value></data>
+  <data name="RobotReviewing" xml:space="preserve"><value>Antwort wird geprüft</value></data>
+  <data name="AudioFileType" xml:space="preserve"><value>WAV-Aufnahme (*.wav)|*.wav</value></data>
+  <data name="UpdateFileType" xml:space="preserve"><value>CWCopilot-Aktualisierung (*.cwupdate)|*.cwupdate</value></data>
+  <data name="PolicyAllowed" xml:space="preserve"><value>erlaubt</value></data>
+  <data name="PolicyBlocked" xml:space="preserve"><value>gesperrt</value></data>
+  <data name="NotificationCheckSettings" xml:space="preserve"><value>Ziel und Zugangsdaten prüfen</value></data>
+  <data name="AgentRoleViewer" xml:space="preserve"><value>Beobachter</value></data>
+  <data name="AgentRoleOperator" xml:space="preserve"><value>Bediener</value></data>
+  <data name="AgentRoleRobot" xml:space="preserve"><value>Bediener mit Automatik</value></data>
+  <data name="AgentRoleUnknown" xml:space="preserve"><value>unbekannt</value></data>
+  <data name="SendDraftHint" xml:space="preserve"><value>Zum Übertragen auf „Senden“ klicken.</value></data>
+  <data name="DecisionScheduleNoWindow" xml:space="preserve"><value>Bis zum Sitzungsende ist kein Betriebszeitfenster mehr verfügbar.</value></data>
+  <data name="DecisionScheduleWaiting" xml:space="preserve"><value>Die Automatik wartet auf das nächste Betriebszeitfenster.</value></data>
+  <data name="DecisionScheduleWindowOpen" xml:space="preserve"><value>Das Betriebszeitfenster ist offen. Vor jeder Sendung prüft die Automatik die verbleibende Zeit.</value></data>
+  <data name="DecisionScheduleWindowClosed" xml:space="preserve"><value>Das Betriebszeitfenster ist geschlossen. Ein offenes QSO wurde zurückgesetzt.</value></data>
+  <data name="DecisionScheduleTxDeferred" xml:space="preserve"><value>Die verbleibende Zeit reicht nicht für die Sendung. Der Empfang läuft weiter.</value></data>
+  <data name="DecisionOutsideTimeWindow" xml:space="preserve"><value>Der Zeitplan lässt momentan keine Sendung zu.</value></data>
+  <data name="DecisionCorrespondentExcluded" xml:space="preserve"><value>Das Rufzeichen ist ausgeschlossen. Die Automatik antwortet nicht.</value></data>
+  <data name="DecisionRepeatQsoSkipped" xml:space="preserve"><value>Das wiederholte QSO entfällt wegen der Logbuchregeln oder einer anderen aktiven Sitzung.</value></data>
+  <data name="DecisionCorrespondentSelected" xml:space="preserve"><value>Die Automatik hat eine Gegenstation aus den empfangenen Anrufen ausgewählt.</value></data>
+  <data name="DecisionTxConfirmed" xml:space="preserve"><value>Sendung beendet. Rückkehr zum Empfang bestätigt.</value></data>
+  <data name="DecisionAiTxConfirmed" xml:space="preserve"><value>KI-Antwort gesendet. Rückkehr zum Empfang bestätigt.</value></data>
+  <data name="DecisionTxRejected" xml:space="preserve"><value>Die Station hat den erfolgreichen Abschluss der Sendung nicht bestätigt. Funkgerät prüfen.</value></data>
+  <data name="DecisionAiDecision" xml:space="preserve"><value>Der Versand der KI-Antwort wurde nicht bestätigt.</value></data>
+  <data name="DecisionStopRequested" xml:space="preserve"><value>Die Automatik wurde durch STOP oder das Herunterfahren des Servers beendet.</value></data>
+  <data name="DecisionModeHandoff" xml:space="preserve"><value>Die Automatik hat die Steuerung an den Operator übergeben.</value></data>
+  <data name="DecisionOperatorLock" xml:space="preserve"><value>Automatisches Senden ist durch den Operator oder die Stationseinstellungen gesperrt.</value></data>
+  <data name="DecisionOperatorProfileMissing" xml:space="preserve"><value>Das Rufzeichen des Operators in den Stationseinstellungen speichern.</value></data>
+  <data name="DecisionRadioNotReady" xml:space="preserve"><value>Das Funkgerät hat Frequenz, CW-Modus oder Sendebereitschaft nicht bestätigt.</value></data>
+  <data name="DecisionReceivePipelineUnhealthy" xml:space="preserve"><value>Audioempfang unterbrochen. Automatisches Senden gestoppt.</value></data>
+  <data name="DecisionFrequencyOutsideCwSegment" xml:space="preserve"><value>Die Frequenz liegt außerhalb des empfohlenen CW-Bereichs.</value></data>
+  <data name="DecisionRfPowerLimit" xml:space="preserve"><value>Die Leistung überschreitet das eingestellte Limit der Station.</value></data>
+  <data name="DecisionMessageLengthLimit" xml:space="preserve"><value>Die Antwort ist zu lang für eine einzelne Sendung.</value></data>
+  <data name="DecisionMessageDurationLimit" xml:space="preserve"><value>Die geschätzte Sendedauer überschreitet das Limit.</value></data>
+  <data name="DecisionAttemptLimit" xml:space="preserve"><value>Das Limit für automatische Sendungen ist erreicht.</value></data>
+  <data name="DecisionMessageLimitReached" xml:space="preserve"><value>Das Limit für KI-Nachrichten ist erreicht. Zum Neustart das Senden erneut bestätigen.</value></data>
+  <data name="DecisionSessionTimeout" xml:space="preserve"><value>Die Betriebszeit der Automatik ist abgelaufen.</value></data>
+  <data name="DecisionEmptyReply" xml:space="preserve"><value>Die KI-Antwort war leer. Es wurde nichts gesendet.</value></data>
+  <data name="DecisionAiRequestStarted" xml:space="preserve"><value>Anfrage auf das Sitzungslimit angerechnet. Warten auf die KI-Antwort.</value></data>
+  <data name="DecisionAiRequestRetry" xml:space="preserve"><value>Die KI-Anfrage wird wiederholt. Auch dieser Versuch zählt zum Sitzungslimit.</value></data>
+  <data name="DecisionAiRequestLimitReached" xml:space="preserve"><value>Das Limit für KI-Anfragen ist erreicht. Die Automatik ist gestoppt, der Empfang läuft weiter.</value></data>
+  <data name="DecisionAuthenticationFailed" xml:space="preserve"><value>KI-Anmeldung fehlgeschlagen. Schlüssel auf dem Stationsserver prüfen.</value></data>
+  <data name="DecisionEndpointNotFound" xml:space="preserve"><value>Adresse und Modell in den Einstellungen des KI-Anbieters prüfen.</value></data>
+  <data name="DecisionRateLimited" xml:space="preserve"><value>Der KI-Anbieter begrenzt vorübergehend die Anfragerate.</value></data>
+  <data name="DecisionProviderTimeout" xml:space="preserve"><value>Die KI hat nicht rechtzeitig geantwortet. Es wurde nichts gesendet.</value></data>
+  <data name="DecisionNetworkFailure" xml:space="preserve"><value>Der KI-Anbieter ist nicht erreichbar. Es wurde keine Antwort gesendet.</value></data>
+  <data name="DecisionProviderRejectedRequest" xml:space="preserve"><value>Der KI-Anbieter hat keine gültige Antwort geliefert. Es wurde nichts gesendet.</value></data>
+  <data name="DecisionResponseTooLarge" xml:space="preserve"><value>Die KI-Anfrage oder Antwort überschreitet das Größenlimit.</value></data>
+  <data name="DecisionRedirectBlocked" xml:space="preserve"><value>Verbindung blockiert. Adresse des KI-Anbieters prüfen.</value></data>
+  <data name="DecisionNotAddressedToSession" xml:space="preserve"><value>Die Nachricht war an eine andere Station gerichtet. Es wurde keine Antwort gesendet.</value></data>
+  <data name="DecisionUnsupportedCharacter" xml:space="preserve"><value>Die Antwort enthält Zeichen, die der gewählte CW-Code nicht unterstützt.</value></data>
+  <data name="DecisionCallsignInBody" xml:space="preserve"><value>Die KI hat ein zusätzliches Rufzeichen eingefügt. Antwort verworfen.</value></data>
+  <data name="DecisionRadioRestoreNotConfirmed" xml:space="preserve"><value>Rückkehr zum Empfang nicht bestätigt. Zustand des Funkgeräts prüfen.</value></data>
+  <data name="DecisionQsoCompleted" xml:space="preserve"><value>QSO beendet und ins Logbuch eingetragen.</value></data>
+  <data name="DecisionFormalQsoCompleted" xml:space="preserve"><value>Standardaustausch abgeschlossen.</value></data>
+  <data name="DecisionSoftStopCompleted" xml:space="preserve"><value>Die Automatik wurde auf Wunsch des Operators beendet.</value></data>
+  <data name="DecisionTransmissionCancelled" xml:space="preserve"><value>Sendung abgebrochen.</value></data>
+  <data name="DecisionStaleContact" xml:space="preserve"><value>Die QSO-Daten sind veraltet. Vor dem Fortfahren Gegenstation und Antwort prüfen.</value></data>
+  <data name="DecisionReservationLost" xml:space="preserve"><value>Die Reservierung der Gegenstation ist abgelaufen. Es wurde keine Antwort gesendet.</value></data>
+  <data name="DecisionEventStreamEnded" xml:space="preserve"><value>Die Automatik wurde unterbrochen. Stationszustand prüfen.</value></data>
+  <data name="DecisionAiServerNotConfigured" xml:space="preserve"><value>KI auf dem Stationsserver einrichten und aktivieren.</value></data>
+  <data name="DecisionAiPrivacyPermissionRequired" xml:space="preserve"><value>In den KI-Einstellungen die Weitergabe des empfangenen Textes an den Anbieter erlauben.</value></data>
+  <data name="DecisionOperatorProfileChanged" xml:space="preserve"><value>Das Operatorprofil wurde geändert. Zum Fortfahren den Neustart bestätigen.</value></data>
+  <data name="DecisionUnknown" xml:space="preserve"><value>Für diese Entscheidung liegt keine Beschreibung vor. Stationszustand prüfen.</value></data>
+  <data name="ErrorAiChanged" xml:space="preserve"><value>Die KI-Einstellungen wurden geändert. Vor dem Speichern erneut öffnen.</value></data>
+  <data name="ErrorAiInvalid" xml:space="preserve"><value>KI-Einstellungen und Zugriff auf die Einstellungsdatei auf dem Stationsserver prüfen.</value></data>
+  <data name="ErrorContactStale" xml:space="preserve"><value>Die Antwort ist veraltet oder der Empfang war unterbrochen. Setzen Sie das QSO manuell fort oder setzen Sie es vor dem Start der Automatik zurück.</value></data>
+  <data name="ErrorContactChanged" xml:space="preserve"><value>Frequenz oder Rufzeichen weicht vom aktuellen QSO ab. Prüfen Sie beides vor dem Start der Automatik.</value></data>
+  <data name="ErrorManualCall" xml:space="preserve"><value>Der gewählte Ruf erfordert eine manuelle Antwort. Setzen Sie das QSO für eine neue Verbindung zurück.</value></data>
+  <data name="ErrorEditedReply" xml:space="preserve"><value>Die Antwort wurde geändert. Prüfen und senden Sie sie vor dem Start der Automatik manuell.</value></data>
+  <data name="ErrorRobotTxBusy" xml:space="preserve"><value>Die Sendung läuft. Warten Sie vor dem Start der Automatik auf RX.</value></data>
+  <data name="ErrorSessionAction" xml:space="preserve"><value>Die Station hat die Aktion abgelehnt. Betriebsart, QSO-Einstellungen und Automatikstatus prüfen.</value></data>
+  <data name="EventLogbookChanged" xml:space="preserve"><value>Das Stationslogbuch wurde aktualisiert.</value></data>
+  <data name="EventReceptionUpdated" xml:space="preserve"><value>CW-Empfang aktualisiert.</value></data>
+  <data name="OwnerAutomation" xml:space="preserve"><value>Stationsautomatik</value></data>
+  <data name="OwnerBrowser" xml:space="preserve"><value>Browserfenster</value></data>
+  <data name="OwnerSettings" xml:space="preserve"><value>Stationseinstellungen</value></data>
+  <data name="OwnerQsoRobot" xml:space="preserve"><value>QSO-Roboter</value></data>
+  <data name="OwnerAiRobot" xml:space="preserve"><value>KI-Roboter</value></data>
+  <data name="MeterSplitOff" xml:space="preserve"><value>SPLIT aus</value></data>
+  <data name="MeterSplitUnknown" xml:space="preserve"><value>SPLIT/DUP unbekannt</value></data>
+  <data name="MeterOffset" xml:space="preserve"><value>{0} · TX-Frequenz kann abweichen</value></data>
+  <data name="MeterActive" xml:space="preserve"><value>TX aktiv · Spitzenwerte</value></data>
+  <data name="MeterLast" xml:space="preserve"><value>Letztes TX · Spitzenwerte</value></data>
+  <data name="MeterValues" xml:space="preserve"><value>Po {0} · SWR {1}</value></data>
+  <data name="MeterNoData" xml:space="preserve"><value>Keine Po- oder SWR-Daten</value></data>
+  <data name="MeterZero" xml:space="preserve"><value>Po 0% · keine HF erfasst</value></data>
+  <data name="MeterSamples" xml:space="preserve"><value>Messwerte Po / SWR · {0} / {1}</value></data>
+  <data name="MeterHelp" xml:space="preserve"><value>Po zeigt die relative Ausgangsleistung am Gerät. Spitzenwerte werden während CW erfasst. Pausen können Nullwerte ergeben. SWR wird nur nach Po über null erfasst. Empfang separat prüfen.</value></data>
+</root>

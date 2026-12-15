@@ -1,0 +1,24 @@
+{
+  "sequence": 22,
+  "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+  "type": "AudioVisualizationUpdated",
+  "message": "Synthetic audio frame.",
+  "statusRevision": 11,
+  "decodedCw": null,
+  "audioVisualization": {
+    "rmsDbfs": -31.5,
+    "peakDbfs": -12.25,
+    "minimumFrequencyHz": 300,
+    "maximumFrequencyHz": 1200,
+    "spectrumDbfs": [
+      -80,
+      -54.5,
+      -20.25,
+      -61
+    ]
+  },
+  "code": "audio.visualization_updated",
+  "loggedQso": null,
+  "cwReception": null,
+  "uncertainCw": null
+}

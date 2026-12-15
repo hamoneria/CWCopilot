@@ -1,0 +1,783 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:CWCopilot.Desktop" xmlns:controls="clr-namespace:CWCopilot.Desktop.Controls" xmlns:localization="clr-namespace:CWCopilot.Desktop.Localization" x:Class="CWCopilot.Desktop.MainWindow" Title="CWCopilot" Width="1440" Height="900" MinWidth="680" MinHeight="430" Background="#080F1A" Foreground="#EDF3F8" FontFamily="Segoe UI" WindowStartupLocation="CenterScreen" UseLayoutRounding="True" SnapsToDevicePixels="True" SizeChanged="OnWorkspaceSizeChanged" PreviewKeyDown="OnWorkspaceKeyDown">
+  <Window.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="Themes/OperatorTheme.xaml"/>
+      </ResourceDictionary.MergedDictionaries>
+    <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+    <SolidColorBrush x:Key="PanelBrush" Color="#111D2B"/>
+    <SolidColorBrush x:Key="PanelRaisedBrush" Color="#19293A"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#263D53"/>
+    <SolidColorBrush x:Key="MutedBrush" Color="#A6B9CA"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#42E3BA"/>
+
+    <Style TargetType="TextBox" BasedOn="{StaticResource OperatorTextBox}"/>
+    <Style TargetType="ComboBox" BasedOn="{StaticResource OperatorComboBox}"/>
+    <Style x:Key="PrimaryButton" TargetType="Button">
+      <Setter Property="Background" Value="#159A70"/>
+      <Setter Property="Foreground" Value="White"/>
+      <Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="Padding" Value="14,10"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border x:Name="ButtonBorder" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="6">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" RecognizesAccessKey="True"/>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsKeyboardFocused" Value="True">
+                <Setter TargetName="ButtonBorder" Property="BorderBrush" Value="#8FE6C6"/>
+                <Setter TargetName="ButtonBorder" Property="BorderThickness" Value="2"/>
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+      <Style.Triggers>
+        <Trigger Property="IsMouseOver" Value="True">
+          <Setter Property="Background" Value="#1DB985"/>
+        </Trigger>
+        <Trigger Property="IsPressed" Value="True">
+          <Setter Property="Background" Value="#0B6B4F"/>
+          <Setter Property="Foreground" Value="#FFFFFF"/>
+        </Trigger>
+        <Trigger Property="IsEnabled" Value="False">
+          <Setter Property="Background" Value="#35414C"/>
+          <Setter Property="Foreground" Value="#AEB9C3"/>
+          <Setter Property="Cursor" Value="Arrow"/>
+        </Trigger>
+      </Style.Triggers>
+    </Style>
+    <Style x:Key="SecondaryButton" TargetType="Button" BasedOn="{StaticResource PrimaryButton}">
+      <Setter Property="Background" Value="#273746"/>
+      <Style.Triggers>
+        <Trigger Property="IsMouseOver" Value="True">
+          <Setter Property="Background" Value="#34495B"/>
+        </Trigger>
+        <Trigger Property="IsPressed" Value="True">
+          <Setter Property="Background" Value="#17232E"/>
+          <Setter Property="Foreground" Value="#FFFFFF"/>
+        </Trigger>
+      </Style.Triggers>
+    </Style>
+    <Style x:Key="StopButton" TargetType="Button" BasedOn="{StaticResource PrimaryButton}">
+      <Setter Property="Background" Value="#D84B55"/>
+      <Setter Property="Padding" Value="24,12"/>
+      <Setter Property="FontSize" Value="16"/>
+      <Style.Triggers>
+        <Trigger Property="IsMouseOver" Value="True">
+          <Setter Property="Background" Value="#F05B66"/>
+        </Trigger>
+        <Trigger Property="IsPressed" Value="True">
+          <Setter Property="Background" Value="#9E2732"/>
+          <Setter Property="Foreground" Value="#FFFFFF"/>
+        </Trigger>
+      </Style.Triggers>
+    </Style>
+    <Style x:Key="Card" TargetType="Border">
+      <Setter Property="Background" Value="{StaticResource PanelBrush}"/>
+      <Setter Property="BorderBrush" Value="{StaticResource BorderBrush}"/>
+      <Setter Property="BorderThickness" Value="1"/>
+      <Setter Property="CornerRadius" Value="12"/>
+      <Setter Property="Padding" Value="16"/>
+    </Style>
+    <Style TargetType="Button" BasedOn="{StaticResource SecondaryButton}" />
+      </ResourceDictionary>
+  </Window.Resources>
+
+  <Grid Background="#080F1A">
+  <Grid x:Name="OperatorWorkspace">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+      <RowDefinition Height="34"/>
+    </Grid.RowDefinitions>
+
+    <Border Grid.Row="0" Background="#0D1724" BorderBrush="#263542" BorderThickness="0,0,0,1">
+      <Grid Margin="18,8">
+        <Grid.RowDefinitions>
+          <RowDefinition Height="62"/>
+          <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+          <ColumnDefinition Width="160"/>
+          <ColumnDefinition Width="*"/>
+          <ColumnDefinition Width="Auto"/>
+          <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel VerticalAlignment="Center">
+          <TextBlock FontSize="25" FontWeight="SemiBold" Text="CWCopilot"/>
+          <TextBlock Foreground="{StaticResource MutedBrush}" Text="{Binding RunModeTitle}" TextWrapping="Wrap"/>
+        </StackPanel>
+        <Grid Grid.Column="1" Margin="18,0" VerticalAlignment="Center">
+          <StackPanel VerticalAlignment="Center">
+            <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="11" Text="{localization:Loc Station}"/>
+            <TextBlock FontSize="14" FontWeight="SemiBold" Foreground="{Binding WorkspaceStateColor}" TextTrimming="CharacterEllipsis" ToolTip="{Binding WorkspaceStateDetail}" Text="{Binding WorkspaceStateTitle}"/>
+          </StackPanel>
+        </Grid>
+        <StackPanel Grid.Column="2" MaxWidth="300" Margin="0,0,12,0" HorizontalAlignment="Right" VerticalAlignment="Center">
+          <TextBlock HorizontalAlignment="Right" Foreground="{StaticResource AccentBrush}" FontSize="12" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" ToolTip="{Binding ControlState}" Text="{Binding ControlState}"/>
+          <StackPanel Margin="0,4,0,0" HorizontalAlignment="Right" Orientation="Horizontal">
+            <Button x:Name="TakeControlButton" MinWidth="116" Margin="0,0,8,0" Padding="10,5" Style="{StaticResource PrimaryButton}" Command="{Binding TakeControlCommand}" Content="{Binding ControlButtonText}"/>
+            <Button x:Name="ReleaseControlButton" MinWidth="92" Padding="10,5" Style="{StaticResource SecondaryButton}" Command="{Binding ReleaseControlCommand}" Content="{localization:Loc ReleaseControl}"/>
+          </StackPanel>
+        </StackPanel>
+        <Button x:Name="EmergencyStopButton" IsEnabled="{Binding IsAgentOnline}" Grid.Column="3" MinWidth="88" Style="{StaticResource StopButton}" Command="{Binding EmergencyStopCommand}" Content="{Binding EmergencyStopButtonText, FallbackValue=STOP, TargetNullValue=STOP}" ToolTip="{localization:Loc StopKeyboardHelp}" />
+        <WrapPanel x:Name="SecondaryNavigationPanel" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="4" HorizontalAlignment="Right" Orientation="Horizontal" VerticalAlignment="Center">
+          <Button x:Name="ConnectionProfilesButton" MinWidth="88" Margin="0,0,8,0" Style="{StaticResource SecondaryButton}" Click="OnConnectionProfilesClick" Content="{localization:Loc Connection}"/>
+          <Button MinWidth="88" Margin="0,0,8,0" Style="{StaticResource SecondaryButton}" Click="OnOpenBrowserClick" Content="{localization:Loc OperatorBrowserButton}" ToolTip="{localization:Loc ServerOpenBrowser}" AutomationProperties.HelpText="{localization:Loc ServerOpenBrowser}"/>
+          <Button x:Name="StationProfilesButton" IsEnabled="{Binding IsAgentOnline}" MinWidth="88" Margin="0,0,8,0" Style="{StaticResource SecondaryButton}" Click="OnStationProfilesClick" Content="{localization:Loc Station}"/>
+          <Button MinWidth="88" Margin="0,0,8,0" Style="{StaticResource SecondaryButton}" Click="OnLogbookClick" IsEnabled="{Binding IsAgentOnline}" Content="{localization:Loc Logbook}"/>
+          <Button MinWidth="88" Margin="0,0,8,0" Style="{StaticResource SecondaryButton}" Click="OnSettingsClick" IsEnabled="{Binding IsAgentOnline}" Content="{localization:Loc Settings}"/>
+          <Button MinWidth="88" Style="{StaticResource SecondaryButton}" Click="OnClientConnectClick" Content="{localization:Loc Refresh}"/>
+        </WrapPanel>
+      </Grid>
+    </Border>
+
+    <StackPanel Grid.Row="1">
+    <Border x:Name="ClientConnectionPanel" Background="#30291F" Padding="16,10">
+      <Border.Style>
+        <Style TargetType="Border">
+          <Setter Property="Visibility" Value="Collapsed"/>
+          <Style.Triggers>
+            <DataTrigger Binding="{Binding IsAgentOnline}" Value="False">
+              <Setter Property="Visibility" Value="Visible"/>
+            </DataTrigger>
+          </Style.Triggers>
+        </Style>
+      </Border.Style>
+      <DockPanel>
+        <WrapPanel DockPanel.Dock="Right" Margin="14,0,0,0">
+          <Button x:Name="ClientConnectButton" Style="{StaticResource PrimaryButton}" Click="OnClientConnectClick" Content="{localization:Loc ClientConnectButton}" Margin="0,0,8,0"/>
+          <Button x:Name="ClientEditConnectionButton" Style="{StaticResource SecondaryButton}" Click="OnConnectionProfilesClick" Content="{localization:Loc ClientEditConnection}"/>
+        </WrapPanel>
+        <StackPanel>
+          <WrapPanel>
+            <TextBlock x:Name="ClientConnectionProfile" FontWeight="SemiBold" Margin="0,0,12,3"/>
+            <TextBlock x:Name="ClientConnectionAddress" Foreground="{StaticResource MutedBrush}"/>
+          </WrapPanel>
+          <TextBlock x:Name="ClientConnectionStatus" Text="{localization:Loc ClientOfflineHelp}" TextWrapping="Wrap"/>
+          <ProgressBar x:Name="ClientConnectionProgress" Height="3" IsIndeterminate="True" Visibility="Collapsed" Margin="0,6,0,0"/>
+        </StackPanel>
+      </DockPanel>
+    </Border>
+
+    <Border Padding="18,12" Background="#401D2A" BorderBrush="#FF7886" BorderThickness="0,0,0,1"
+            Visibility="{Binding HasRadioSafetyFault, Converter={StaticResource BooleanToVisibilityConverter}}">
+      <StackPanel>
+        <TextBlock Text="{localization:Loc WorkspaceRadioFault}" Foreground="#FFD7DC" FontWeight="Bold" FontSize="16" />
+        <TextBlock Text="{localization:Loc WorkspaceRadioFaultDetail}" Foreground="#FFD7DC" TextWrapping="Wrap" Margin="0,3,0,0" />
+      </StackPanel>
+    </Border>
+    <Border Padding="18,10" Background="#332D1F" BorderBrush="#A98748" BorderThickness="0,0,0,1"
+            Visibility="{Binding HasStationSessionIssue, Converter={StaticResource BooleanToVisibilityConverter}}">
+      <DockPanel LastChildFill="True">
+        <Button DockPanel.Dock="Right" Content="{localization:Loc ServerSessionRecoverButton}"
+                Command="{Binding RecoverStationSessionCommand}" Margin="14,0,0,0" VerticalAlignment="Center"
+                Visibility="{Binding IsSessionRecoveryAvailable, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+        <TextBlock Text="{Binding SessionRecoveryNotice}" Foreground="#FFE0A9" TextWrapping="Wrap"
+                   VerticalAlignment="Center" AutomationProperties.LiveSetting="Polite"/>
+      </DockPanel>
+    </Border>
+    </StackPanel>
+
+    <ScrollViewer x:Name="WorkspaceScroller" Grid.Row="2" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled">
+    <Grid x:Name="WorkspaceColumns" Margin="14">
+      <Grid.RowDefinitions>
+        <RowDefinition Height="*"/>
+        <RowDefinition Height="Auto"/>
+      </Grid.RowDefinitions>
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="250"/>
+        <ColumnDefinition Width="*"/>
+        <ColumnDefinition Width="300"/>
+      </Grid.ColumnDefinitions>
+
+      <ScrollViewer x:Name="RadioPanel" Grid.Column="0" VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+          <Border Style="{StaticResource Card}">
+            <StackPanel>
+              <TextBlock FontSize="17" FontWeight="SemiBold" Text="{localization:Loc RadioAndReceive}"/>
+              <TextBlock Margin="0,5,0,10" Foreground="{StaticResource AccentBrush}" FontSize="14" FontWeight="SemiBold" TextWrapping="Wrap" Text="{Binding RadioState}"/>
+              <TextBlock Text="{Binding SplitDisplay}" Margin="0,0,0,8" TextWrapping="Wrap" Foreground="#F4B96A" FontSize="12">
+                <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers>
+                  <DataTrigger Binding="{Binding SplitDisplay}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+                </Style.Triggers></Style></TextBlock.Style>
+              </TextBlock>
+              <Border Background="#0A141F" CornerRadius="5" Padding="9,7" Margin="0,0,0,10"
+                      ToolTip="{localization:Loc MeterHelp}">
+                <Border.Style><Style TargetType="Border"><Style.Triggers>
+                  <DataTrigger Binding="{Binding TxMeter}" Value="{x:Null}"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger>
+                </Style.Triggers></Style></Border.Style>
+                <StackPanel>
+                  <TextBlock Text="{Binding TxMeter.Title}" FontSize="12" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding TxMeter.Values}" FontSize="15" Margin="0,3" FontWeight="SemiBold" TextWrapping="Wrap">
+                    <TextBlock.Style><Style TargetType="TextBlock">
+                      <Setter Property="Foreground" Value="{StaticResource AccentBrush}"/>
+                      <Style.Triggers>
+                        <DataTrigger Binding="{Binding TxMeter.Warning}" Value="True"><Setter Property="Foreground" Value="#F4B96A"/></DataTrigger>
+                      </Style.Triggers>
+                    </Style></TextBlock.Style>
+                  </TextBlock>
+                  <TextBlock Text="{Binding TxMeter.TimeAndFrequency}" FontSize="11" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding TxMeter.Samples}" FontSize="11" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap"/>
+                  <TextBlock Text="{Binding TxMeter.Split}" FontSize="12" TextWrapping="Wrap"/>
+                </StackPanel>
+              </Border>
+              <TextBlock Margin="0,0,0,12" Foreground="#E5B567" TextWrapping="Wrap" Text="{Binding RadioCapabilityNotice}">
+                <TextBlock.Style><Style TargetType="TextBlock"><Style.Triggers>
+                  <DataTrigger Binding="{Binding RadioCapabilityNotice}" Value=""><Setter Property="Visibility" Value="Collapsed" /></DataTrigger>
+                </Style.Triggers></Style></TextBlock.Style>
+              </TextBlock>
+              <TextBlock Margin="0,0,0,12" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" Text="{Binding StationReadinessSummary}"/>
+
+              <TextBlock Foreground="{StaticResource MutedBrush}" Text="{localization:Loc ReceiveTargetBand}"/>
+              <ComboBox Margin="0,5,0,4" DisplayMemberPath="Name" ItemsSource="{Binding AvailableBands}" SelectedItem="{Binding SelectedBand}"/>
+              <TextBlock Margin="0,0,0,12" Foreground="{StaticResource AccentBrush}" FontSize="12" TextWrapping="Wrap" Text="{Binding BandHint}"/>
+
+              <TextBlock Foreground="{StaticResource MutedBrush}" Text="{localization:Loc TargetFrequencyHz}"/>
+              <TextBox Margin="0,5,0,12" FontFamily="Consolas" FontSize="23" FontWeight="SemiBold" Text="{Binding FrequencyText, UpdateSourceTrigger=PropertyChanged}"/>
+
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*"/>
+                  <ColumnDefinition Width="60"/>
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                  <TextBlock Foreground="{StaticResource MutedBrush}" Text="{localization:Loc Mode}"/>
+                  <ComboBox x:Name="RadioModeComboBox" Margin="0,5,8,0" ItemsSource="{Binding AvailableModes}" SelectedValue="{Binding SelectedMode}" SelectedValuePath=".">
+                    <ComboBox.ItemTemplate>
+                      <DataTemplate>
+                        <TextBlock Text="{Binding}"/>
+                      </DataTemplate>
+                    </ComboBox.ItemTemplate>
+                  </ComboBox>
+                </StackPanel>
+                <StackPanel Grid.Column="1">
+                  <TextBlock Foreground="{StaticResource MutedBrush}" Text="SQL"/>
+                  <TextBox Padding="6,8" Margin="0,5,0,0" Text="{Binding SquelchText, UpdateSourceTrigger=PropertyChanged}"/>
+                </StackPanel>
+              </Grid>
+
+              <StackPanel Margin="0,8,0,0" Visibility="{Binding HasPendingTuning, Converter={StaticResource BooleanToVisibilityConverter}}">
+                <TextBlock Foreground="#FFCB80" TextWrapping="Wrap" Text="{localization:Loc TuningPending}"/>
+                <Button Style="{StaticResource SecondaryButton}" Margin="0,5,0,0" Padding="6,4" Click="OnFollowStation" Content="{localization:Loc FollowStation}" />
+              </StackPanel>
+              <Button Margin="0,12,0,8" Style="{StaticResource PrimaryButton}" Command="{Binding StartListeningCommand}" Content="{Binding StartListeningButtonText}"/>
+              <Button Style="{StaticResource SecondaryButton}" Command="{Binding StopListeningCommand}" Content="{localization:Loc StopAndRestore}"/>
+            </StackPanel>
+          </Border>
+
+          <Border Margin="0,12,0,0" Style="{StaticResource Card}">
+            <StackPanel>
+              <TextBlock FontSize="17" FontWeight="SemiBold" Text="{localization:Loc UsbAudio}"/>
+              <TextBlock Margin="0,7,0,0" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" Text="{Binding AudioState}"/>
+              <TextBlock Margin="0,10,0,0" Foreground="{StaticResource AccentBrush}" FontFamily="Consolas" Text="{Binding AudioLevel}"/>
+              <local:SignalLevelMeter Margin="0,10,0,0" Level="{Binding AudioRmsPercent}" PeakLevel="{Binding AudioPeakPercent}" />
+              <controls:AudioMonitorControls x:Name="AudioMonitorActions" Margin="0,12,0,0" />
+              </StackPanel>
+          </Border>
+
+          <Border Margin="0,12,0,0" Style="{StaticResource Card}" Visibility="{Binding IsAutomaticMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+            <StackPanel>
+              <TextBlock FontSize="15" FontWeight="SemiBold" Text="{localization:Loc AutomaticTransmission}"/>
+              <TextBlock Margin="0,6,0,0" Foreground="#F4B96A" TextWrapping="Wrap" Text="{Binding QsoRobotState}"/>
+            </StackPanel>
+          </Border>
+        </StackPanel>
+      </ScrollViewer>
+
+      <Grid x:Name="SessionPanel" Grid.Column="1" Margin="12,0">
+        <Grid.RowDefinitions>
+          <RowDefinition Height="270"/>
+          <RowDefinition Height="*"/>
+        <RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <Border Grid.Row="0" Style="{StaticResource Card}">
+          <StackPanel>
+            <DockPanel>
+              <TextBlock Text="{localization:Loc LiveAir}" FontSize="17" FontWeight="SemiBold" />
+              <TextBlock Text="{Binding ReceptionSignalSummary}" Foreground="{StaticResource MutedBrush}" HorizontalAlignment="Right" TextTrimming="CharacterEllipsis" />
+            </DockPanel>
+            <Grid Height="116" Margin="0,8,0,0">
+              <local:AudioSpectrumWaterfallControl x:Name="AudioSpectrumWaterfall"
+                                                Frame="{Binding AudioVisualizationFrame, Mode=OneWay}"
+                                                SelectedFrequencyHz="{Binding ReceptionSelectedToneHz}" IsSelectionEnabled="{Binding HasControl}"
+                                                FrequencySelected="OnSpectrumFrequencySelected" />
+              <Border x:Name="ReceiveBlockPanel" Background="#0A141F" CornerRadius="5" Padding="12,4" Visibility="{Binding ShowReceiveBlock, Converter={StaticResource BooleanToVisibilityConverter}}">
+                <StackPanel VerticalAlignment="Center">
+                  <TextBlock Text="{Binding ReceiveBlockReason}" TextWrapping="Wrap" Foreground="#FFCB80" TextAlignment="Center" FontSize="14" />
+                  <Button x:Name="ReceiveRequestControlButton" Command="{Binding TakeControlCommand}" Content="{Binding ControlButtonText}" HorizontalAlignment="Center"
+                          Visibility="{Binding CanRequestHandoff, Converter={StaticResource BooleanToVisibilityConverter}}"
+                          Style="{StaticResource PrimaryButton}" Margin="0,8,0,0" Padding="10,5"/>
+                </StackPanel>
+              </Border>
+            </Grid>
+            <local:CwEnvelopeTraceControl Height="26" ToolTip="{localization:Loc ToneTraceHelp}" Margin="0,4,0,0" Samples="{Binding ReceptionEnvelope}" />
+            <Grid Margin="0,8,0,0">
+              <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+              <TextBlock Text="{Binding ReceptionPreviewText}" FontFamily="Consolas" FontSize="16" Foreground="{Binding ReceptionPreviewColor}"
+                         TextTrimming="CharacterEllipsis" ToolTip="{Binding ReceptionPreviewText}" />
+              <Button Grid.Column="1" Content="{localization:Loc AutoTone}" Padding="8,3" Margin="8,0,0,0"
+                      Style="{StaticResource SecondaryButton}" Click="OnAutomaticToneClick" IsEnabled="{Binding HasControl}" />
+            </Grid>
+            <TextBlock Text="{Binding ReceptionPreviewMorse}" FontFamily="Consolas" FontSize="13" Foreground="#98B9C8" TextTrimming="CharacterEllipsis" Margin="0,3,0,0" />
+          </StackPanel>
+        </Border>
+        <Border Grid.Row="2" Style="{StaticResource Card}" Margin="0,12,0,0" Padding="12">
+          <Expander Header="{localization:Loc RecentTraffic}" IsExpanded="True"><DockPanel MaxHeight="160">
+            <Button DockPanel.Dock="Top" Margin="0,0,0,8" HorizontalAlignment="Left" Content="{localization:Loc QsoReplyContinue}" IsEnabled="{Binding CanPrepareReceivedQso}" Click="OnPrepareQsoMenuClick"/>
+            <ListBox x:Name="TrafficList" ItemsSource="{Binding TrafficMessages}" Background="#0D141B" BorderThickness="0" Foreground="#EAF7F1" FontFamily="Consolas" FontSize="17" Padding="4" SelectionMode="Single" PreviewMouseRightButtonDown="OnTrafficItemRightClick" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.ScrollChanged="OnTrafficScrollChanged">
+              <ListBox.ContextMenu>
+                <ContextMenu Opened="OnTrafficContextMenuOpened">
+                  <MenuItem Header="{localization:Loc CopyText}" Click="OnCopyTrafficMenuClick"/>
+                  <Separator/>
+                  <MenuItem Header="{localization:Loc PrepareReply}" Click="OnPrepareQsoMenuClick"/>
+                </ContextMenu>
+              </ListBox.ContextMenu>
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <Border x:Name="TrafficCard" Margin="0,0,0,6" Padding="8" Background="#111C24" BorderBrush="#335267" BorderThickness="1" CornerRadius="4">
+                    <Grid>
+                      <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                      </Grid.ColumnDefinitions>
+                      <TextBlock Margin="0,1,9,0" Foreground="#8295A4" FontSize="12" Text="{Binding TimeText}"/>
+                      <Border x:Name="DirectionBadge" Grid.Column="1" Margin="0,0,9,0" Padding="6,2" VerticalAlignment="Top" Background="#16392E" CornerRadius="3">
+                        <TextBlock x:Name="DirectionLabel" Foreground="#62D39B" FontFamily="Segoe UI" FontSize="11" FontWeight="Bold" Text="{Binding DirectionText}"/>
+                      </Border>
+                      <StackPanel Grid.Column="2">
+                        <Border x:Name="WorkedBeforeBadge" Margin="0,0,0,4" Padding="6,2" HorizontalAlignment="Left" Background="#53451E" CornerRadius="3" Visibility="{Binding HasWorkedBeforeReason, Converter={StaticResource BooleanToVisibilityConverter}}">
+                          <StackPanel Orientation="Horizontal">
+                            <TextBlock x:Name="WorkedBeforeLabelText" Foreground="#FFD875" FontFamily="Segoe UI" FontSize="10" FontWeight="Bold" Text="{Binding WorkedBeforeText}"/>
+                            <TextBlock x:Name="WorkedBeforeReasonText" Margin="6,0,0,0" Foreground="#F4DF9A" FontFamily="Segoe UI" FontSize="10" Text="{Binding WorkedBeforeReason}" TextTrimming="CharacterEllipsis"/>
+                          </StackPanel>
+                        </Border>
+                        <TextBlock Foreground="#EAF7F1" FontFamily="Consolas" FontSize="17" Text="{Binding Text, Mode=OneWay}" TextWrapping="Wrap"/>
+                        <TextBlock Margin="0,3,0,0" Foreground="#8295A4" FontFamily="Segoe UI" FontSize="11" Text="{Binding MetadataText}"/>
+                      </StackPanel>
+                    </Grid>
+                  </Border>
+                  <DataTemplate.Triggers>
+                    <DataTrigger Binding="{Binding IsTransmitted}" Value="True">
+                      <Setter TargetName="TrafficCard" Property="BorderBrush" Value="#8B6030"/>
+                      <Setter TargetName="DirectionBadge" Property="Background" Value="#4A3015"/>
+                      <Setter TargetName="DirectionLabel" Property="Foreground" Value="#F4B96A"/>
+                    </DataTrigger>
+                    <DataTrigger Binding="{Binding IsWorkedBefore}" Value="True">
+                      <Setter TargetName="TrafficCard" Property="BorderBrush" Value="#B79435"/>
+                    </DataTrigger>
+                  </DataTemplate.Triggers>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+          </DockPanel>
+        </Expander></Border>
+        <Border Grid.Row="1" Margin="0,12,0,0" Style="{StaticResource Card}">
+          <DockPanel>
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,10">
+              <Button x:Name="FollowQsoButton" DockPanel.Dock="Right" Content="{localization:Loc FollowCurrentStep}" Padding="8,4" Margin="8,0,0,0" Visibility="Collapsed" Click="OnFollowQsoClick" />
+              <TextBlock FontSize="18" FontWeight="SemiBold" Text="{Binding QsoTimelineTitle}" TextWrapping="Wrap" />
+            </DockPanel>
+            <Border Margin="0,0,0,10" Padding="12" Background="#102A24" BorderBrush="#2FD39A" BorderThickness="2" CornerRadius="7" Visibility="{Binding IsQsoCompletionVisible, Converter={StaticResource BooleanToVisibilityConverter}}" DockPanel.Dock="Top">
+              <StackPanel>
+                <TextBlock Foreground="#DDFDF2" FontSize="15" TextWrapping="Wrap" Text="{Binding QsoCompletionDetail}"/>
+              </StackPanel>
+            </Border>
+            <Border DockPanel.Dock="Top" Margin="0,0,0,8" Padding="6" CornerRadius="5" Visibility="{Binding IsTransmitLiveActive, Converter={StaticResource BooleanToVisibilityConverter}}">
+              <Border.Style>
+                <Style TargetType="Border">
+                  <Setter Property="Background" Value="#11171D"/>
+                  <Setter Property="BorderBrush" Value="#394650"/>
+                  <Setter Property="BorderThickness" Value="1"/>
+                  <Style.Triggers>
+                    <DataTrigger Binding="{Binding IsTransmitLiveActive}" Value="True">
+                      <Setter Property="Background" Value="#18080B"/>
+                      <Setter Property="BorderBrush" Value="#F04452"/>
+                      <Setter Property="BorderThickness" Value="2"/>
+                    </DataTrigger>
+                  </Style.Triggers>
+                </Style>
+              </Border.Style>
+              <Grid>
+                <Grid.RowDefinitions>
+                  <RowDefinition Height="Auto"/>
+                  <RowDefinition Height="Auto"/>
+                  <RowDefinition Height="18"/>
+                </Grid.RowDefinitions>
+                <TextBlock x:Name="TransmitLiveTextBlock" Padding="5,2" Background="#0E1419" FontFamily="Consolas" FontSize="17" TextWrapping="Wrap"><Run Foreground="#F7F7F7" FontWeight="SemiBold" Text="{Binding TransmitTextCompleted, Mode=OneWay}"/><Run Foreground="#FF5360" FontWeight="Bold" Text="{Binding TransmitTextCurrent, Mode=OneWay}"/><Run Foreground="#68727B" Text="{Binding TransmitTextPending, Mode=OneWay}"/></TextBlock>
+                <TextBlock x:Name="TransmitLiveMorseTextBlock" Grid.Row="1" Margin="0,3,0,3" Padding="5,2" Background="#0B1014" FontFamily="Consolas" FontSize="16" TextTrimming="CharacterEllipsis"><Run Foreground="#F7F7F7" FontWeight="SemiBold" Text="{Binding TransmitMorseCompleted, Mode=OneWay}"/><Run Foreground="#FF5360" FontWeight="Bold" Text="{Binding TransmitMorseCurrent, Mode=OneWay}"/><Run Foreground="#606971" Text="{Binding TransmitMorsePending, Mode=OneWay}"/></TextBlock>
+                <Grid Grid.Row="2">
+                  <ProgressBar x:Name="TransmitLiveProgressBar" Minimum="0" Maximum="100" BorderThickness="0" Value="{Binding TransmitProgressPercent, Mode=OneWay}">
+                    <ProgressBar.Style>
+                      <Style TargetType="ProgressBar">
+                        <Setter Property="Background" Value="#273038"/>
+                        <Setter Property="Foreground" Value="#59636D"/>
+                        <Setter Property="Template"><Setter.Value>
+                          <ControlTemplate TargetType="ProgressBar">
+                            <Grid x:Name="PART_Track" ClipToBounds="True">
+                              <Border Background="{TemplateBinding Background}" CornerRadius="3" />
+                              <Border x:Name="PART_Indicator" Background="{TemplateBinding Foreground}" CornerRadius="3" HorizontalAlignment="Left" />
+                            </Grid>
+                          </ControlTemplate>
+                        </Setter.Value></Setter>
+                        <Style.Triggers>
+                          <DataTrigger Binding="{Binding IsTransmitLiveActive}" Value="True">
+                            <Setter Property="Background" Value="#3B171B"/>
+                            <Setter Property="Foreground" Value="#E53945"/>
+                          </DataTrigger>
+                        </Style.Triggers>
+                      </Style>
+                    </ProgressBar.Style>
+                  </ProgressBar>
+                  <TextBlock HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="White" FontSize="10" FontWeight="Bold"><Run Text="{Binding TransmitLiveState, Mode=OneWay}"/><Run Text=" · "/><Run FontFamily="Consolas" Text="{Binding TransmitProgressTime, Mode=OneWay}"/></TextBlock>
+                </Grid>
+              </Grid>
+            </Border>
+            <StackPanel DockPanel.Dock="Top" Margin="0,0,0,10" Visibility="{Binding IsAutomaticMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+              <TextBlock Text="{Binding AutomationCurrentTitle}" FontWeight="SemiBold" Foreground="#FFC477" TextWrapping="Wrap"/>
+              <TextBlock Text="{Binding AutomationCurrentTiming}" Foreground="#FFC477" TextWrapping="Wrap"/>
+              <ProgressBar Height="5" Margin="0,5,0,5" Maximum="100" Value="{Binding AutomationCurrentProgressPercent, Mode=OneWay}">
+                <ProgressBar.Template>
+                  <ControlTemplate TargetType="ProgressBar">
+                    <Grid x:Name="PART_Track" ClipToBounds="True">
+                      <Border Background="#263642" CornerRadius="6"/>
+                      <Border x:Name="PART_Indicator" Background="#27C9A0" CornerRadius="6" HorizontalAlignment="Left"/>
+                    </Grid>
+                  </ControlTemplate>
+                </ProgressBar.Template>
+              </ProgressBar>
+              <TextBlock Text="{Binding AutomationCurrentDetail}" Foreground="#AFC0CE" TextWrapping="Wrap"/>
+              <TextBlock TextWrapping="Wrap" Foreground="#72CBB0" Margin="0,4,0,0"><Run Text="{Binding AutomationNextTitle, Mode=OneWay}"/><Run Text=" — "/><Run Text="{Binding AutomationNextTiming, Mode=OneWay}"/></TextBlock>
+            </StackPanel>
+            <Expander DockPanel.Dock="Bottom" Margin="0,10,0,0" Header="{localization:Loc QsoTechnicalDetails}">
+            <ListBox x:Name="TimelineList" MaxHeight="160" ItemsSource="{Binding Timeline}" Background="#0D141B" BorderThickness="0" Foreground="#AFC0CE" FontFamily="Consolas" FontSize="12" Padding="7" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.ScrollChanged="OnTimelineScrollChanged">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <TextBox Padding="0" Background="Transparent" BorderThickness="0" Foreground="#AFC0CE" FontFamily="Consolas" FontSize="12" IsReadOnly="True" IsReadOnlyCaretVisible="True" Text="{Binding Path=., Mode=OneWay}" TextWrapping="Wrap"/>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+            </Expander>
+            <ScrollViewer x:Name="QsoTimelineScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
+                          PreviewMouseWheel="OnQsoPreviewMouseWheel" ScrollChanged="OnQsoProgressScrollChanged">
+              <ItemsControl x:Name="QsoTimelineItems" ItemsSource="{Binding QsoTimelineRows}">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate>
+                    <Border Margin="0,0,0,9" Padding="10,3,0,3" BorderThickness="2,0,0,0" BorderBrush="{Binding Color}">
+                      <StackPanel>
+                        <TextBlock Text="{Binding Label}" Foreground="{Binding Color}" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                        <TextBlock Text="{Binding Text}" Foreground="{Binding Color}" Margin="0,3,0,0" FontSize="14" TextWrapping="Wrap"/>
+                      </StackPanel>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </ScrollViewer>
+          </DockPanel>
+        </Border>
+      </Grid>
+
+      <Grid x:Name="OperatorPanel" Grid.Column="2">
+        <Grid.RowDefinitions>
+          <RowDefinition Height="Auto"/>
+          <RowDefinition Height="*"/>
+          <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Border Grid.Row="0" Style="{StaticResource Card}">
+          <StackPanel>
+            <TextBlock FontSize="18" FontWeight="SemiBold" Text="{localization:Loc OperatingMode}"/>
+            <ComboBox Margin="0,7,0,0" x:Name="RunModeComboBox" DisplayMemberPath="DisplayName" IsEnabled="{Binding CanChangeRunMode}" ItemsSource="{Binding AvailableRunModes}" SelectedValue="{Binding SelectedRunMode}" SelectedValuePath="Mode"/>
+            <StackPanel Margin="0,8,0,0">
+              <StackPanel.Style>
+                <Style TargetType="StackPanel">
+                  <Setter Property="Visibility" Value="Visible"/>
+                  <Style.Triggers>
+                    <DataTrigger Binding="{Binding IsAutomaticMode}" Value="True">
+                      <Setter Property="Visibility" Value="Collapsed"/>
+                    </DataTrigger>
+                  </Style.Triggers>
+                </Style>
+              </StackPanel.Style>
+              <TextBlock Foreground="#F4B96A" FontSize="17" FontWeight="Bold" Text="{Binding CqRobotActivity}"/>
+              <TextBlock Margin="0,3,0,0" FontSize="12" TextWrapping="Wrap" Text="{Binding CqRobotCurrentAction}"/>
+            </StackPanel>
+
+            <Grid Margin="0,9,0,0" Visibility="{Binding IsSemiAutomaticMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+              </Grid.ColumnDefinitions>
+              <Button Margin="0,0,4,0" Style="{StaticResource PrimaryButton}" Command="{Binding GiveCqCommand}" Content="{localization:Loc CallCq}"/>
+              <Button Grid.Column="1" Margin="4,0,0,0" Style="{StaticResource SecondaryButton}" Command="{Binding ResetQsoCommand}" Content="{localization:Loc ResetQso}"/>
+            </Grid>
+            <Button Margin="0,9,0,0" Padding="12,9" FontWeight="Bold" Style="{StaticResource PrimaryButton}" Visibility="{Binding IsQsoRobotMode, Converter={StaticResource BooleanToVisibilityConverter}}" Command="{Binding StartCqRobotCommand}">
+              <TextBlock TextAlignment="Center" TextWrapping="Wrap" Text="{localization:Loc StartQsoRobot}"/>
+            </Button>
+            <Button Margin="0,7,0,0" Padding="12,8" Style="{StaticResource SecondaryButton}" Visibility="{Binding IsQsoRobotMode, Converter={StaticResource BooleanToVisibilityConverter}}" Command="{Binding StopAfterCurrentQsoCommand}">
+              <TextBlock TextAlignment="Center" TextWrapping="Wrap" Text="{localization:Loc StopAfterCurrentQso}"/>
+            </Button>
+            <Button Margin="0,9,0,0" Padding="12,9" FontWeight="Bold" Style="{StaticResource PrimaryButton}" Visibility="{Binding IsAiRobotMode, Converter={StaticResource BooleanToVisibilityConverter}}" Command="{Binding StartAiRobotCommand}">
+              <TextBlock TextAlignment="Center" TextWrapping="Wrap" Text="{localization:Loc StartAiRobot}"/>
+            </Button>
+            <Border Margin="0,8,0,0" Padding="10" Background="#2A2114" BorderBrush="#F0A33A" BorderThickness="1" CornerRadius="6" Visibility="{Binding HasAiRobotReadinessIssue, Converter={StaticResource BooleanToVisibilityConverter}}">
+              <StackPanel>
+                <TextBlock Foreground="#FFD08A" FontWeight="Bold" Text="{localization:Loc AiRobotConfigurationRequired}"/>
+                <TextBlock Margin="0,4,0,0" Foreground="#FFF0D6" TextWrapping="Wrap" Text="{Binding AiRobotReadinessMessage}"/>
+                <Button Margin="0,8,0,0" Padding="10,6" HorizontalAlignment="Stretch" Style="{StaticResource SecondaryButton}" Click="OnAiSettingsClick" Content="{localization:Loc OpenAiSettings}"/>
+              </StackPanel>
+            </Border>
+            <Button Margin="0,7,0,0" Padding="12,8" Style="{StaticResource SecondaryButton}" Visibility="{Binding IsAiRobotMode, Converter={StaticResource BooleanToVisibilityConverter}}" Command="{Binding StopAfterCurrentQsoCommand}">
+              <TextBlock TextAlignment="Center" TextWrapping="Wrap" Text="{localization:Loc StopAfterCurrentQso}"/>
+            </Button>
+
+
+          </StackPanel>
+        </Border>
+
+        <ScrollViewer Grid.Row="1" Margin="0,14,0,0" VerticalScrollBarVisibility="Auto">
+          <StackPanel>
+        <Border Style="{StaticResource Card}">
+          <StackPanel>
+            <TextBlock FontSize="18" FontWeight="SemiBold" Text="{localization:Loc CwTransmission}"/>
+            <TextBlock Margin="0,6,0,14" Foreground="#F4B96A" TextWrapping="Wrap" Text="{Binding TransmitState}"/>
+            <TextBlock Margin="0,0,0,8" Foreground="#8FE6C6" TextWrapping="Wrap" Visibility="{Binding IsSemiAutomaticMode, Converter={StaticResource BooleanToVisibilityConverter}}" Text="{Binding QsoExplanation}"/>
+            <TextBox x:Name="TransmitEditor" Height="116" FontFamily="Consolas" FontSize="16" AcceptsReturn="True" TextWrapping="Wrap" MaxLength="120" Text="{Binding TransmitText, UpdateSourceTrigger=PropertyChanged}" ToolTip="{localization:Loc EditorKeyboardHelp}">
+              <TextBox.Style>
+                <Style TargetType="TextBox" BasedOn="{StaticResource {x:Type TextBox}}">
+                  <Style.Triggers>
+                    <DataTrigger Binding="{Binding CanEditTransmitSettings}" Value="False">
+                      <Setter Property="IsReadOnly" Value="True"/>
+                    </DataTrigger>
+                  </Style.Triggers>
+                </Style>
+              </TextBox.Style>
+            </TextBox>
+            <Expander x:Name="DraftTools" Margin="0,8,0,0" Header="{localization:Loc DraftTools}" IsEnabled="{Binding CanEditTransmitSettings}">
+              <StackPanel>
+                <WrapPanel>
+                  <Button Style="{StaticResource SecondaryButton}" Click="OnDraftTemplate" Content="{localization:Loc DraftRepeat}" Tag="repeat"/>
+                  <Button Style="{StaticResource SecondaryButton}" Click="OnDraftTemplate" Content="CQ (F8)" Tag="cq"/>
+                  <Button Style="{StaticResource SecondaryButton}" Click="OnDraftTemplate" Content="PSE AGN BK" Tag="PSE AGN BK"/>
+                  <Button Style="{StaticResource SecondaryButton}" Click="OnDraftTemplate" Content="TU 73 SK" Tag="TU 73 SK"/>
+                </WrapPanel>
+                <TextBlock TextWrapping="Wrap" Margin="0,5" Text="{localization:Loc DraftHelp}"/>
+                <TextBox x:Name="LongDraft" Height="96" VerticalScrollBarVisibility="Auto" TextWrapping="Wrap"
+                         AcceptsReturn="True" MaxLength="4096" TextChanged="OnLongDraftChanged"/>
+                <WrapPanel>
+                  <Button Style="{StaticResource SecondaryButton}" Click="OnTransliterateDraft" Content="{localization:Loc DraftLatin}"/>
+                  <Button Style="{StaticResource SecondaryButton}" Click="OnSplitDraft" Content="{localization:Loc DraftSplit}"/>
+                </WrapPanel>
+                <ListBox x:Name="DraftParts" MaxHeight="180" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                  <ListBox.ItemTemplate>
+                    <DataTemplate><TextBlock Text="{Binding}" TextWrapping="Wrap"/></DataTemplate>
+                  </ListBox.ItemTemplate>
+                </ListBox>
+                <Button Style="{StaticResource SecondaryButton}" Click="OnUseDraftPart" Content="{localization:Loc DraftUse}"/>
+              </StackPanel>
+            </Expander>
+            <Border Margin="0,8,0,0" Padding="9" Background="#332D1F" BorderBrush="#A98748"
+                    BorderThickness="1" CornerRadius="6"
+                    Visibility="{Binding HasSavedSessionDraft, Converter={StaticResource BooleanToVisibilityConverter}}">
+              <StackPanel>
+                <Expander Header="{localization:Loc SavedSessionDraftTitle}">
+                  <StackPanel>
+                  <ComboBox ItemsSource="{Binding SavedSessionDrafts}" SelectedItem="{Binding SelectedSavedSessionDraft}"
+                            DisplayMemberPath="Text" Margin="0,5,0,0" HorizontalContentAlignment="Stretch"
+                            AutomationProperties.Name="{localization:Loc SavedSessionDraftTitle}"
+                            Visibility="{Binding HasSeveralSavedDrafts, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+                  <ScrollViewer MaxHeight="80" VerticalScrollBarVisibility="Auto" Margin="0,5,0,0">
+                    <TextBlock Text="{Binding SavedSessionDraftText}" TextWrapping="Wrap" FontFamily="Consolas"/>
+                  </ScrollViewer>
+                  </StackPanel>
+                </Expander>
+                <WrapPanel Margin="0,6,0,0">
+                  <Button Content="{localization:Loc SavedSessionDraftRestore}" Command="{Binding RestoreSavedSessionDraftCommand}"
+                          Padding="8,5" Margin="0,0,6,4" FontSize="11"/>
+                  <Button Content="{localization:Loc SavedSessionDraftDiscard}" Command="{Binding DiscardSavedSessionDraftCommand}"
+                          Padding="8,5" Margin="0,0,0,4" FontSize="11"/>
+                </WrapPanel>
+              </StackPanel>
+            </Border>
+            <Button Margin="0,10,0,0" Padding="10,7" HorizontalContentAlignment="Left" Style="{StaticResource SecondaryButton}" Click="OnCwStyleSettingsClick">
+              <StackPanel>
+                <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc CwStyleSettingsHint}"/>
+                <TextBlock Margin="0,2,0,0" Text="{Binding CwStyleSummary}"/>
+              </StackPanel>
+            </Button>
+            <Expander Margin="0,8,0,0" Header="{Binding TransmitPowerDisplay}">
+              <StackPanel Margin="7,6,2,2">
+                <Slider Minimum="0" Maximum="255" TickFrequency="1" IsSnapToTickEnabled="True" IsEnabled="{Binding CanEditTransmitSettings}" Value="{Binding TransmitPowerSliderValue, Mode=TwoWay}"/>
+                <Grid Margin="0,2,0,0" Height="5">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="{Binding TransmitPowerAllowedScaleWidth}"/>
+                    <ColumnDefinition Width="{Binding TransmitPowerUnavailableScaleWidth}"/>
+                  </Grid.ColumnDefinitions>
+                  <Border Background="#159A70" BorderBrush="#F4B96A" BorderThickness="0,0,1,0"/>
+                  <Border Grid.Column="1" Background="#3A4149"/>
+                </Grid>
+                <Grid Margin="0,1,0,0">
+                  <TextBlock HorizontalAlignment="Left" Foreground="{StaticResource MutedBrush}" FontSize="10" Text="0%"/>
+                  <TextBlock HorizontalAlignment="Right" Foreground="{StaticResource MutedBrush}" FontSize="10" Text="100%"/>
+                </Grid>
+                <TextBlock Margin="0,2,0,0" Foreground="#F4B96A" FontSize="10" TextWrapping="Wrap" Text="{Binding TransmitPowerLimitDisplay}"/>
+              </StackPanel>
+            </Expander>
+          </StackPanel>
+        </Border>
+
+        <Border Margin="0,14,0,0" Style="{StaticResource Card}">
+          <Expander Header="{localization:Loc OperationDetails}"><StackPanel>
+            <Button Content="{localization:Loc AutomationPolicyTitle}" Click="OnAutomationPolicyClick" Style="{StaticResource SecondaryButton}"
+                    HorizontalContentAlignment="Left" Margin="0,8,0,0" Padding="10,7"
+                    IsEnabled="{Binding CanShowAutomationPolicy}" Visibility="{Binding SupportsStationSession, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+            <TextBlock Margin="0,8,0,0" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" Text="{Binding AiRequestCount}"
+                       Visibility="{Binding HasAiRequestCount, Converter={StaticResource BooleanToVisibilityConverter}}"/>
+            <Border Margin="0,12,0,0" Padding="10" Background="#111C24" BorderBrush="#3B5363" BorderThickness="1" CornerRadius="5" Visibility="{Binding IsQsoRobotMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+              <StackPanel>
+                <TextBlock FontSize="15" FontWeight="SemiBold" Text="{localization:Loc QsoRobotParameters}"/>
+                <TextBlock Margin="0,8,0,3" Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc Strategy}"/>
+                <ComboBox DisplayMemberPath="DisplayName" ItemsSource="{Binding AvailableQsoRobotStrategies}" SelectedItem="{Binding SelectedQsoRobotStrategy}"/>
+                <Grid Margin="0,8,0,0" IsEnabled="{Binding AreCqScheduleSettingsEnabled}">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                  </Grid.ColumnDefinitions>
+                  <StackPanel Margin="0,0,4,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc CqPerSeries}"/>
+                    <TextBox Padding="4" Text="{Binding CqMaximumCallsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="1" Margin="4,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc QuietSeconds}"/>
+                    <TextBox Padding="4" Text="{Binding CqQuietSecondsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="2" Margin="4,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc ReplySeconds}"/>
+                    <TextBox Padding="4" Text="{Binding CqReplySecondsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="3" Margin="4,0,0,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc BetweenSeconds}"/>
+                    <TextBox Padding="4" Text="{Binding CqCycleSecondsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="4" Margin="4,0,0,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc SessionSeconds}"/>
+                    <TextBox Padding="4" Text="{Binding CqSessionSecondsText}"/>
+                  </StackPanel>
+                </Grid>
+                <Expander Margin="0,7,0,0" Header="{localization:Loc ParameterHelp}">
+                  <TextBlock Margin="7,5,2,2" Foreground="{StaticResource MutedBrush}" FontSize="11" TextWrapping="Wrap" Text="{localization:Loc QsoParametersExplanation}"/>
+                </Expander>
+              </StackPanel>
+            </Border>
+            <Border Margin="0,12,0,0" Padding="10" Background="#111C24" BorderBrush="#526C7C" BorderThickness="1" CornerRadius="5" Visibility="{Binding IsAiRobotMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+              <StackPanel>
+                <TextBlock FontSize="15" FontWeight="SemiBold" Text="{localization:Loc AiRobotParameters}"/>
+                <TextBlock Margin="0,8,0,3" Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc Strategy}"/>
+                <ComboBox DisplayMemberPath="DisplayName" ItemsSource="{Binding AvailableQsoRobotStrategies}" SelectedItem="{Binding SelectedAiRobotStrategy}"/>
+                <TextBlock Margin="0,7,0,3" Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc OptionalCorrespondent}"/>
+                <TextBox Text="{Binding AiRobotRemoteCallsignText, UpdateSourceTrigger=PropertyChanged}"/>
+                <Grid Margin="0,8,0,0" IsEnabled="{Binding AreAiCqScheduleSettingsEnabled}">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                  </Grid.ColumnDefinitions>
+                  <StackPanel Margin="0,0,4,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc CqPerSeries}"/>
+                    <TextBox Padding="4" Text="{Binding AiRobotMaximumCqCallsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="1" Margin="4,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc QuietSeconds}"/>
+                    <TextBox Padding="4" Text="{Binding AiRobotQuietSecondsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="2" Margin="4,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc ReplySeconds}"/>
+                    <TextBox Padding="4" Text="{Binding AiRobotReplySecondsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="3" Margin="4,0,0,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc BetweenSeconds}"/>
+                    <TextBox Padding="4" Text="{Binding AiRobotCycleSecondsText}"/>
+                  </StackPanel>
+                </Grid>
+                <Grid Margin="0,8,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                  </Grid.ColumnDefinitions>
+                  <StackPanel Margin="0,0,4,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{localization:Loc SessionSeconds}"/>
+                    <TextBox Padding="4" Text="{Binding AiRobotSessionSecondsText}"/>
+                  </StackPanel>
+                  <StackPanel Grid.Column="1" Margin="4,0,0,0">
+                    <TextBlock Foreground="{StaticResource MutedBrush}" FontSize="10" Text="{Binding AiMessageLimitLabel}"/>
+                    <TextBox Padding="4" Text="{Binding AiRobotMaximumMessagesText}"/>
+                  </StackPanel>
+                </Grid>
+                <Expander Margin="0,7,0,0" Header="{localization:Loc HowAiWorks}">
+                  <TextBlock Margin="7,5,2,2" Foreground="{StaticResource MutedBrush}" FontSize="11" TextWrapping="Wrap" Text="{localization:Loc AiModeExplanation}"/>
+                </Expander>
+              </StackPanel>
+            </Border>
+            <Grid Margin="0,12,0,0">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+              </Grid.ColumnDefinitions>
+              <TextBlock Foreground="{StaticResource MutedBrush}" Text="{localization:Loc Phase}"/>
+              <TextBlock Grid.Column="1" HorizontalAlignment="Right" Text="{Binding QsoPhaseText}"/>
+              <TextBlock Margin="0,25,0,0" Foreground="{StaticResource MutedBrush}" Text="{localization:Loc Correspondent}"/>
+              <TextBlock Grid.Column="1" Margin="0,25,0,0" HorizontalAlignment="Right" Text="{Binding QsoRemoteCallsign}"/>
+            </Grid>
+            <TextBlock Margin="0,10,0,0" Foreground="{StaticResource MutedBrush}" TextWrapping="Wrap" Text="{Binding QsoExplanation}"/>
+            <Separator Margin="0,14" Background="#314250"/>
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+              </Grid.ColumnDefinitions>
+              <TextBlock Foreground="{StaticResource MutedBrush}" Text="{localization:Loc Callsign}"/>
+              <TextBlock Grid.Column="1" HorizontalAlignment="Right" Text="{Binding OperatorCallsign}"/>
+              <TextBlock Margin="0,28,0,0" Foreground="{StaticResource MutedBrush}" Text="{localization:Loc Equipment}"/>
+              <TextBlock Grid.Column="1" Margin="12,28,0,0" HorizontalAlignment="Right" TextAlignment="Right" TextWrapping="Wrap" Text="{Binding HardwareConfiguration}"/>
+              <TextBlock Margin="0,62,0,0" Foreground="{StaticResource MutedBrush}" Text="{localization:Loc Logbook}"/>
+              <TextBlock Grid.Column="1" Margin="12,62,0,0" HorizontalAlignment="Right" Text="{Binding QsoLogSummary}"/>
+            </Grid>
+          </StackPanel>
+        </Expander></Border>
+        </StackPanel>
+      </ScrollViewer>
+      <Border Grid.Row="2" Margin="0,10,0,0" Padding="10" Background="{StaticResource PanelBrush}"
+              BorderBrush="{StaticResource BorderBrush}" BorderThickness="1" CornerRadius="10">
+        <Button x:Name="SendCwButton" Style="{StaticResource PrimaryButton}" Command="{Binding SendCwCommand}"
+                Content="{localization:Loc Send}" ToolTip="{localization:Loc EditorKeyboardHelp}"/>
+      </Border>
+      </Grid>
+    </Grid>
+    </ScrollViewer>
+
+    <Border Grid.Row="3" Background="#0D1724" BorderBrush="#263542" BorderThickness="0,1,0,0">
+      <Grid Margin="18,0">
+        <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+        <StackPanel x:Name="WorkspaceJumps" Orientation="Horizontal" Visibility="Collapsed" Margin="0,2,10,2">
+          <Button Style="{StaticResource SecondaryButton}" Padding="9,2" Content="{localization:Loc JumpToAir}" Click="OnJumpToAir"/>
+          <Button Style="{StaticResource SecondaryButton}" Padding="9,2" Margin="4,0,0,0" Content="{localization:Loc JumpToRadio}" Click="OnJumpToRadio"/>
+          <Button Style="{StaticResource SecondaryButton}" Padding="9,2" Margin="4,0,0,0" Content="{localization:Loc JumpToDraft}" Click="OnJumpToDraft"/>
+        </StackPanel>
+        <TextBlock Grid.Column="1" VerticalAlignment="Center" Foreground="{StaticResource MutedBrush}" Text="{Binding StatusMessage}" TextTrimming="CharacterEllipsis" Margin="0,0,16,0" ToolTip="{Binding StatusMessage}"/>
+        <TextBlock x:Name="AgentTransportText" Grid.Column="2" MaxWidth="350" TextTrimming="CharacterEllipsis"
+                   ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" HorizontalAlignment="Right"
+                   VerticalAlignment="Center" Foreground="#8DA3B5"/>
+      </Grid>
+    </Border>
+  </Grid>
+  </Grid>
+</Window>

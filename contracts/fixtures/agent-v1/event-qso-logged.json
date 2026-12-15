@@ -1,0 +1,20 @@
+{
+  "sequence": 23,
+  "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+  "type": "QsoLogged",
+  "message": "Synthetic QSO logged.",
+  "statusRevision": 15,
+  "decodedCw": null,
+  "audioVisualization": null,
+  "code": "qso.logged",
+  "loggedQso": {
+    "startedAtUtc": "2026-01-02T03:04:05\u002B00:00",
+    "callsign": "XX1TEST",
+    "frequencyMegahertz": 7.03,
+    "mode": "CW",
+    "rstSent": "599",
+    "rstReceived": "579"
+  },
+  "cwReception": null,
+  "uncertainCw": null
+}

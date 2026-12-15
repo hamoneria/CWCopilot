@@ -1,0 +1,28 @@
+{
+  "protocolVersion": "1.0",
+  "revision": 14,
+  "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+  "runMode": "Manual",
+  "activity": "Faulted",
+  "radio": {
+    "model": "SIMULATOR",
+    "connectionState": "Connected",
+    "frequencyHz": 7030000,
+    "mode": "Cw",
+    "isTransmitting": false,
+    "transmitInterlockEnabled": true,
+    "lastError": null
+  },
+  "audio": {
+    "connectionState": "Faulted",
+    "inputDisplayName": "Synthetic audio input",
+    "isMonitoring": false,
+    "lastError": "Synthetic audio fault.",
+    "signalRmsDbfs": -31.5,
+    "signalPeakDbfs": -12.25
+  },
+  "operatorLease": {
+    "clientName": "Android synthetic client",
+    "expiresAtUtc": "2026-01-02T03:09:05\u002B00:00"
+  }
+}

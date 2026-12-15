@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>CWCopilot</title>
+  <defs>
+    <linearGradient id="background" x2="0.8" y2="1">
+      <stop stop-color="#223D50"/>
+      <stop offset="1" stop-color="#0B1725"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#background)"/>
+  <rect x="9" y="9" width="238" height="238" rx="53" fill="none" stroke="#426075" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M175 63 A68 68 0 1 0 175 159" fill="none" stroke="#42E3C0" stroke-width="19" stroke-linecap="round"/>
+  <path d="M123 128 L113 153 H139 Z" fill="#DCEFF6"/>
+  <path d="M94 125 L186 108" fill="none" stroke="#F2FAFF" stroke-width="12" stroke-linecap="round"/>
+  <rect x="166" y="89" width="38" height="19" rx="9.5" fill="#FFBC62"/>
+  <rect x="101" y="151" width="96" height="12" rx="6" fill="#DCEFF6"/>
+  <g fill="#42E3C0">
+    <rect x="65" y="202" width="36" height="12" rx="6"/>
+    <circle cx="117" cy="208" r="6"/>
+    <rect x="133" y="202" width="36" height="12" rx="6"/>
+    <circle cx="185" cy="208" r="6"/>
+  </g>
+</svg>

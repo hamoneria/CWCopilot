@@ -1,0 +1,34 @@
+{
+  "operator": {
+    "callsign": "XX0TEST",
+    "name": "Synthetic Operator",
+    "qth": "Test QTH",
+    "locator": "AA00aa",
+    "country": "Testland",
+    "city": "Test City"
+  },
+  "hardware": {
+    "radioModel": "SIMULATOR",
+    "portName": null,
+    "baudRate": 19200,
+    "audioInputDisplayName": "Synthetic audio input",
+    "hasSavedAudioInput": true,
+    "allowedTransmitBands": [
+      "40m"
+    ],
+    "transmitBandPowerLimits": [
+      {
+        "bandName": "40m",
+        "maximumRfPowerLevel": 13
+      }
+    ],
+    "supportsHumanizedCwTiming": true,
+    "cwAudioOutputDisplayName": null,
+    "cwAudioOutputLevelPercent": 10
+  },
+  "stationProfileId": "synthetic-station",
+  "stationProfileName": "Synthetic station",
+  "radioModelId": "simulator",
+  "serverId": null,
+  "isTraining": false
+}

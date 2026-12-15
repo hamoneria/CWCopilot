@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CWCopilot.AI\CWCopilot.AI.csproj" />
+    <ProjectReference Include="..\CWCopilot.Agent.Client\CWCopilot.Agent.Client.csproj" />
+    <ProjectReference Include="..\CWCopilot.Application\CWCopilot.Application.csproj" />
+    <ProjectReference Include="..\CWCopilot.Audio\CWCopilot.Audio.csproj" />
+    <ProjectReference Include="..\CWCopilot.Contracts\CWCopilot.Contracts.csproj" />
+    <ProjectReference Include="..\CWCopilot.Domain\CWCopilot.Domain.csproj" />
+    <ProjectReference Include="..\CWCopilot.Radio\CWCopilot.Radio.csproj" />
+    <ProjectReference Include="..\CWCopilot.Storage\CWCopilot.Storage.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+{
+  "protocolVersion": "1.0",
+  "serviceVersion": "1.2.3",
+  "status": "Healthy",
+  "startedAtUtc": "2026-01-02T03:04:05\u002B00:00",
+  "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+  "accessRole": "Viewer",
+  "capabilities": null
+}

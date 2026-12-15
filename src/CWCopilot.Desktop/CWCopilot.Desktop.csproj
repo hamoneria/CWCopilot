@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>..\..\assets\branding\CWCopilot.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CWCopilot.UnitTests" />
+    <Resource Include="..\..\assets\branding\CWCopilot.ico" Link="Resources\CWCopilot.ico" />
+    <!-- В едином EXE у переводов нет отдельных каталогов рядом с программой. -->
+    <DesktopTranslation Include="Resources\Strings.*.resx" />
+    <AssemblyMetadata Include="DesktopTranslations" Value="@(DesktopTranslation->'%(Filename)', ',')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CWCopilot.Agent\CWCopilot.Agent.csproj" />
+    <ProjectReference Include="..\CWCopilot.AI\CWCopilot.AI.csproj" />
+    <ProjectReference Include="..\CWCopilot.Agent.Client\CWCopilot.Agent.Client.csproj" />
+    <ProjectReference Include="..\CWCopilot.Application\CWCopilot.Application.csproj" />
+    <ProjectReference Include="..\CWCopilot.Contracts\CWCopilot.Contracts.csproj" />
+    <ProjectReference Include="..\CWCopilot.Domain\CWCopilot.Domain.csproj" />
+    <ProjectReference Include="..\CWCopilot.Storage\CWCopilot.Storage.csproj" />
+    <ProjectReference Include="..\CWCopilot.Runtime\CWCopilot.Runtime.csproj" />
+  </ItemGroup>
+
+  <Target Name="CopyDesktopSatelliteResourcesAfterSingleFilePublish"
+          AfterTargets="Publish"
+          Condition="'$(PublishSingleFile)' == 'true'">
+    <ItemGroup>
+      <DesktopSatelliteResource
+          Include="$(IntermediateOutputPath)**\CWCopilot.Desktop.resources.dll" />
+    </ItemGroup>
+    <Copy
+        SourceFiles="@(DesktopSatelliteResource)"
+        DestinationFiles="@(DesktopSatelliteResource->'$(PublishDir)%(RecursiveDir)%(Filename)%(Extension)')" />
+  </Target>
+
+</Project>

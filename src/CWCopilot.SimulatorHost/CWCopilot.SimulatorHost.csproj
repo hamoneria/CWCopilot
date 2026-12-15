@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>CWCopilot.Simulator</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CWCopilot.Contracts\CWCopilot.Contracts.csproj" />
+    <ProjectReference Include="..\CWCopilot.Domain\CWCopilot.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CWCopilot.IntegrationTests" />
+  </ItemGroup>
+</Project>

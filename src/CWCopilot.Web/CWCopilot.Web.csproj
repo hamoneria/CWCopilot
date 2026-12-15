@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CWCopilot.Agent.Client\CWCopilot.Agent.Client.csproj" />
+    <ProjectReference Include="..\CWCopilot.Application\CWCopilot.Application.csproj" />
+    <ProjectReference Include="..\CWCopilot.Contracts\CWCopilot.Contracts.csproj" />
+    <ProjectReference Include="..\CWCopilot.Domain\CWCopilot.Domain.csproj" />
+    <ProjectReference Include="..\CWCopilot.Runtime\CWCopilot.Runtime.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="CWCopilot.UnitTests" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="wwwroot\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

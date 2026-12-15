@@ -1,0 +1,1476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="TakeControl"><value>Взять управление</value></data><data name="ReleaseControl"><value>Освободить</value></data>
+  <data name="Logbook"><value>Журнал</value></data><data name="Settings"><value>Настройки</value></data><data name="Refresh"><value>Обновить</value></data>
+  <data name="Station"><value>Станция</value></data><data name="Connection"><value>Подключение</value></data><data name="Send"><value>Отправить</value></data>
+  <data name="CallCq"><value>Подготовить CQ</value></data><data name="StopAndRestore"><value>Остановить и восстановить</value></data><data name="ResetQso"><value>Сбросить QSO</value></data>
+  <data name="StartQsoRobot"><value>ЗАПУСТИТЬ РОБОТА QSO</value></data><data name="StartAiRobot"><value>ЗАПУСТИТЬ ИИ-РОБОТА</value></data>
+  <data name="RadioAndReceive"><value>Радио и приём</value></data><data name="UsbAudio"><value>USB-аудио</value></data><data name="AutomaticTransmission"><value>Автопередача</value></data>
+  <data name="CwTraffic"><value>Обмен CW</value></data><data name="Timeline"><value>Хронология</value></data><data name="CwTransmission"><value>Передача CW</value></data>
+  <data name="QsoControl"><value>Управление QSO</value></data><data name="OperatingMode"><value>Режим работы</value></data><data name="Band"><value>Диапазон</value></data>
+  <data name="FrequencyHz"><value>Частота, Hz</value></data><data name="Mode"><value>Режим</value></data><data name="Correspondent"><value>Корреспондент</value></data>
+  <data name="Callsign"><value>Позывной</value></data><data name="Equipment"><value>Оборудование</value></data><data name="QsoRobotParameters"><value>Параметры робота QSO</value></data>
+  <data name="AiRobotParameters"><value>Параметры ИИ-робота</value></data><data name="Cancel"><value>Отмена</value></data><data name="Save"><value>Сохранить</value></data>
+  <data name="Operator"><value>Оператор</value></data><data name="LocalSettings"><value>Настройки</value></data><data name="AgentEquipment"><value>Трансивер и аудио станции</value></data>
+  <data name="CwStyle"><value>Стиль передачи CW</value></data><data name="Speed"><value>Скорость</value></data><data name="HumanKeying"><value>Живая рука</value></data>
+  <data name="Provider"><value>Провайдер</value></data><data name="TestApi"><value>Проверить API</value></data><data name="OfflineTest"><value>Офлайн-проверка</value></data>
+  <data name="PrivateQsoLog"><value>Приватный журнал QSO</value></data><data name="CopyText"><value>Копировать текст</value></data>
+  <data name="PrepareReply"><value>Подготовить ответ / начать QSO</value></data><data name="HowAiWorks"><value>Как работает AI-режим</value></data><data name="ParameterHelp"><value>Что означают параметры</value></data>
+  <data name="Simulator"><value>СИМУЛЯТОР</value></data><data name="LogbookWindowTitle"><value>Журнал QSO — CWCopilot</value></data>
+  <data name="SettingsWindowTitle"><value>Настройки CWCopilot</value></data><data name="NotificationsWindowTitle"><value>Уведомления CWCopilot</value></data>
+  <data name="ConnectionWindowTitle"><value>Подключение CWCopilot</value></data><data name="StationsWindowTitle"><value>Станции CWCopilot</value></data>
+  <data name="TrafficDescription"><value>Принятые и переданные сообщения; новые сверху · действия по правому клику</value></data>
+  <data name="AutomationScenario"><value>СЦЕНАРИЙ АВТОМАТИКИ</value></data><data name="Strategy"><value>СТРАТЕГИЯ</value></data>
+  <data name="CqPerSeries"><value>CQ/СЕРИЯ</value></data><data name="QuietSeconds"><value>ТИШИНА, С</value></data><data name="ReplySeconds"><value>ОТВЕТ, С</value></data>
+  <data name="BetweenSeconds"><value>МЕЖДУ, С</value></data><data name="SessionSeconds"><value>СЕССИЯ, С</value></data>
+  <data name="OptionalCorrespondent"><value>КОРРЕСПОНДЕНТ (НЕОБЯЗАТЕЛЬНО)</value></data><data name="MaximumReplies"><value>МАКС. ОТВЕТОВ</value></data>
+  <data name="CwStyleSettingsHint"><value>СТИЛЬ CW · изменить в настройках</value></data><data name="Phase"><value>Фаза</value></data>
+  <data name="InterfaceLanguage"><value>Язык интерфейса</value></data><data name="LanguageRestartHint"><value>При сохранении нового языка Desktop автоматически перезапустится.</value></data>
+  <data name="NotificationsButton"><value>Уведомления…</value></data><data name="City"><value>Город</value></data><data name="Name"><value>Имя</value></data><data name="Country"><value>Страна</value></data>
+  <data name="ApiBaseUrl"><value>Базовый URL API</value></data><data name="ApiKey"><value>Ключ API или ключ авторизации</value></data>
+  <data name="HistoryTurns"><value>История, реплик (1–20)</value></data><data name="ModelUri"><value>Модель / полный model URI</value></data>
+  <data name="RecentDiagnostics"><value>Последние диагностические файлы</value></data><data name="AiDisclosure"><value>Что разрешено передавать будущему провайдеру</value></data>
+  <data name="CatPort"><value>CAT-порт трансивера на сервере станции</value></data><data name="UsbAudioInput"><value>Аудиовход на сервере станции</value></data>
+  <data name="TxBandsAndPower"><value>TX-диапазоны и максимальная мощность</value></data><data name="DeleteApiKey"><value>Удалить сохранённый ключ…</value></data>
+  <data name="Add"><value>Добавить</value></data><data name="Delete"><value>Удалить</value></data><data name="SaveAndConnect"><value>Сохранить и подключиться</value></data>
+  <data name="LocalAgentOption"><value>Локально - приложение и сервер на этом компьютере</value></data><data name="RemoteAgentOption"><value>Удалённо - сервер работает на компьютере с трансивером</value></data>
+  <data name="TrustedNetworkOption"><value>Доверенная сеть LAN/VPN - подключаться без токена доступа</value></data><data name="RustDeskCompatibility"><value>Подключаться через TCP-туннель RustDesk</value></data>
+  <data name="ConnectionNodes"><value>Узлы подключения</value></data><data name="StationProfiles"><value>Профили станций на сервере</value></data><data name="MakeActive"><value>Сделать активной</value></data>
+  <data name="Destinations"><value>Адресаты</value></data><data name="DestinationSettings"><value>Настройка адресата</value></data><data name="NotificationEvents"><value>Какие события отправлять</value></data>
+  <data name="NameLabel"><value>Название</value></data><data name="Transport"><value>Транспорт</value></data><data name="Enabled"><value>Включено</value></data>
+  <data name="ApplyToList"><value>Применить к списку</value></data><data name="SyntheticNotificationTest"><value>Тест XX0TEST</value></data>
+  <data name="NotifyDecodedFragments"><value>Каждый фрагмент декодера (шумно)</value></data><data name="NotifyReceivedMessages"><value>Собранные принятые сообщения</value></data>
+  <data name="NotifyCq"><value>Обнаруженный CQ</value></data><data name="NotifyOwnCallsign"><value>Обнаружен мой позывной</value></data><data name="NotifyEveryTransmission"><value>Каждая передача</value></data>
+  <data name="NotifyQsoStarted"><value>Начало QSO</value></data><data name="NotifyQsoCompleted"><value>Только факт завершения QSO</value></data>
+  <data name="NotifyQsoTranscript"><value>Полная расшифровка завершённого QSO</value></data><data name="NotifyFailures"><value>Ошибки, STOP, потеря связи с сервером, радио или аудио</value></data>
+  <data name="NotifyDigest"><value>Периодическая сводка</value></data><data name="Start"><value>Старт</value></data><data name="Pause"><value>Пауза</value></data>
+  <data name="Resume"><value>Продолжить</value></data><data name="Step"><value>Шаг</value></data><data name="Reset"><value>Сброс</value></data><data name="InjectCw"><value>Передать CW</value></data>
+  <data name="CheckingLocalPackage"><value>Проверка локального комплекта…</value></data><data name="AwaitingCq"><value>Ожидание CQ</value></data>
+  <data name="AwaitingCqReply"><value>Ожидание ответа на CQ</value></data><data name="ProfileNotConfigured"><value>Профиль не настроен</value></data>
+  <data name="AutomationDisabled"><value>Автоматика выключена</value></data><data name="NoActionsPlanned"><value>Действий не запланировано</value></data><data name="Waiting"><value>Ожидание</value></data>
+  <data name="RequestingAi"><value>Запрос к AI</value></data><data name="CorrespondentSelected"><value>Корреспондент выбран</value></data>
+  <data name="WaitingBeforeCq"><value>Ожидание перед CQ</value></data><data name="WaitingNextSeries"><value>Ожидание следующей серии</value></data>
+  <data name="AiPreviewProcessing"><value>ИИ готовит черновик</value></data><data name="AiPreviewWaiting"><value>Ожидаем черновик ИИ</value></data>
+  <data name="AiPreviewBlocked"><value>Черновик ИИ заблокирован</value></data><data name="AiPreviewUnavailable"><value>Черновик ИИ недоступен</value></data>
+  <data name="AiPreviewRejected"><value>Черновик ИИ отклонён</value></data><data name="AiPreviewReady"><value>Черновик ИИ готов</value></data>
+  <data name="AiRobotCompleted"><value>ИИ-робот завершён</value></data><data name="AiRobotStarting"><value>ИИ-робот запускается</value></data>
+  <data name="AiRobotListening"><value>ИИ-робот слушает</value></data><data name="QsoRobotReady"><value>Робот QSO готов к запуску</value></data>
+  <data name="Connecting"><value>Подключение…</value></data><data name="Unknown"><value>Неизвестно</value></data><data name="NotConfigured"><value>не настроен</value></data>
+  <data name="NotLoaded"><value>не загружено</value></data><data name="AdifNotLoaded"><value>ADIF не загружен</value></data><data name="ManualMode"><value>Ручной режим</value></data>
+  <data name="Manual"><value>Ручной</value></data><data name="SemiAutomatic"><value>Полуавтоматический</value></data><data name="ReplyOnly"><value>Только отвечать на CQ</value></data>
+  <data name="ReplyAndCallCq"><value>Отвечать и периодически давать CQ</value></data><data name="SemiAutomaticHintsDisabled"><value>Полуавтоматические подсказки выключены</value></data>
+  <data name="SelectAmateurBand"><value>Выберите любительский диапазон</value></data><data name="ManualSendHint" xml:space="preserve"><value>"Отправить" или Ctrl+Enter сразу запускает передачу.</value></data>
+  <data name="TxNotStarted"><value>TX не запущен</value></data><data name="QsoRobotTxDisabled"><value>Передача робота QSO отключена</value></data><data name="CqRobotNotStarted"><value>Робот CQ не запущен</value></data>
+  <data name="ManualModeUpper"><value>РУЧНОЙ РЕЖИМ</value></data><data name="AutomaticCallsDisabled"><value>Автоматические ответы и вызовы выключены.</value></data>
+  <data name="StartReceiveOrSendManually"><value>Запустите приём либо отправьте подготовленный текст вручную.</value></data>
+  <data name="EachTransmissionExplicit"><value>Каждая передача выполняется только по явной команде оператора.</value></data>
+  <data name="SelectAutomaticMode"><value>Выберите автоматический режим и запустите сессию.</value></data><data name="AutomaticTxInactive"><value>Автоматическая передача не выполняется.</value></data>
+  <data name="ScenarioAfterStart"><value>Сценарий появится после запуска.</value></data><data name="StartingInterface"><value>Запуск интерфейса</value></data>
+  <data name="LoadingControlState"><value>Наблюдение · состояние управления загружается</value></data>
+  <data name="Scenario"><value>Сценарий</value></data><data name="ScenarioSpeed"><value>Скорость сценария</value></data><data name="ManualCwInjection"><value>Текст передачи корреспондента</value></data>
+  <data name="SimulationSafetyBanner"><value>SIMULATION · Виртуальный TX · PTT и реальное радио недоступны</value></data>
+  <data name="SimulationTransportSummary"><value>SIMULATION · виртуальное радио · реальный TX невозможен</value></data>
+  <data name="LogbookLoading"><value>Загрузка приватного ADIF-журнала…</value></data>
+  <data name="LogbookEmpty"><value>Журнал пока пуст. Файл появится в личной папке станции.</value></data>
+  <data name="LogbookCountSummary"><value>Всего QSO: {0}. Показано: {1}.</value></data>
+  <data name="LoadingCancelled"><value>Загрузка отменена</value></data>
+  <data name="CredentialPendingSave"><value>Новые данные доступа будут записаны после нажатия "Сохранить".</value></data>
+  <data name="CredentialAlreadySaved"><value>Данные доступа уже сохранены. Чтобы оставить их без изменений, не заполняйте поле.</value></data>
+  <data name="CredentialNotSaved"><value>Данные доступа ещё не сохранены.</value></data>
+  <data name="CredentialNotRequired"><value>Для этого подключения данные доступа не требуются.</value></data>
+  <data name="StartupRustDeskCompatibility"><value>Запуск совместимости RustDesk…</value></data>
+  <data name="StartupCheckingAgentConnection"><value>Проверка соединения со станцией…</value></data>
+  <data name="StartupAgentReady"><value>Сервер готов.</value></data>
+  <data name="StartupRemoteAgentUnavailable"><value>Сервер станции недоступен. Проверьте адрес, туннель и состояние сервера.</value></data>
+  <data name="StartupAgentExecutableMissing"><value>В комплекте отсутствует CWCopilot.Agent.exe.</value></data>
+  <data name="StartupCheckingRadioSettings"><value>Проверка сохранённых настроек радио…</value></data>
+  <data name="StartupCheckingComponents"><value>Проверка необходимых компонентов…</value></data>
+  <data name="StartupStartingLocalAgent"><value>Запуск локального сервера…</value></data>
+  <data name="StartupAgentProcessCreateFailed"><value>Не удалось запустить сервер станции.</value></data>
+  <data name="StartupAgentExited"><value>Сервер завершил работу при запуске. Проверьте последний журнал сервера в папке диагностики.</value></data>
+  <data name="StartupAgentTimeout"><value>Сервер не ответил за 60 секунд. Проверьте журнал диагностики.</value></data>
+  <data name="StartupComponentDoctorFailed"><value>Проверка компонентов обнаружила критическую проблему. Откройте свежий cwcopilot-doctor-*.log в приватном каталоге diagnostics.</value></data>
+  <data name="RemoteCredentialMissing"><value>Не найдены сохранённые данные для входа на сервер.</value></data>
+  <data name="LegacyConnectionMigrationFailed"><value>Старые настройки удалённого подключения не удалось перенести. Откройте штатную настройку подключения.</value></data>
+  <data name="SelectConnectionNode"><value>Выберите узел подключения.</value></data>
+  <data name="ConnectionNodeCredentialMissing"><value>Для узла "{0}" не заданы данные доступа.</value></data>
+  <data name="ConnectionNodeTokenTooShort"><value>Токен доступа узла "{0}" должен содержать не менее 32 символов.</value></data>
+  <data name="ConnectionNodeTokenRequired"><value>Укажите токен доступа к узлу "{0}".</value></data>
+  <data name="NewConnectionNode"><value>Новый узел</value></data>
+  <data name="ConnectionNodeNumber"><value>Узел {0}</value></data>
+  <data name="NotificationNameAndTargetRequired"><value>Укажите название и получателя.</value></data>
+  <data name="IntegerRangeRequired"><value>{0}: укажите целое число от {1} до {2}.</value></data>
+  <data name="ConnectionNodeName"><value>Название узла</value></data><data name="AgentLocation"><value>Где работает сервер станции?</value></data><data name="AgentAddress"><value>Адрес сервера</value></data>
+  <data name="ConnectionNodeExplanation"><value>Узел - это компьютер с сервером. LAN, VPN и туннель определяют способ подключения. Параметры радио хранятся на станции.</value></data>
+  <data name="ConnectionTransportHint"><value>Для обычного VPN укажите сетевой адрес Agent и выключите совместимость. Для локального порта TCP-туннеля RustDesk обычно указывается http://127.0.0.1:7310.</value></data>
+  <data name="StationName"><value>Название станции</value></data><data name="RadioModel"><value>Модель радио</value></data>
+  <data name="StationProfileExplanation"><value>В профиле хранятся оператор, радио, CAT, USB-аудио, TX-диапазоны и ограничения мощности. Изменения применяются только кнопкой «Сохранить».</value></data>
+  <data name="StationSwitchExplanation"><value>После переключения Agent выполняет STOP, отключает прежние CAT и аудио, затем загружает параметры выбранной станции. Приём запускается отдельно.</value></data>
+  <data name="DestinationExplanation"><value>У каждого адресата свой транспорт и фильтр событий.</value></data>
+  <data name="NotificationTarget"><value>Получатель: chat_id, user:ID, e-mail или метка webhook</value></data><data name="NotificationTopic"><value>Тема или ветка (необязательно)</value></data>
+  <data name="NotificationEndpoint"><value>Endpoint: webhook URL либо smtp://host; для штатных Telegram/MAX пусто</value></data>
+  <data name="NotificationCredential"><value>Данные доступа - токен бота, адрес вебхука Discord, токен авторизации или пароль SMTP</value></data>
+  <data name="NotificationMinimumInterval"><value>Минимальный интервал между сообщениями этому адресату, с</value></data>
+  <data name="SmtpUser"><value>Имя пользователя SMTP</value></data><data name="SmtpPort"><value>Порт SMTP</value></data>
+  <data name="DigestInterval"><value>Интервал общей сводки, минут (для всех адресатов)</value></data>
+  <data name="NotificationCredentialHint"><value>Данные хранятся в диспетчере учётных данных Windows. В файлы настроек и диагностики они не попадают.</value></data>
+  <data name="EventAgentStarted"><value>Сервер станции запущен.</value></data><data name="EventStatusChanged"><value>Состояние станции изменилось.</value></data>
+  <data name="EventControlAcquired"><value>Управление получено.</value></data><data name="EventControlRenewed"><value>Управляющая аренда продлена.</value></data>
+  <data name="EventControlReleased"><value>Управление освобождено.</value></data><data name="EventHandoffRequested"><value>Запрошена передача управления.</value></data>
+  <data name="EventHandoffResolved"><value>Передача управления завершена.</value></data><data name="EventStopRequested"><value>Запрошен STOP; начато восстановление безопасного состояния.</value></data>
+  <data name="EventCwDecoded"><value>CW-сообщение декодировано.</value></data><data name="EventRobotArmed"><value>Автоматический TX вооружён.</value></data>
+  <data name="EventRobotDisarmed"><value>Автоматический TX разоружён.</value></data><data name="EventWarning"><value>Предупреждение станции. Проверьте состояние радио и аудио.</value></data>
+  <data name="EventError"><value>Ошибка станции. Проверьте подключение и настройки оборудования.</value></data><data name="EventTxStarted"><value>Физическое начало CW-передачи подтверждено.</value></data>
+  <data name="EventAudioUpdated"><value>Визуализация аудио обновлена.</value></data><data name="EventQsoLogged"><value>Завершённое QSO добавлено в приватный журнал.</value></data>
+  <data name="EventUnknown"><value>Получено событие станции.</value></data>
+  <data name="SafeSimulator"><value>Безопасный симулятор</value></data>
+  <data name="LanguageSystem"><value>Язык системы</value></data>
+  <data name="QsoParametersExplanation"><value>CQ/СЕРИЯ — число вызовов подряд; ТИШИНА — приём перед первым CQ; ОТВЕТ — ожидание после вызова; МЕЖДУ — приём между сериями; СЕССИЯ — общее окно автоматики. В режиме «Только отвечать» собственный CQ не передаётся. После сессии остаются пассивный приём и лог.</value></data>
+  <data name="AiModeExplanation"><value>«Только отвечать» постоянно слушает чужие CQ. «Отвечать и периодически давать CQ» сначала слушает эфир, затем передаёт серию CQ и снова ждёт. Для собственного CQ оставьте корреспондента пустым. AI вызывается только после выбора корреспондента; обычный CQ формируется локально без расхода API. Ключ хранится в диспетчере учётных данных Windows и не попадает в конфиг или diagnostics.</value></data>
+  <data name="CwStyleGlobalExplanation"><value>Скорость и ритм действуют на всех диапазонах и во всех режимах. Для отдельной передачи робот может снизить скорость.</value></data>
+  <data name="HardwareChangeExplanation"><value>Перед сменой оборудования сервер останавливает работу и восстанавливает прежнее состояние радио. После сохранения запустите приём заново.</value></data>
+  <data name="PowerLimitExplanation"><value>Лимит хранится возле Agent и применяется ко всем клиентам. 100% соответствует полной шкале мощности радио.</value></data>
+  <data name="NoTransmitBandExplanation"><value>Без выбранного диапазона Agent блокирует любой TX. Робот дополнительно ограничен собственным консервативным пределом. RX на остальных диапазонах остаётся доступен.</value></data>
+  <data name="AiProviderExplanation"><value>Источник ответов используется во время беседы. Для тренировки можно выбрать встроенный офлайн-режим.</value></data>
+  <data name="GigaChatScopeExplanation"><value>GigaChat scope (для обычного личного доступа оставьте PERS)</value></data>
+  <data name="AllowAddressedCwToAi"><value>Разрешить отправлять выбранному провайдеру принятый адресованный CW-текст</value></data>
+  <data name="AllowAiRobot"><value>Разрешить автоматические ответы. Каждый сеанс запускается по вашему подтверждению.</value></data>
+  <data name="AiCredentialExplanation"><value>Введите ключ, выданный выбранным провайдером. Сохранённый ключ скрыт. Оставьте поле пустым, чтобы продолжить с прежним ключом.</value></data>
+  <data name="AiApiTestExplanation"><value>Проверка отправит провайдеру короткое учебное сообщение. Оно может учитываться в тарифе провайдера.</value></data>
+  <data name="LocalAgent"><value>локальный сервер</value></data>
+  <data name="RemoteAgent"><value>удалённый сервер</value></data>
+  <data name="ManualModeLocation"><value>Ручной режим · {0}</value></data>
+  <data name="SemiAutomaticModeLocation"><value>Полуавтоматический режим · {0}</value></data>
+  <data name="QsoRobotModeLocation"><value>Робот QSO · {0} · передача после подтверждения запуска</value></data>
+  <data name="AiRobotModeLocation"><value>ИИ-робот · {0} · передача после подтверждения запуска</value></data>
+  <data name="HumanKeyingUnavailable"><value>Живая рука недоступна</value></data>
+  <data name="EvenRhythm"><value>Ровный ритм</value></data>
+  <data name="SpeedWpm"><value>Скорость · {0:0} WPM</value></data>
+  <data name="SpeedGuide"><value>Ориентир: {0}</value></data>
+  <data name="HumanKeyingRequiresMatchingAgent"><value>Для живого ритма обновите Agent до той же версии</value></data>
+  <data name="HumanKeyingDescription"><value>Живая рука: {0}</value></data>
+  <data name="EvenRhythmDescription"><value>Ровный ритм: стандартный машинный тайминг</value></data>
+  <data name="TransmitPowerFullScale"><value>Мощность TX · около {0}% полной шкалы ({1}/255)</value></data>
+  <data name="TransmitPowerLimited"><value>Задано около {0}% · сейчас ограничено до {1}% ({2}/255)</value></data>
+  <data name="TransmitPowerProfileLimit"><value>Доступно до примерно {0}% · ограничение профиля безопасности</value></data>
+  <data name="ApplyAndContinueReceive"><value>Применить и продолжить приём</value></data>
+  <data name="StartReceive"><value>Начать приём</value></data>
+  <data name="SpeedFirstSteps"><value>первые шаги</value></data>
+  <data name="SpeedCalm"><value>спокойный эфирный темп</value></data>
+  <data name="SpeedComfortable"><value>комфортный повседневный темп</value></data>
+  <data name="SpeedConfident"><value>уверенный средний темп</value></data>
+  <data name="SpeedExperienced"><value>быстрый опытный темп</value></data>
+  <data name="SpeedHigh"><value>высокий темп</value></data>
+  <data name="SpeedHighSpeed"><value>скоростной CW</value></data>
+  <data name="HumanizationNoticeable"><value>заметные паузы и дрейф темпа</value></data>
+  <data name="HumanizationModerate"><value>умеренные паузы и дрейф темпа</value></data>
+  <data name="HumanizationSmall"><value>небольшие паузы и дрейф темпа</value></data>
+  <data name="HumanizationLight"><value>лёгкая неравномерность</value></data>
+  <data name="HumanizationRare"><value>редкая лёгкая неравномерность</value></data>
+  <data name="HumanizationSubtle"><value>едва заметная неравномерность</value></data>
+  <data name="TimelineRemaining"><value>ещё {0}</value></data>
+  <data name="TimelineIn"><value>через {0}</value></data>
+  <data name="TimelineSessionRemaining"><value>сессия: {0}</value></data>
+  <data name="TimelineSendFirstCq"><value>Передать CQ 1/{0}</value></data>
+  <data name="TimelineTransmittingCq"><value>Передаю CQ {0}/{1}</value></data>
+  <data name="TimelineNoReplyNextCq"><value>Если ответа нет — CQ {0}/{1}</value></data>
+  <data name="TimelinePrepareCqSeries"><value>Подготовить серию CQ {0}</value></data>
+  <data name="TimelinePauseBeforeCqSeries"><value>Пауза перед серией CQ {0}.</value></data>
+  <data name="TimelinePauseBeforeNextCqSeries"><value>Пауза перед следующей серией CQ {0}.</value></data>
+  <data name="TimelineCqSeriesPhysicalTx"><value>Идёт серия CQ {0}; фактический TX подтверждается Agent.</value></data>
+  <data name="TimelineReplyWindow"><value>Окно ответа — до {0}.</value></data>
+  <data name="TimelineAfterCqReplyWindow"><value>После CQ — до {0} на ответ.</value></data>
+  <data name="TimelineReplyWindowOpensAfterCq"><value>После CQ откроется окно ответа до {0}.</value></data>
+  <data name="TimelineNextReplyWindow"><value>Следующее окно ответа — до {0}.</value></data>
+  <data name="TimelineAfterListeningPause"><value>После паузы прослушивания {0}.</value></data>
+  <data name="TimelineSeriesEndsWithoutReply"><value>Серия {0} закончится без ответа.</value></data>
+  <data name="SimulationScenarioManual"><value>Ручной ввод</value></data>
+  <data name="SimulationScenarioReplyToSecondCq"><value>Ответ на второй CQ</value></data>
+  <data name="SimulationScenarioNoReply"><value>Нет ответа</value></data>
+  <data name="SimulationScenarioForeignCq"><value>Чужой CQ</value></data>
+  <data name="SimulationScenarioCompleteQso"><value>Полное стандартное QSO</value></data>
+  <data name="SimulationScenarioPartialDecode"><value>Частичное декодирование</value></data>
+  <data name="SimulationScenarioMultipleCallers"><value>Несколько вызывающих</value></data>
+  <data name="SimulationScenarioTimeout"><value>Тайм-аут ответа</value></data>
+  <data name="SimulationScenarioAgentError"><value>Ошибка Agent</value></data>
+  <data name="SimulationScenarioAiChat"><value>Разговор с AI</value></data>
+  <data name="SimulationRxInjected"><value>Корреспондент передал CW: {0}</value></data>
+  <data name="SimulationPaused"><value>Сценарий приостановлен.</value></data>
+  <data name="SimulationResumed"><value>Сценарий продолжен.</value></data>
+  <data name="SimulationStepInjected"><value>Выполнен один шаг сценария.</value></data>
+  <data name="SimulationStopConfirmed"><value>Виртуальный STOP подтверждён.</value></data>
+  <data name="SimulationReset"><value>Симуляция сброшена.</value></data>
+  <data name="SimulationStarted"><value>Запущен сценарий: {0}, {1:0.0}×.</value></data>
+  <data name="BandRestored"><value>Загружены настройки {0}. Для перестройки примените их в панели приёма.</value></data>
+  <data name="BandSuggested"><value>Выбран {0}. Проверьте частоту и примените её в панели приёма.</value></data>
+  <data name="WaitNextFragmentFrom"><value>Ждать следующий фрагмент от {0}.</value></data>
+  <data name="CqSeriesPostponed"><value>Обнаружена активность; серия {0} отложена</value></data>
+  <data name="ListeningBeforeCqSeries"><value>Серия {0}: слушаю эфир перед следующими CQ</value></data>
+  <data name="TransmittingCqInSeries"><value>Передаю CQ {0}/{1} · серия {2}</value></data>
+  <data name="CqSentWaitingReply"><value>CQ {0}/{1} отправлен · серия {2}; жду ответ</value></data>
+  <data name="NextCqCountdown"><value>Следующий шаг: CQ {0}/{1} через {2} с.</value></data>
+  <data name="ReplyOrNextCqCountdown"><value>При ответе — начать QSO; иначе CQ {0}/{1} через {2} с.</value></data>
+  <data name="ReplyOrListenBeforeSeries"><value>При ответе — начать QSO; иначе снова слушать эфир перед серией {0}.</value></data>
+  <data name="ControlAcquiredUntil"><value>Управление получено до {0}.</value></data>
+  <data name="ControlYouUntil"><value>УПРАВЛЕНИЕ · вы · до {0}</value></data>
+  <data name="ControlClientUntil"><value>УПРАВЛЕНИЕ · {0} · до {1}</value></data>
+  <data name="ObservingControlledBy"><value>НАБЛЮДЕНИЕ · управляет {0} · {1}</value></data>
+  <data name="ControlHandoffRequested"><value>Запрошена передача управления у {0}; запрос действует до {1}.</value></data>
+  <data name="ControlTransferredTo"><value>Управление передано клиенту "{0}". Новый оператор должен подтвердить получение.</value></data>
+  <data name="ReceiveActiveInput"><value>Приём активен · {0}</value></data>
+  <data name="AiProviderReady"><value>Провайдер {0} готов. Автоматический обмен начнётся после подтверждения запуска ИИ-робота.</value></data>
+  <data name="SessionStopped"><value>Сессия остановлена: {0}</value></data>
+  <data name="AiRobotFinished"><value>ИИ-робот завершил работу. Итог - {0}. Передач - {1}.</value></data>
+  <data name="CqRobotFinished"><value>Робот CQ завершил работу. Итог - {0}. Передач - {1}.</value></data>
+  <data name="CharactersSentRadioRestored"><value>Отправлено {0} символов; CAT подтвердил TX→RX; радио восстановлено.</value></data>
+  <data name="TrafficCopied"><value>{0}-сообщение скопировано в буфер обмена.</value></data>
+  <data name="ConfirmControlHandoffTitle"><value>Передать управление?</value></data>
+  <data name="ConfirmControlHandoffBody"><value>Клиент "{0}" запрашивает управление радио.&#xA;&#xA;После подтверждения сервер остановит приём и передачу, отключит автоматику, восстановит безопасное состояние радио и передаст управление этому клиенту.</value></data>
+  <data name="SimulatorExecutableNotFound"><value>Не удалось определить путь CWCopilot.Desktop.exe.</value></data>
+  <data name="RestartFailedBody"><value>Профиль сохранён, но Desktop не удалось перезапустить автоматически.&#xA;&#xA;{0}</value></data>
+  <data name="RestartCwcopilotTitle"><value>Перезапустите CWCopilot</value></data>
+
+  
+  <data name="ConfirmQsoRobotTitle"><value>ARM робот QSO</value></data>
+  <data name="ConfirmQsoRobotBody"><value>робот QSO выполнит автоматические реальные передачи без подтверждения каждой.&#xA;&#xA;Стратегия: {0}&#xA;Частота: {1} MHz&#xA;Скорость: {2} WPM&#xA;Ритм: {3}&#xA;мощность передатчика: {4} из 255&#xA;{5}Сессия: максимум {6} с&#xA;&#xA;Общий лимит сессии — не более {7} TX. Agent выдаёт аппаратное разрешение окнами не более пяти TX и пяти минут. После штатного тайм-аута или лимита автоматическую передачу снимается, но пассивный RX и операторский лог продолжаются. STOP полностью останавливает и восстанавливает радио.&#xA;&#xA;Вы проверили свободную разрешённую CW-частоту, подключённую TX-антенну для этого диапазона и отключённый усилитель?</value></data>
+  <data name="ConfirmQsoRobotSimulationBody"><value>Эта сессия работает только в учебном эфире. Все CW-передачи симулируются: радио не включается на передачу, реальное излучение в эфир невозможно.&#xA;&#xA;Стратегия: {0}&#xA;Частота: {1} MHz&#xA;Скорость: {2} WPM&#xA;Ритм: {3}&#xA;Виртуальная мощность передатчика: {4} из 255&#xA;{5}Сессия: максимум {6} с&#xA;&#xA;Сессия ограничена {7} виртуальными TX-событиями. STOP немедленно завершит автоматику и вернёт виртуальную станцию в режим приёма.&#xA;&#xA;Запустить виртуальную сессию робот QSO?</value></data>
+  <data name="ConfirmQsoRobotCqDetails"><value>CQ в одной серии: максимум {0}&#xA;Тишина перед первым CQ: {1} с&#xA;Ожидание ответа: {2} с&#xA;RX между сериями CQ: {3} с&#xA;</value></data>
+  <data name="ConfirmQsoRobotNoOwnCq"><value>Собственные вызовы CQ: запрещены этой стратегией&#xA;</value></data>
+  <data name="ConfirmAiRobotTitle"><value>ARM ИИ-робот</value></data>
+  <data name="AutomaticCorrespondent"><value>автовыбор по первому CQ/вызову</value></data>
+  <data name="ConfirmAiRobotBody"><value>ИИ-робот будет самостоятельно передавать реальные CW-ответы без подтверждения каждого сообщения.&#xA;&#xA;Провайдер: {0}&#xA;Корреспондент: {1}&#xA;Частота: {2} MHz&#xA;Скорость: {3} WPM&#xA;Ритм: {4}&#xA;мощность передатчика: {5} из 255&#xA;Сессия: максимум {6} с&#xA;Ответов: максимум {7}&#xA;&#xA;Каждый ответ проходит локальные ограничения длины, длительности и адресации. При ошибке, лимите или STOP Agent отключит передачу и восстановит радио.&#xA;&#xA;Вы проверили свободную CW-частоту, подключённую TX-антенну для этого диапазона и выбранные разрешения на передачу данных AI-провайдеру?</value></data>
+  <data name="ClipboardBusy"><value>Буфер обмена сейчас занят другим приложением. Повторите копирование.</value></data>
+  <data name="CopyFailedTitle"><value>Не удалось скопировать</value></data>
+  <data name="YandexModelUriHint"><value>Для YandexGPT укажите полный URI: gpt://&lt;folder-id&gt;/yandexgpt-lite</value></data>
+  <data name="ProviderModelIdHint"><value>Укажите идентификатор модели в формате выбранного провайдера.</value></data>
+  <data name="AiNetworkNotUsed"><value>Сеть не используется.</value></data>
+  <data name="AiEffectiveRequest"><value>Фактический запрос генерации: {0}</value></data>
+  <data name="AiInvalidBaseUrl"><value>Укажите корректный базовый URL API.</value></data>
+  <data name="NotificationDestinationDefaultName"><value>Адресат {0}</value></data>
+  <data name="NotificationDraftChanged"><value>Изменения внесены в черновик. Нажмите «Сохранить».</value></data>
+  <data name="NotificationTestDelivered"><value>Синтетическое уведомление доставлено. Радио и TX не использовались.</value></data>
+  <data name="NotificationTestFailed"><value>Тест не доставлен: {0}.</value></data>
+  <data name="NotificationNoActiveDestination"><value>нет активного адресата</value></data>
+  <data name="StationProfilesRequireControl"><value>Для изменения профилей сначала нажмите «Взять управление» в основном окне.</value></data>
+  <data name="StationProfilesMaximum"><value>Допускается не более 32 профилей станций.</value></data>
+  <data name="StationProfileCannotDeleteOnly"><value>Нельзя удалить единственный профиль станции.</value></data>
+  <data name="StationProfileDeleteBody"><value>Удалить профиль «{0}» после сохранения?</value></data>
+  <data name="StationProfileDeleteTitle"><value>Удаление профиля станции</value></data>
+  <data name="StationProfileDetails"><value>Позывной: {0} · CAT и аудио: {1}</value></data>
+  <data name="NotSet"><value>не задан</value></data>
+  <data name="Configured"><value>настроены</value></data>
+  <data name="TrainingRadioModel"><value>Эмулятор {0}</value></data>
+  <data name="X6100CapabilitySummary"><value>Программа управляет X6100 по CAT. В настройках радио выберите USB-вход для приёма и USB-выход для передачи CW. Передача работает в симплексе.</value></data>
+  <data name="StationWillBeActive"><value>Эта станция будет активной после сохранения.</value></data>
+  <data name="StationRemainsActive"><value>После сохранения останется активной: {0}.</value></data>
+  <data name="SelectActiveStation"><value>Выберите активную станцию.</value></data>
+  <data name="StationNameLength"><value>Название станции должно содержать от 1 до 80 символов.</value></data>
+  <data name="StationNamesUnique"><value>Названия профилей станций должны быть уникальными.</value></data>
+  <data name="ConnectionCannotDeleteOnly"><value>Нельзя удалить единственный узел подключения.</value></data>
+  <data name="ConnectionDeleteBody"><value>Удалить узел «{0}»?&#xA;&#xA;Настройки Agent и журнал возле радио удалены не будут.</value></data>
+  <data name="ConnectionDeleteTitle"><value>Удаление узла подключения</value></data>
+  <data name="DeleteApiKeyBody"><value>Удалить сохранённый API-ключ выбранного провайдера? Это отдельное необратимое действие, и кнопка «Отмена» его не восстановит.</value></data>
+  <data name="DeleteApiKeyTitle"><value>Удаление API-ключ</value></data>
+  <data name="ConnectionSavedRestart"><value>Настройки подключения сохранены. Они будут применены после перезапуска Desktop.</value></data>
+  <data name="StartupFailedBody"><value>CWCopilot не удалось запустить.&#xA;&#xA;{0}&#xA;&#xA;Подробности сохранены в приватном каталоге diagnostics.</value></data>
+  <data name="StartupFailedTitle"><value>Ошибка запуска CWCopilot</value></data>
+  <data name="CrashReportWriteFailed"><value>Не удалось записать аварийный отчёт.</value></data>
+  <data name="CrashReportSaved"><value>Очищенный аварийный отчёт сохранён в local/diagnostics.</value></data>
+  <data name="FatalUiErrorBody"><value>CWCopilot столкнулся с необработанной ошибкой интерфейса и будет закрыт.&#xA;&#xA;{0}&#xA;&#xA;{1}</value></data>
+  <data name="FatalUiErrorTitle"><value>Аварийное завершение CWCopilot</value></data>
+  <data name="AgentProtocolRole"><value>{0} · протокол {1} · роль {2}</value></data>
+  <data name="DeviceNotConnected"><value>{0} · нет соединения</value></data>
+  <data name="AudioMonitoringOff"><value>{0} · мониторинг выключен</value></data>
+  <data name="SavedHardwareSummary"><value>{0} · {1} · USB audio сохранено</value></data>
+  <data name="OperationCompleted"><value>{0}: готово</value></data>
+  <data name="TransmitDurationProgress"><value>{0} / {1} с</value></data>
+  <data name="AutomaticTransmissionIsOff"><value>Автоматическая передача выключена.</value></data>
+  <data name="TheAutomaticSessionWillContinueInTheSelectedMode"><value>Автоматическая сессия продолжится в выбранном режиме.</value></data>
+  <data name="AutomaticTXFinished"><value>Автоматический TX завершён</value></data>
+  <data name="AddressingRecognizedAutomationEnteredTheQSO"><value>Адресация распознана; автоматический сценарий перешёл к QSO.</value></data>
+  <data name="ActivityDetectedOnTheFrequencyTheNextCQSeriesIsPostponed"><value>Активность на частоте обнаружена — новая серия CQ отложена.</value></data>
+  <data name="NoTimer"><value>без таймера</value></data>
+  <data name="TheSelectedStrategyWillBeUsed"><value>Будет использована выбранная стратегия.</value></data>
+  <data name="ReturnToRX"><value>Вернуться в RX</value></data>
+  <data name="ReturnToFrequencyPatrol"><value>Вернуться к патрулю эфира</value></data>
+  <data name="ReturnToListening"><value>Вернуться к прослушиванию</value></data>
+  <data name="ObserveTheQuietWindow"><value>Выдержать тихое окно</value></data>
+  <data name="RunningTheAutomaticScenario"><value>Выполняю автоматический сценарий</value></data>
+  <data name="ANewAutomaticSessionRequiresASeparateStart"><value>Для новой автоматической сессии потребуется отдельный запуск.</value></data>
+  <data name="IfNoOtherCallIsReceivedBeforeTheQuietWindowEnds"><value>Если до конца тихого окна не будет принят чужой вызов.</value></data>
+  <data name="IfThereIsNoReplyListen"><value>Если ответа нет — слушать эфир</value></data>
+  <data name="UnlessAnotherCQOrAnAddressedCallIsReceivedFirst"><value>Если раньше не будет принят чужой CQ или адресованный вызов.</value></data>
+  <data name="UnlessAnotherCQIsReceivedFirst"><value>Если раньше не будет принят чужой CQ.</value></data>
+  <data name="WaitForAnAddressedReply"><value>Ждать адресованный ответ</value></data>
+  <data name="WaitForTheNextCQFromAnotherStation"><value>Ждать следующий чужой CQ</value></data>
+  <data name="WaitForAnotherStationSCQ"><value>Ждать чужой CQ</value></data>
+  <data name="WaitingForTheCorrespondentSExchange"><value>Жду данные корреспондента</value></data>
+  <data name="WaitingForAReplyToTheLastCQ"><value>Жду ответ на последний CQ</value></data>
+  <data name="WaitingForAnotherStationSCQOrAnAddressedCallOwnCQ"><value>Жду чужой CQ или адресованный вызов; собственный CQ выключен.</value></data>
+  <data name="Finished"><value>завершено</value></data>
+  <data name="StartABoundedSession"><value>Запустить ограниченную сессию</value></data>
+  <data name="Then"><value>затем</value></data>
+  <data name="ThenLogTheCompletedQSO"><value>Затем записать завершённое QSO в журнал.</value></data>
+  <data name="CorrespondentDetected"><value>Корреспондент обнаружен</value></data>
+  <data name="WaitingToStart"><value>ожидание запуска</value></data>
+  <data name="AReplyWillBePreparedImmediatelyAfterConfidentDecodingAndAddressingValidation"><value>Ответ будет подготовлен сразу после уверенного декодирования и проверки адресации.</value></data>
+  <data name="ReplyToTheReceivedCQ"><value>Ответить на принятый CQ</value></data>
+  <data name="OpenContinuousReceive"><value>Открыть постоянный приём</value></data>
+  <data name="Passive"><value>пассивно</value></data>
+  <data name="TransmitTheReply"><value>Передать ответ</value></data>
+  <data name="TransmitRSTAndOperatorDetails"><value>Передать RST и данные оператора.</value></data>
+  <data name="TransmitTUN73SK"><value>Передать TU 73 SK</value></data>
+  <data name="TransmittingTheQSOClosing"><value>Передаю завершение QSO</value></data>
+  <data name="TransmittingACQReply"><value>Передаю ответ на CQ</value></data>
+  <data name="TransmittingRSTAndOperatorDetails"><value>Передаю RST и данные оператора</value></data>
+  <data name="OnCommand"><value>по команде</value></data>
+  <data name="OnEvent"><value>по событию</value></data>
+  <data name="RepeatTheCallInTheCurrentSeries"><value>Повторить вызов в текущей серии.</value></data>
+  <data name="PreparingTheRadio"><value>Подготавливаю радио</value></data>
+  <data name="PrepareTheQSOClosing"><value>Подготовить завершение QSO</value></data>
+  <data name="PrepareTheExchange"><value>Подготовить обмен</value></data>
+  <data name="PrepareTheStandardCQReply"><value>Подготовить штатный ответ на CQ.</value></data>
+  <data name="ConfirmRXAndLogTheQSO"><value>Подтвердить RX и записать QSO</value></data>
+  <data name="AfterSelectingAStrategyAndConfirmingItsParameters"><value>После выбора стратегии и подтверждения параметров.</value></data>
+  <data name="AfterTheCurrentActionCompletes"><value>После завершения текущего действия.</value></data>
+  <data name="AfterStart"><value>после запуска</value></data>
+  <data name="AfterTheListeningPause"><value>после паузы</value></data>
+  <data name="AfterAgentConfirmsASafeState"><value>После подтверждения безопасного состояния Agent.</value></data>
+  <data name="AfterTheConfirmedReturnToRX"><value>После подтверждённого возврата радио в RX.</value></data>
+  <data name="AfterChecks"><value>после проверки</value></data>
+  <data name="AfterRecognizingTheCorrespondentSExchange"><value>После распознавания обмена корреспондента.</value></data>
+  <data name="AfterRecognizingRSTAndTheCorrespondentSDetails"><value>После распознавания RST и данных корреспондента.</value></data>
+  <data name="AfterRX"><value>после RX</value></data>
+  <data name="AfterTX"><value>после TX</value></data>
+  <data name="AnAddressedReplyStartsTheQSOImmediatelyWithoutWaitingForTheTimer"><value>При адресованном ответе QSO начнётся сразу, не дожидаясь таймера.</value></data>
+  <data name="ReceivingRSTNameAndQTHTheTimerBelowShowsTheWholeSession"><value>Принимаю RST, имя и QTH; таймер ниже показывает предел всей сессии.</value></data>
+  <data name="ReceivedMessagesRemainInTheOperatorLog"><value>Принятые сообщения останутся в операторском журнале.</value></data>
+  <data name="ReceiveTheCorrespondentSExchange"><value>Принять обмен корреспондента</value></data>
+  <data name="ReceiveTheCorrespondentSFirstFragment"><value>Принять первый фрагмент корреспондента</value></data>
+  <data name="CheckingCATCWRXUSBAudioAndSafetyInterlocks"><value>Проверяю CAT, CW RX, USB-аудио и защитные блокировки.</value></data>
+  <data name="CheckingThatTheFrequencyIsClearBeforeTheFirstCQSeries"><value>Проверяю, что частота свободна перед первой серией CQ.</value></data>
+  <data name="ConductAStandardQSO"><value>Провести стандартное QSO</value></data>
+  <data name="ContinueDecoding"><value>Продолжать декодирование</value></data>
+  <data name="ContinueTheExchange"><value>Продолжить обмен</value></data>
+  <data name="ContinueTheQSOScenario"><value>Продолжить по сценарию QSO</value></data>
+  <data name="TheRadioIsInASafeStatePassiveReceiveIsAvailable"><value>Радио находится в безопасном состоянии; возможен пассивный приём.</value></data>
+  <data name="Now"><value>сейчас</value></data>
+  <data name="NextEvent"><value>следующее событие</value></data>
+  <data name="TheNextStepDependsOnReceivedCWAndRadioState"><value>Следующий шаг зависит от принятого CW и состояния радио.</value></data>
+  <data name="ListenAndCallCQPeriodically"><value>Слушать и периодически давать CQ</value></data>
+  <data name="ListeningToTheFrequency"><value>Слушаю частоту</value></data>
+  <data name="Listening"><value>Слушаю эфир</value></data>
+  <data name="WaitForAReplyAgain"><value>Снова ждать ответ</value></data>
+  <data name="OwnCallsAreDisabledInThisMode"><value>Собственные вызовы в этом режиме запрещены.</value></data>
+  <data name="OwnCQIsAllowedOnlyAfterListeningToTheFrequency"><value>Собственный CQ разрешён только после прослушивания частоты.</value></data>
+  <data name="ImmediatelyAfterTX"><value>сразу после TX</value></data>
+  <data name="AgentControlsThePhysicalTransmissionAndReturnToRX"><value>Сервер контролирует передачу и возврат в режим приёма.</value></data>
+  <data name="AgentWillConfirmTheEndOfTXAndReopenAudioReceive"><value>Сервер подтвердит завершение передачи и возобновит приём аудио.</value></data>
+  <data name="AgentWillVerifyThatTheRadioReturnedToReceive"><value>Agent проверит возврат радио в приём.</value></data>
+  <data name="QSOLoggedListening"><value>QSO записано — слушаю эфир</value></data>
+  <data name="QSORobotIsNotRunning"><value>робот QSO не запущен</value></data>
+  <data name="RSTAndOperatorDetailsWillBePreparedByTheScenario"><value>RST и данные оператора будут сформированы по сценарию.</value></data>
+  <data name="RSTOperatorDetailsClosingAndADIFLogging"><value>RST, данные оператора, завершение и запись в ADIF.</value></data>
+  <data name="AutomaticSelection"><value>автовыбор</value></data>
+  <data name="AutomaticExchangeStartsOnlyAfterAIRobotIsStartedAndArmed"><value>Автоматический обмен начнётся только после запуска ИИ-робот и подтверждения запуска.</value></data>
+  <data name="AutomaticTXFinishedPassiveReceiveContinues"><value>Автоматический TX завершён; пассивный приём продолжается</value></data>
+  <data name="WithoutArmingThisWorksAsAnEditableAIAssistant"><value>Без запуска arm работает как редактируемый AI-помощник.</value></data>
+  <data name="SendingAddressedCWTextToTheAIProviderIsNotAllowedIn"><value>В настройках не разрешена передача адресованного CW-текста AI-провайдеру.</value></data>
+  <data name="AutomaticTXIsDisabledOnAgent"><value>Возможность автоматического TX выключена на Agent.</value></data>
+  <data name="TakeControlAndSelectSTARTAIROBOT"><value>Возьмите управление и нажмите «ЗАПУСТИТЬ AI-ROBOT».</value></data>
+  <data name="TakeControlAndSelectSTARTQSOROBOT"><value>Возьмите управление и нажмите «ЗАПУСТИТЬ QSO-ROBOT».</value></data>
+  <data name="SelectAStrategyAndCheckTheCQSchedule"><value>Выберите стратегию и проверьте расписание CQ.</value></data>
+  <data name="HighPrioritySTOP"><value>Высокоприоритетный STOP</value></data>
+  <data name="WaitForConfirmedRXAndListenForACQReply"><value>Дождаться подтверждения RX и слушать ответ на CQ.</value></data>
+  <data name="WaitForConfirmedRXAndReopenAudioReceive"><value>Дождаться подтверждения RX и снова открыть аудиоприём.</value></data>
+  <data name="WaitForTheNextFragment"><value>Ждать следующий фрагмент</value></data>
+  <data name="WaitForACQOrAnAddressedCall"><value>Ждать CQ или адресованный вызов.</value></data>
+  <data name="ClosingPrepared"><value>Завершение подготовлено</value></data>
+  <data name="CompletedQSOAddedToThePrivateADIFLog"><value>Завершённое QSO добавлено в приватный ADIF-журнал.</value></data>
+  <data name="TheTXWatchdogMarginMustBePositive"><value>Запас времени для контроля передачи должен быть положительным.</value></data>
+  <data name="TheRequestWillUseTheConfiguredAIProvider"><value>Запрос будет выполнен через настроенного AI-провайдера.</value></data>
+  <data name="TheControlHandoffRequestExpiredWithoutConfirmation"><value>Запрос передачи управления истёк без подтверждения.</value></data>
+  <data name="ControlRequestRejectedAnActiveLeaseCannotBeTakenOver"><value>Передача управления отклонена. Подтверждение текущего оператора обязательно.</value></data>
+  <data name="StartingReceive"><value>Запуск приёма</value></data>
+  <data name="StartingCWReceiveAndCheckingInterlocks"><value>Запуск CW-приёма и проверка срабатыванию блокировки</value></data>
+  <data name="StartAISession"><value>Запустить AI-сессию</value></data>
+  <data name="AIHistoryClearedTheReplyRemainsEditableAutomaticTXIsOff"><value>История AI очищена. Ответ останется редактируемым; автоматический TX выключен.</value></data>
+  <data name="TheCallCQButtonIsAvailableInSemiAutomaticMode"><value>Кнопка «Подготовить CQ» доступна в полуавтоматическом режиме.</value></data>
+  <data name="LocalPolicyWillCheckLengthAddressingAndTXLimits"><value>Локальная policy проверит длину, адресацию и ограничения TX.</value></data>
+  <data name="MonitoringIsOff"><value>мониторинг выключен</value></data>
+  <data name="PowerMustBeBetweenN0AndN255TheStationProfileIsApplied"><value>Мощность должна быть от 0 до 255; профиль станции применится автоматически.</value></data>
+  <data name="OBSERVINGHandoffRequestExpired"><value>НАБЛЮДЕНИЕ · запрос передачи истёк</value></data>
+  <data name="OBSERVINGControlHandoffRejected"><value>НАБЛЮДЕНИЕ · передача управления отклонена</value></data>
+  <data name="OBSERVINGControlIsAvailable"><value>НАБЛЮДЕНИЕ · управление свободно</value></data>
+  <data name="OBSERVINGControlLeaseLost"><value>НАБЛЮДЕНИЕ · управляющая аренда потеряна</value></data>
+  <data name="Unavailable"><value>Недоступен</value></data>
+  <data name="InvalidResponse"><value>Некорректный ответ</value></data>
+  <data name="NotConnected"><value>нет соединения</value></data>
+  <data name="ExchangeSentWaitingForTUN73OrSK"><value>Обмен отправлен. Ожидаю TU, 73 или SK.</value></data>
+  <data name="ExchangePrepared"><value>Обмен подготовлен</value></data>
+  <data name="AddressedReplyDetectedContinuingTheQSO"><value>Обнаружен адресованный ответ; продолжаю QSO</value></data>
+  <data name="RefreshingAgentStatus"><value>Обновление состояния станции</value></data>
+  <data name="WaitingForClosing"><value>Ожидание завершения</value></data>
+  <data name="WaitingForExchange"><value>Ожидание обмена</value></data>
+  <data name="WaitingForAPI"><value>ожидание API</value></data>
+  <data name="WaitingForTheNextReceivedFragment"><value>Ожидаю следующий принятый фрагмент.</value></data>
+  <data name="OperationCancelledWhileClosingTheApplication"><value>Операция отменена при закрытии приложения</value></data>
+  <data name="ReleasingControl"><value>Освобождение управления</value></data>
+  <data name="StoppingAndRestoringTheRadio"><value>Остановка и восстановление радио</value></data>
+  <data name="STOPPED"><value>ОСТАНОВЛЕНО</value></data>
+  <data name="AReplyCanBePreparedOnlyFromAReceivedMessage"><value>Ответ можно подготовить только по принятому сообщению.</value></data>
+  <data name="CQReplySentWaitingForAnExchangeAddressedToYourCallsign"><value>Ответ на CQ отправлен. Ожидаю обмен с вашим позывным.</value></data>
+  <data name="CQReplyPrepared"><value>Ответ на CQ подготовлен</value></data>
+  <data name="TheReplyIsPreparedInTheTransmitFieldReviewItBeforeSending"><value>Ответ подготовлен в поле передачи; проверьте его перед отправкой.</value></data>
+  <data name="ErrorOrTimeoutSTOPRestoreRequested"><value>Ошибка или превышение времени: запрошен STOP и восстановление</value></data>
+  <data name="PassiveReceive"><value>Пассивный приём</value></data>
+  <data name="TransmitApprovedCW"><value>Передать разрешённый CW</value></data>
+  <data name="ManualSendAction" xml:space="preserve"><value>для передачи нажмите "Отправить".</value></data>
+  <data name="TransmissionCancelledByTheOperator"><value>Передача отменена оператором</value></data>
+  <data name="TransmissionIsAllowedOnlyInsideTheSelectedBandSListedCWSegment"><value>Передача разрешена только внутри указанного CW-сегмента выбранного диапазона.</value></data>
+  <data name="ControlHandoffConfirmedByThePreviousOperator"><value>Передача управления подтверждена предыдущим оператором.</value></data>
+  <data name="TransmittingAIReply"><value>Передаю AI-ответ</value></data>
+  <data name="TransmittingCQ"><value>Передаю CQ</value></data>
+  <data name="Reconnecting"><value>Переподключение…</value></data>
+  <data name="PREPARING"><value>ПОДГОТОВКА</value></data>
+  <data name="PREPARINGAI"><value>ПОДГОТОВКА AI</value></data>
+  <data name="PREPARINGTXWaitingForHardwareConfirmation"><value>ПОДГОТОВКА TX · ожидаю аппаратное подтверждение</value></data>
+
+  <data name="GeneralCQCallPrepared"><value>CQ подготовлен. Текст можно изменить; для передачи нажмите «Отправить».</value></data>
+  <data name="ReplyToTheReceivedTextPrepared"><value>Подготовлен ответ на принятый текст.</value></data>
+  <data name="PreparedCWText"><value>Подготовленный CW-текст</value></data>
+  <data name="SemiAutomaticUpper"><value>ПОЛУАВТОМАТ</value></data>
+  <data name="SemiReplyPrepared" xml:space="preserve"><value>Ответ готов. Проверьте текст и нажмите "Отправить".</value></data>
+  <data name="SemiAutomaticModeRecognizedTheManuallySentCQAndIsWaitingFor"><value>Полуавтомат распознал отправленный вручную CQ и перешёл к ожиданию ответа.</value></data>
+  <data name="AcquiringControl"><value>Получение управления</value></data>
+  <data name="AfterTheCurrentStepCompletes"><value>После завершения текущего шага.</value></data>
+  <data name="AfterTXLogTheQSOAndRunSTOPRestore"><value>После завершения TX: записать QSO и выполнить STOP и восстановление.</value></data>
+  <data name="AfterTXReturnToRXAndWaitForAnAddressedReply"><value>После завершения TX: перейти в RX и ждать адресованный ответ.</value></data>
+  <data name="AfterTXReturnToRXAndReceiveTheCorrespondentSRST"><value>После завершения TX: перейти в RX и принять RST корреспондента.</value></data>
+  <data name="StartTheNextCQSeriesAfterTheInterval"><value>После интервала начать следующую серию CQ.</value></data>
+  <data name="AfterTheAPIReply"><value>после ответа API</value></data>
+  <data name="AfterSeparateConfirmationItCanRunABoundedAutomaticExchange"><value>После отдельного подтверждения может вести ограниченный автообмен.</value></data>
+  <data name="AutomaticSTOPRestoreCompletedAfterTheStartupError"><value>После ошибки запуска выполнен автоматический STOP и восстановление.</value></data>
+  <data name="AfterReceivingRSTPrepareAndTransmitTUN73SK"><value>После принятого RST: подготовить и передать TU 73 SK.</value></data>
+  <data name="AfterCheckingAddressingAndQSOContext"><value>После проверки адресации и контекста QSO.</value></data>
+  <data name="AfterChecksObserveTheQuietWindowBeforeTheFirstCQ"><value>После проверки: выдержать тихое окно перед первым CQ.</value></data>
+  <data name="AfterChecksContinuouslyListenForAnotherStationSCQ"><value>После проверки: постоянно слушать эфир и ждать чужой CQ.</value></data>
+  <data name="SelectTheCorrespondentOnAReplyOtherwiseReturnToLongReceive"><value>При ответе выбрать корреспондента; иначе вернуться к длительному RX.</value></data>
+  <data name="SelectTheCorrespondentOnAReplyOtherwiseTransmitTheNextCQ"><value>При ответе выбрать корреспондента; иначе передать следующий CQ.</value></data>
+  <data name="TransmitTheFirstCQIfTheFrequencyRemainsQuiet"><value>При тишине передать первый CQ.</value></data>
+  <data name="TheScenarioContinuesImmediatelyAfterAConfidentDecode"><value>При уверенном декодировании сценарий продолжится немедленно.</value></data>
+  <data name="SemiReplyPlan" xml:space="preserve"><value>Проверьте предложенный ответ, при необходимости исправьте и нажмите "Отправить".</value></data>
+  <data name="ReceiveStartedByTheOperator"><value>Приём запущен оператором.</value></data>
+  <data name="ReceiveStoppedTheOriginalRadioStateWasRestored"><value>Приём остановлен, исходное состояние радио восстановлено.</value></data>
+  <data name="ReceivingRSTAndCorrespondentDetails"><value>Принимаю RST и данные корреспондента</value></data>
+  <data name="CheckAddressingAndPrepareTheFirstReply"><value>Проверить адресацию и сформировать первый ответ.</value></data>
+  <data name="ReviewThePreparedText"><value>Проверить готовый текст</value></data>
+  <data name="CheckTheReplyAgainstLocalCWPolicyThenPermitTX"><value>Проверить ответ локальной правила CW; затем разрешить TX.</value></data>
+  <data name="CheckCWPolicy"><value>Проверить правила CW</value></data>
+  <data name="ReviewTheSuggestedReplyAndSelectSend"><value>Проверьте предложенный ответ и нажмите «Отправить».</value></data>
+  <data name="CheckThatTheCWFrequencyIsClearAndReviewTheSessionParameters"><value>Проверьте свободную CW-частоту и параметры сессии.</value></data>
+  <data name="CheckThatTheCWFrequencyIsClearReviewTheSettingsAndStart"><value>Проверьте свободную CW-частоту и параметры, затем запустите ограниченную сессию.</value></data>
+  <data name="CheckFrequencyWPMPOWERAndAIRobotParameters"><value>Проверьте частоту, WPM, POWER и параметры ИИ-робот.</value></data>
+  <data name="CheckTheAIProviderAndBoundedSessionParameters"><value>Проверьте AI-провайдера и параметры ограниченной сессии.</value></data>
+  <data name="ContinueAIScenario"><value>Продолжить AI-сценарий</value></data>
+  <data name="Radio"><value>Радио</value></data>
+  <data name="TheConversationContinuesWithTheCurrentSessionContext"><value>Разговор продолжится с сохранением контекста текущей сессии.</value></data>
+  <data name="PermissionToSendAddressedCWTextToTheProviderIsOff"><value>Разрешение на передачу адресованного CW-текста провайдеру выключено.</value></data>
+  <data name="AllowAddressedCWTextToBeSentToTheSelectedAIProvider"><value>Разрешите передачу адресованного CW-текста выбранному AI-провайдеру.</value></data>
+  <data name="RecognizeACallOrFragment"><value>Распознать вызов или фрагмент</value></data>
+  <data name="ManualCWTransmission"><value>Ручная передача CW</value></data>
+  <data name="SessionCompletedRadioRestored"><value>Сессия завершена; радио восстановлено.</value></data>
+  <data name="TheSessionIsNotActiveCheckStatusAndTimeline"><value>Сессия не активна; проверьте статус и хронологию.</value></data>
+  <data name="AIRobotSession"><value>Сессия ИИ-робот</value></data>
+  <data name="CQRobotSession"><value>Сессия робот CQ</value></data>
+  <data name="SpeedMustBeAnIntegerFromN6ToN48WPM"><value>Скорость должна быть целым числом от 6 до 48 WPM.</value></data>
+  <data name="NextStepsDependOnReceivedCWAndTheAIReply"><value>Следующие шаги будут зависеть от принятого CW и ответа AI.</value></data>
+  <data name="NextStepTransmitRSTAndOperatorDetails"><value>Следующий шаг: передать RST и данные оператора.</value></data>
+  <data name="ListenAnswerAnotherCQOrSendYourCQSeriesListenAgainQSO"><value>Слушать → ответить на чужой CQ либо дать свою серию CQ → снова слушать → QSO → STOP.</value></data>
+  <data name="ListenAndReply"><value>Слушать и отвечать</value></data>
+  <data name="ListenForTheFirstRecognizedCQOrACallAddressedToYou"><value>Слушать первый распознанный CQ или адресованный вам вызов.</value></data>
+  <data name="ListenIfTheFrequencyRemainsQuietProceedWithYourOwnCQ"><value>Слушать эфир; при тишине перейти к собственному CQ.</value></data>
+  <data name="ManualListeningHint" xml:space="preserve"><value>Идёт приём. Введите текст и нажмите "Отправить".</value></data>
+  <data name="SemiListeningHint" xml:space="preserve"><value>Идёт приём. Подготовленный ответ можно исправить перед отправкой.</value></data>
+  <data name="ListeningBeforeTheFirstCQ"><value>Слушаю частоту перед первым CQ</value></data>
+  <data name="ListeningAndPreparingEditableSuggestions"><value>Слушаю эфир и готовлю редактируемые подсказки.</value></data>
+  <data name="TakeControlOfAgentFirst"><value>Сначала возьмите управление станцией.</value></data>
+  <data name="SelectAIRobotModeFirst"><value>Сначала выберите режим ИИ-робот.</value></data>
+  <data name="SelectQSORobotModeFirst"><value>Сначала выберите режим робот CQ.</value></data>
+  <data name="ConfigureTheOperatorProfileFirst"><value>Сначала настройте профиль оператора.</value></data>
+  <data name="StopTheActiveOperationFirstItsOperatingModeIsFixedUntilCompletion"><value>Сначала остановите активную операцию; режим работы зафиксирован до её завершения.</value></data>
+  <data name="EnableAIRobotInAISettingsFirst"><value>Сначала разрешите ИИ-робот в настройках AI.</value></data>
+  <data name="SaveTheOperatorCallsignBeforeAIPreview"><value>Сохраните позывной оператора перед черновик ИИ.</value></data>
+  <data name="SaveTheOperatorCallsignBeforeEnablingSemiAutomaticMode"><value>Сохраните позывной оператора, прежде чем включать полуавтоматический режим.</value></data>
+  <data name="TheAICredentialReferenceDoesNotMatchTheSelectedProvider"><value>Ссылка на AI credential не соответствует выбранному провайдеру.</value></data>
+  <data name="PrepareAIReply"><value>Сформировать AI-ответ</value></data>
+  <data name="TheCurrentOperatorRejectedTheControlHandoff"><value>Текущий оператор отклонил передачу управления.</value></data>
+  <data name="OnlyAnApprovedReplyCanProceedToAutomaticTX"><value>Только разрешённый ответ сможет перейти к автоматическому TX.</value></data>
+  <data name="ControlReleasedDesktopContinuesObserving"><value>Управление освобождено. Это окно продолжает наблюдение.</value></data>
+  <data name="ControlTransferredToThisDesktop"><value>Управление передано этому окну.</value></data>
+  <data name="USBAudioInputLevelUpdated"><value>Уровень USB-аудиовхода обновлён.</value></data>
+  <data name="Level"><value>Уровень: —</value></data>
+  <data name="OnlyAnEditableSuggestionIsGeneratedTXIsNotInvoked"><value>Формируется только редактируемая подсказка; TX не вызывается.</value></data>
+  <data name="FragmentReceivedButAddressedTUN73OrSKHasNotBeenRecognized"><value>Фрагмент принят, но адресованные TU, 73 или SK пока не распознаны.</value></data>
+  <data name="FragmentReceivedButAnAddressedRSTExchangeHasNotBeenRecognizedYet"><value>Фрагмент принят, но адресованный обмен с RST пока не распознан.</value></data>
+  <data name="FragmentReceivedButAReplyContainingBothCallsignsHasNotBeenRecognized"><value>Фрагмент принят, но ответ с вашим позывным и позывным корреспондента пока не распознан.</value></data>
+  <data name="FragmentReceivedButAConfidentCQWithAValidCallsignHasNot"><value>Фрагмент принят, но уверенный CQ с валидным позывным пока не распознан.</value></data>
+  <data name="FrequencyMustBeAnIntegerFromN100000ToN500000000Hz"><value>Частота должна быть целым числом от 100000 до 500000000 Hz.</value></data>
+  <data name="FrequencyAndModeAppliedAudioDecoderRestarted"><value>Частота и режим применены; аудиодекодер перезапущен.</value></data>
+  <data name="QSORobotFrequencyMustBeSpecifiedInHz"><value>Частота робот CQ должна быть указана в Hz.</value></data>
+  <data name="ADIFUpdated"><value>ADIF обновлён</value></data>
+  <data name="AgentWillTransmitAndConfirmTheReturnToRX"><value>Agent выполнит TX и подтвердит возврат в RX.</value></data>
+  <data name="AgentDidNotConfirmFullRadioRestorationAfterTransmission"><value>Agent не подтвердил полное восстановление радио после передачи.</value></data>
+  <data name="AgentConnectsCATConfiguresCWRXAndOpensUSBAudio"><value>Agent подключает CAT, настраивает CW RX и открывает USB-аудио.</value></data>
+  <data name="AgentConfirmedSTOPRestore"><value>Станция подтвердила остановку и восстановление радио.</value></data>
+  <data name="AgentWillConfirmTheEndOfTransmissionAndReopenAudioReceive"><value>Agent подтвердит завершение передачи и откроет аудиоприём.</value></data>
+  <data name="AIREADY"><value>AI · ГОТОВ</value></data>
+  <data name="AICOMPLETED"><value>AI · ЗАВЕРШЕНО</value></data>
+  <data name="AICORRESPONDENT"><value>AI · КОРРЕСПОНДЕНТ</value></data>
+  <data name="AIPREPARINGREPLY"><value>AI · ФОРМИРУЕТ ОТВЕТ</value></data>
+  <data name="AIReceivesOnlyOperatorApprovedDataTheKeyRemainsInWindowsCredential"><value>AI получает только разрешённые оператором данные; ключ остаётся в диспетчере учётных данных Windows.</value></data>
+  <data name="AIIsPreparingAReply"><value>AI формирует ответ</value></data>
+  <data name="AIRobotReady"><value>ИИ-робот готов</value></data>
+  <data name="AudioIsNotConfigured"><value>audio не настроено</value></data>
+  <data name="AudioMonitorIsNotRunning"><value>Приём аудио не запущен.</value></data>
+  <data name="AutoTXIsOffRadioRestored"><value>Автоматическая передача выключен; радио восстановлено.</value></data>
+  <data name="AutoTXDisarmedDecodingAndTheOperatorLogContinueRepliesAreNot"><value>Автоматическая передача разоружён. Декодирование и операторский лог продолжаются; ответы не передаются.</value></data>
+  <data name="CATIsNotConfigured"><value>CAT не настроен</value></data>
+  <data name="CATConfirmedTXRXRadioRestored"><value>CAT подтвердил TX→RX; радио восстановлено</value></data>
+  <data name="CQIsNotPreparedCWReceiveMustStartSuccessfullyFirst"><value>CQ не подготовлен: сначала должен успешно запуститься CW-приём.</value></data>
+  <data name="CQSentManuallyListeningForAReplyContainingBothCallsigns"><value>CQ отправлен вручную. Слушаю ответ с вашим позывным и позывным корреспондента.</value></data>
+  <data name="CQSentListeningForAReplyAddressedToYourCallsign"><value>CQ отправлен. Слушаю ответ, адресованный вашему позывному.</value></data>
+  <data name="CQPrepared"><value>CQ подготовлен</value></data>
+  <data name="CQRobotStopped"><value>робот CQ остановлен</value></data>
+  <data name="CQRobotIsAllowedOnlyInsideTheListedCWSegment"><value>робот CQ разрешён только внутри справочного CW-сегмента.</value></data>
+  <data name="CWSENTReturnToRXNotConfirmed"><value>CW ПЕРЕДАН · возврат в RX не подтверждён</value></data>
+  <data name="CWSEQUENCECOMPLETEWaitingForRX"><value>CW ПОСЛЕДОВАТЕЛЬНОСТЬ ЗАВЕРШЕНА · ожидаю возврат RX</value></data>
+  <data name="RadioIsNotConnected"><value>IC-7100 не подключён.</value></data>
+  <data name="QSOCompleted"><value>QSO завершено</value></data>
+  <data name="QSOCompletedAndLoggedToADIF"><value>QSO завершено и записано в ADIF</value></data>
+  <data name="QSOCompletedResetTheScenarioAndWaitForTheNextCQ"><value>QSO завершено. После записи в журнал можно подготовить новый CQ. Незавершённый обмен эта кнопка не сбрасывает.</value></data>
+  <data name="QSOLoggedWaitingForTheNextCQFromAnotherStation"><value>QSO записано; снова ждём следующий чужой CQ.</value></data>
+  <data name="QSOLoggedListeningBeforeTheNextCQSeries"><value>QSO записано; снова слушаем эфир перед следующей серией CQ.</value></data>
+  <data name="QsoRobotReadyUpper"><value>QSO-ROBOT · ГОТОВ</value></data>
+  <data name="QSORobotCapabilityIsAvailableButTXIsNotArmed"><value>Робот QSO доступен. Передача ещё не разрешена.</value></data>
+  <data name="QSORobotCapabilityIsUnavailableRestartCWCopilotAgentExe"><value>Робот QSO недоступен. Перезапустите сервер станции (CWCopilot.Agent.exe).</value></data>
+  <data name="QSORobotTXIsDisabledOnAgent"><value>Сервер отключил передачу робота QSO.</value></data>
+  <data name="RXPASSIVERECEIVE"><value>RX · ПАССИВНЫЙ ПРИЁМ</value></data>
+  <data name="RXNOTTRANSMITTING"><value>RX · ПЕРЕДАЧИ НЕТ</value></data>
+  <data name="RXRECEIVE"><value>RX · ПРИЁМ</value></data>
+  <data name="RXTEXTNOTREADY"><value>RX · ТЕКСТ ЕЩЁ НЕ ГОТОВ</value></data>
+  <data name="RXSelectCorrespondentAIReplyLocalPolicyTXRXSTOP"><value>RX → выбор корреспондента → AI-ответ → локальная policy → TX → RX → STOP.</value></data>
+  <data name="SQLMustBeAnIntegerFromN0ToN255"><value>SQL должен быть целым числом от 0 до 255.</value></data>
+  <data name="STOPAcceptedByAgent"><value>STOP принят сервером.</value></data>
+  <data name="TXTRANSMITTING"><value>TX · ПЕРЕДАЧА</value></data>
+  <data name="TXONAIR"><value>TX · ПЕРЕДАЧА В ЭФИРЕ</value></data>
+  <data name="TXCOMPLETECATConfirmedReturnToRX"><value>TX ЗАВЕРШЁН · CAT подтвердил возврат в RX</value></data>
+  <data name="TXSTOPPEDRestoring"><value>TX ОСТАНОВЛЕН · восстанавливается радио</value></data>
+  <data name="TXSTOPPEDCATConfirmedReturnToRX"><value>TX ОСТАНОВЛЕН · CAT подтвердил возврат в RX</value></data>
+  <data name="TXREJECTEDTransmissionNotConfirmed"><value>TX ОТКЛОНЁН · передача не подтверждена</value></data>
+  <data name="TXINTERRUPTEDRadioRestorationNotConfirmed"><value>TX ПРЕРВАН · восстановление радио не подтверждено</value></data>
+  <data name="TXINTERRUPTEDRunningSTOPRestore"><value>TX ПРЕРВАН · выполняется STOP и восстановление</value></data>
+  <data name="TXWatchdogExceededTheEstimatedDeadlineAndRequestedSTOPRestore"><value>Передача превысила расчётное время. Программа запросила STOP и восстановление настроек радио.</value></data>
+  <data name="Loading"><value>Загрузка…</value></data>
+  <data name="LoadingTheActiveStation"><value>Активная станция загружается…</value></data>
+  <data name="LocalValuesAreNeverIncludedInThePublicRepository"><value>Локальные значения не попадают в публичный репозиторий.</value></data>
+  <data name="TheSelectedAPIConnectionHasNotBeenTestedYet"><value>Подключение к выбранному API ещё не проверялось.</value></data>
+  <data name="NoKeyIsRequired"><value>Ключ не требуется.</value></data>
+  <data name="TheOfflineTestHasNotBeenRunYet"><value>Офлайн-проверка ещё не запускалась.</value></data>
+  <data name="EvenMachineTimingWithoutPausesOrSpeedDrift"><value>Ровный машинный ритм без пауз и дрейфа темпа.</value></data>
+  <data name="USBAudioInputIsNotConfigured"><value>USB-аудиовход не настроен</value></data>
+  <data name="OptionalKeySaved"><value>Необязательный ключ сохранён.</value></data>
+  <data name="KeySavedInWindowsCredentialManager"><value>Ключ сохранён в диспетчере учётных данных Windows.</value></data>
+  <data name="YourAPIKeyIsRequired"><value>Укажите свой API-ключ.</value></data>
+  <data name="SavedUSBAudioInput"><value>Сохранённый USB-аудиовход</value></data>
+  <data name="SelectTheCOMPortAndUSBAudioInputNearAgent"><value>Выберите COM-порт и USB-аудиовход возле Agent.</value></data>
+  <data name="AISettingsSavedTheUserKeyIsStoredInWindowsCredentialManager"><value>Настройки AI сохранены; пользовательский ключ хранится в диспетчере учётных данных Windows.</value></data>
+  <data name="AIHistoryMustContainFromN1ToN20Turns"><value>Лимит истории AI должен быть от 1 до 20 реплик.</value></data>
+  <data name="OperationCancelled"><value>Операция отменена</value></data>
+  <data name="CWSpeedMustBeAnIntegerFromN6ToN48WPM"><value>Скорость CW должна быть целым числом от 6 до 48 WPM.</value></data>
+  <data name="CATSpeedMustBeFromN300ToN921600"><value>Скорость CAT должна быть от 300 до 921600.</value></data>
+  <data name="OfflineProviderReadyAutomaticExchangeStartsOnlyAfterAIRobotIsStarted"><value>Офлайн-провайдер готов. Автоматический обмен начнётся только после запуска ИИ-робот и подтверждения запуска.</value></data>
+  <data name="StationSummary"><value>Станция: {0} · {1}</value></data>
+  <data name="LoadingSettings"><value>Загрузка настроек</value></data>
+  <data name="CWCopilotOfflineTest"><value>Офлайн-проверка CWCopilot</value></data>
+  <data name="OllamaLocal"><value>Ollama (локально)</value></data>
+  <data name="LMStudioLocal"><value>LM Studio (локально)</value></data>
+  <data name="LlamaCppServerLocal"><value>llama.cpp server (локально)</value></data>
+  <data name="OtherOpenAICompatibleServer"><value>Другой OpenAI-compatible сервер</value></data>
+  <data name="ConnectionLocalSimulationMode"><value>Виртуальная станция — Simulator работает на этом компьютере</value></data>
+  <data name="ConnectionRemoteSimulationMode"><value>Удалённая виртуальная станция — Simulator работает по сети</value></data>
+  <data name="LegacySimulationConnectionRequiresReconfiguration"><value>Старое подключение к Simulator нужно заменить адресом обычного Virtual Agent. Выберите локальный или удалённый Agent, проверьте его адрес и сохраните настройки.</value></data>
+  <data name="AccessToken"><value>Токен доступа</value></data>
+  <data name="SimulatorRequiresVirtualStationTitle"><value>Требуется виртуальная станция</value></data>
+  <data name="SimulatorRequiresVirtualStationHeading"><value>Тестовому корреспонденту нужна виртуальная радиостанция</value></data>
+  <data name="SimulatorRequiresVirtualStationBody"><value>Текущий Agent управляет реальным радио. Выберите виртуальную станцию, чтобы открыть управление тестовым корреспондентом.</value></data>
+  <data name="ChooseVirtualStation"><value>Выбрать виртуальную станцию</value></data>
+  <data name="StartupSimulatorExecutableMissing"><value>В комплекте отсутствует исполняемый файл Simulator.</value></data>
+  <data name="StartupStartingLocalSimulator"><value>Запуск локального Simulator…</value></data>
+  <data name="SimulatorControlConnecting"><value>Подключение к управлению Simulator…</value></data>
+  <data name="DefaultVirtualStationName"><value>Виртуальная станция</value></data>
+  <data name="StationTransportRemote"><value>{0} · {1} · удалённо</value></data>
+  <data name="StationTransportLocal"><value>{0} · {1} · локально</value></data>
+  <data name="SavingProfile"><value>Сохранение профиля</value></data>
+  <data name="SavingCwStyle"><value>Сохранение стиля CW</value></data>
+  <data name="SavingAiSettings"><value>Сохранение настроек AI</value></data>
+  <data name="DeletingAiKey"><value>Удаление ключа AI</value></data>
+  <data name="RunningAiOfflineTest"><value>Офлайн-проверка AI</value></data>
+  <data name="TestingAiConnection"><value>Проверка подключения AI</value></data>
+  <data name="AiOfflineAuditSummary"><value>Проверка CW - {0}. Используется сеть - {1}. Передача выключена. Символов - {2}, длительность - {3:0.0} с, полей профиля - {4}.</value></data>
+  <data name="AiConnectionTestSummary"><value>{0}: подключение работает; {1:0.0} с, ответ получен ({2} симв.). TX не использовался.</value></data>
+  <data name="RadioComPortNotConfigured"><value>{0}: COM-порт не настроен</value></data>
+  <data name="NewStation"><value>Новая станция</value></data>
+  <data name="NewStationNumber"><value>Новая станция {0}</value></data>
+  <data name="StationNumber"><value>Станция {0}</value></data>
+  <data name="DigestIntervalLabel"><value>Интервал сводки</value></data>
+  <data name="MinimumIntervalLabel"><value>Минимальный интервал</value></data>
+  <data name="FrequencyUnknown"><value>частота неизвестна</value></data>
+  <data name="ControlHandoffAwaitingReply"><value>ЗАПРОС ПЕРЕДАЧИ · ожидается ответ {0}</value></data>
+  <data name="SimulationCorrespondentExplanation"><value>Это чужая станция. Переданный здесь CW принимает основное окно CWCopilot — ваша станция. Оба окна работают одновременно; реальное радио и PTT не используются.</value></data>
+  <data name="VirtualCorrespondent"><value>Виртуальный корреспондент</value></data>
+  <data name="CorrespondentStation"><value>Станция корреспондента</value></data>
+  <data name="CorrespondentReady"><value>Готова к передаче</value></data>
+  <data name="CorrespondentTransmitting"><value>Передаёт CW · {0:0}% · всего {1:0.0} с</value></data>
+  <data name="CorrespondentPaused"><value>Сценарий на паузе</value></data>
+  <data name="CorrespondentUnavailable"><value>Simulator недоступен</value></data>
+  <data name="ScenarioGeneratedCw"><value>CW, сформированный сценарием</value></data>
+  <data name="CorrespondentTransmissionText"><value>Текст передачи корреспондента</value></data>
+  <data name="TransmitVirtualCw"><value>Передать CW</value></data>
+  <data name="StartCorrespondentScenario"><value>Запустить сценарий корреспондента</value></data>
+  <data name="EventSimulationRxStarted"><value>Виртуальный CW-сигнал передаётся.</value></data>
+  <data name="EventSimulationRxCompleted"><value>Передача виртуального CW-сигнала завершена.</value></data>
+  <data name="EventSimulationRxCancelled"><value>Передача виртуального CW-сигнала отменена.</value></data>
+  <data name="EventSimulationRxDecoded"><value>Виртуальное CW-сообщение декодировано.</value></data>
+  <data name="SimulationCorrespondentWpm"><value>WPM корреспондента</value></data>
+  <data name="SimulationAutomaticReplies"><value>Автоматические ответы</value></data>
+  <data name="SimulationCorrespondentCallsignInvalid"><value>Синтетический позывной корреспондента должен содержать 3–16 латинских букв, цифр или '/'.</value></data>
+  <data name="SimulationCorrespondentWpmInvalid"><value>Скорость корреспондента должна быть от 5 до 60 WPM.</value></data>
+  <data name="QsoSuggestionCallCq"><value>CQ подготовлен. Текст можно изменить; для передачи нажмите «Отправить».</value></data>
+  <data name="QsoSuggestionAnswerCq"><value>Обнаружены CQ и позывной вызывающей станции. Ответ подготовлен.</value></data>
+  <data name="QsoSuggestionSendExchange"><value>В принятом тексте найден ваш позывной. RST и данные профиля подготовлены.</value></data>
+  <data name="QsoSuggestionCloseQso"><value>Завершение QSO подготовлено.</value></data>
+  <data name="CqRobotArmingCancelled"><value>Включение робот CQ отменено оператором.</value></data>
+  <data name="AiRobotArmingCancelled"><value>Включение ИИ-робот отменено оператором.</value></data>
+  <data name="QsoRobotCqPlan"><value>1. Слушать эфир; первый CQ возможен после {0} секунд тишины.&#xA;2. При чужом CQ сразу подготовить ответ и провести QSO.&#xA;3. При тишине передать до {1} CQ, ожидая ответ по {2} секунд.&#xA;4. Если ответа нет — снова слушать {3} секунд, затем начать новую серию CQ.&#xA;5. После каждого QSO вернуться к ожиданию; завершить автоматическую передачу только по STOP, срабатыванию блокировки или пределу сессии.</value></data>
+  <data name="QsoRobotReplyOnlyPlan"><value>1. Постоянно слушать и декодировать эфир; собственный CQ запрещён.&#xA;2. При чужом CQ автоматически провести стандартное QSO.&#xA;3. Записать QSO в ADIF и снова ждать следующий CQ.&#xA;4. Завершить автоматическую передачу только по STOP, срабатыванию блокировки или пределу сессии.</value></data>
+  <data name="RobotPassiveResult"><value>Результат: {0}. Автоматическая передача разоружён; CAT и USB-аудиоприём оставлены активными.</value></data>
+  <data name="RobotRestoredResult"><value>Итог - {0}. Работа остановлена, радио восстановлено. В журнале сохранены только сведения о сеансе.</value></data>
+  <data name="CqRobotDisarmedAudit"><value>Автоматическая передача отключена. Итог - {0}. Передач - {1}. Приём продолжается.</value></data>
+  <data name="AiRobotNotReady"><value>ИИ-робот не готов: {0}</value></data>
+  <data name="ListenOnlyFor"><value>Слушать только {0}.</value></data>
+  <data name="AiRobotOwnCqPlanLine"><value>2. При тишине дать до {0} CQ за серию и снова перейти в RX.</value></data>
+  <data name="AiRobotNoOwnCqPlanLine"><value>2. Собственный CQ не передавать; ждать чужой вызов.</value></data>
+  <data name="AiRobotPlan"><value>1. Слушать и декодировать CW.&#xA;{0}&#xA;3. Выбрать одного корреспондента на текущий разговор.&#xA;4. Формировать ответ через {1}; проверять локальные правила CW.&#xA;5. Передать не более {2} AI-ответов и после каждого снова перейти в RX.&#xA;6. При STOP, ошибке, лимите или тайм-ауте разоружить TX и восстановить радио.</value></data>
+  <data name="AiRobotResult"><value>Результат: {0}; передано ответов: {1}.</value></data>
+  <data name="UsbAudioSaved"><value>USB audio сохранено</value></data>
+  <data name="CwTextLength"><value>CW-текст должен содержать от 1 до {0} символов.</value></data>
+  <data name="CwMaximumDuration"><value>Расчётная длительность CW не должна превышать {0} секунд.</value></data>
+  <data name="CqRobotLimits"><value>Проверьте параметры. Скорость 6-48 WPM, мощность 0-255, вызовов CQ 1-3, тишина 0-3600 с, ответ 5-120 с, пауза 5-7200 с, сеанс 30-28800 с.</value></data>
+  <data name="AiRobotLimits"><value>Проверьте диапазон CW и настройки робота. Скорость 6–48 WPM, мощность 0–255, сеанс 30–28800 с, ответов 1–{0}, вызовов CQ 1–3, тишина 0–3600 с, ожидание ответа 5–120 с, пауза 5–7200 с. Для периодического CQ оставьте позывной корреспондента пустым.</value></data>
+  <data name="AiReplyLimitLabel"><value>Ответов (1–{0})</value></data>
+  <data name="RobotRemainingSeconds"><value> · осталось {0:0} с</value></data>
+  <data name="QsoRobotActiveState"><value>РОБОТ QSO РАБОТАЕТ · {0}{1}</value></data>
+  <data name="NextCqWithoutCountdown"><value>Следующий шаг: CQ {0}/{1}.</value></data>
+  <data name="ReplyOrNextCqWithoutCountdown"><value>При ответе — начать QSO; иначе CQ {0}/{1}.</value></data>
+  <data name="AiRobotTransmittingCq"><value>ИИ-робот передаёт CQ</value></data>
+  <data name="AiRobotTransmitting"><value>ИИ-робот передаёт</value></data>
+  <data name="AiTxInterruptedRestoreNotConfirmed"><value>AI TX ПРЕРВАН · восстановление радио не подтверждено</value></data>
+  <data name="AiTxCompleteRxConfirmed"><value>AI TX ЗАВЕРШЁН · CAT подтвердил возврат в RX</value></data>
+  <data name="AiCwSentRxNotConfirmed"><value>AI CW ПЕРЕДАН · возврат в RX не подтверждён</value></data>
+  <data name="AiRobotTxRxConfirmed"><value>ИИ-робот · TX→RX подтверждён</value></data>
+  <data name="AiRobotRestoreNotConfirmed"><value>ИИ-робот · восстановление радио не подтверждено</value></data>
+  <data name="RestoreClosingFailed"><value>При закрытии не удалось подтвердить восстановление радио. {0}</value></data>
+  <data name="ControlLost"><value>Управление потеряно: {0}</value></data>
+  <data name="HandoffResultFailed"><value>Не удалось получить результат передачи управления: {0}</value></data>
+  <data name="HandoffFailed"><value>Передача управления не завершена: {0}</value></data>
+  <data name="QsoAssistantRejectedFragment"><value>Фрагмент не принят QSO-помощником: {0}</value></data>
+  <data name="LocalPolicyNoTxText"><value>Ответ не прошёл проверку. {0}</value></data>
+  <data name="TxControlEstimate"><value>Контроль TX: расчётная длительность сигнала {0:F1} с; аварийный предел {1:F1} с</value></data>
+  <data name="TxControlElapsed"><value>Контроль TX: прошло {0:F1} с; аварийный STOP через {1:F1} с</value></data>
+  <data name="QsoRobotTxRxConfirmed"><value>QSO-робот · переход TX→RX подтверждён</value></data>
+  <data name="QsoRobotRestoreNotConfirmed"><value>QSO-робот · восстановление радио не подтверждено</value></data>
+  <data name="QsoLogCount"><value>{0} QSO · ADIF</value></data>
+  <data name="WorkedBeforeBadge"><value>УЖЕ РАБОТАЛИ</value></data>
+  <data name="WorkedBeforeReason"><value>{1}</value></data>
+  <data name="WorkedBeforeReasonAt"><value>{1} · {2:dd.MM HH:mm}</value></data>
+  <data name="WorkedBeforeReservedBadge"><value>ЗАНЯТО</value></data>
+  <data name="WorkedBeforeReservedReason"><value>{1} · другая автоматическая сессия</value></data>
+  <data name="WorkedBeforeOtherBandBadge"><value>ДРУГОЙ БЕНД</value></data>
+  <data name="WorkedBeforeOtherBandReason"><value>{1} → текущий {2}</value></data>
+  <data name="UnknownBand"><value>неизвестный диапазон</value></data>
+  <data name="SemiWorkedBeforeWarning"><value>С {0} уже работали на диапазоне {1}. Ответ подготовлен для проверки; отправка будет явным решением оператора.</value></data>
+  <data name="SemiWorkedBeforeTimeline"><value>Предупреждение: с {0} уже работали на {1}; в полуавтоматическом режиме оператор может отправить ответ.</value></data>
+  <data name="WorkedBeforeWindowLabel"><value>Окно повторных связей, часов</value></data>
+  <data name="WorkedBeforeWindowHint"><value>Автоматические режимы пропускают тот же нормализованный позывной на том же диапазоне в пределах этого окна. Ноль отключает историю журнала; защита текущей сессии остаётся.</value></data>
+  <data name="WorkedBeforeWindowInvalid"><value>Окно повторных связей должно быть от 0 до 8760 часов.</value></data>
+  <data name="RobotWorkedBeforeSkipped"><value>{0} на {1} пропущен: с этой станцией уже работали на данном диапазоне.</value></data>
+  <data name="RepeatedQsoPolicy"><value>Политика повторных QSO</value></data>
+  <data name="SavingOperatingPreferences"><value>Сохранение рабочих настроек</value></data>
+  <data name="StopAfterCurrentQso"><value>Остановить после текущего QSO</value></data>
+  <data name="StopAfterCurrentQsoRequested"><value>Запрошена остановка после текущего QSO</value></data>
+  <data name="StopAfterCurrentQsoCompleted"><value>Мягкая остановка завершена</value></data>
+  <data name="RobotWillStopAfterCurrentQso"><value>Робот завершит текущее QSO, вернётся в RX и остановится, не выбирая нового корреспондента.</value></data>
+  <data name="RobotRetryAndCooldown"><value>Повторы робота и пауза</value></data>
+  <data name="ExchangeTimeoutSeconds"><value>Ожидание обмена, секунд</value></data>
+  <data name="ClosingTimeoutSeconds"><value>Ожидание завершения, секунд</value></data>
+  <data name="MaximumPhaseRetries"><value>Повторов на фазу</value></data>
+  <data name="CooldownSeconds"><value>Защитная пауза, секунд</value></data>
+  <data name="RobotRetrySettingsHint"><value>Повреждённый или чужой декод не сбрасывает таймер фазы. После лимита повторов робот переходит в защитную RX-паузу и безопасно начинает прослушивание заново.</value></data>
+  <data name="RobotRetrySettingsInvalid"><value>Ожидание обмена и завершения: 5–300 секунд, повторы: 0–5, защитная пауза: 1–300 секунд.</value></data>
+  <data name="WaitingForCorrespondentExchange"><value>Жду обмен корреспондента</value></data>
+  <data name="WaitingForCorrespondentClosing"><value>Жду завершение от корреспондента</value></data>
+  <data name="RepeatingCurrentQsoPhase"><value>Повторяю текущую фазу QSO</value></data>
+  <data name="WaitingAfterQsoPhaseRetry"><value>Жду ответ после повтора фазы QSO</value></data>
+  <data name="RobotCooldown"><value>Защитная пауза RX</value></data>
+  <data name="WaitForExchangeOrRepeatCurrentPhase"><value>Ждать адресованный обмен; повторить фазу только после истечения её таймера.</value></data>
+  <data name="WaitForClosingOrRepeatCurrentPhase"><value>Ждать адресованное завершение; повторить фазу только после истечения её таймера.</value></data>
+  <data name="AfterRetryReturnToRXAndContinueTheSamePhase"><value>После повтора вернуться в RX и продолжить ту же фазу.</value></data>
+  <data name="WaitForValidAddressedResponseBeforeRetryLimit"><value>Ждать корректный адресованный ответ в пределах ограниченного числа повторов.</value></data>
+  <data name="AfterCooldownReturnToSafeListening"><value>После паузы вернуться к безопасному прослушиванию.</value></data>
+  <data name="RepeatCurrentQsoPhase"><value>Повторить текущую фазу QSO</value></data>
+  <data name="OnlyIfThePhaseTimerExpires"><value>Только если таймер текущей фазы истёк без корректного адресованного ответа.</value></data>
+  <data name="EnterSafeCooldown"><value>Перейти в защитную RX-паузу</value></data>
+  <data name="AfterTheConfiguredRetryLimit"><value>После исчерпания настроенного лимита повторов.</value></data>
+  <data name="IfExhausted"><value>При исчерпании</value></data>
+  <data name="TheSamePhaseDeadlineStartsAgain"><value>Снова запускается ограниченный таймер той же фазы.</value></data>
+  <data name="AutomaticRepliesArePausedToPreventAnImmediateRepeat"><value>Автоматические ответы приостановлены, чтобы исключить немедленный повтор.</value></data>
+  <data name="CooldownExchangeRetriesExhausted"><value>После всех повторов не получен адресованный обмен. Автоматическая передача приостановлена до возврата к прослушиванию.</value></data>
+  <data name="CooldownClosingRetriesExhausted"><value>После всех повторов не получено адресованное подтверждение завершения QSO. Автоматическая передача приостановлена до возврата к прослушиванию.</value></data>
+  <data name="CooldownQsoRetriesExhausted"><value>После всех повторов не получен корректный адресованный ответ. Автоматическая передача приостановлена до возврата к прослушиванию.</value></data>
+  <data name="CooldownDuplicatePrevented"><value>{0} на {1} пропущен для защиты от повторного QSO. Во время паузы робот остаётся в RX.</value></data>
+  <data name="CooldownAfterSuccessfulQso"><value>QSO завершено и записано в журнал. Короткая RX-пауза предотвращает немедленную повторную связь.</value></data>
+  <data name="ReturnToSafeListening"><value>Вернуться к безопасному прослушиванию</value></data>
+  <data name="NoAutomaticTXOccursDuringCooldown"><value>Во время защитной паузы автоматической передачи нет.</value></data>
+  <data name="TheScenarioRestartsFromListening"><value>Сценарий начинается заново с прослушивания.</value></data>
+  <data name="OnCompletion"><value>После завершения</value></data>
+  <data name="CompleteCurrentQso"><value>Завершить текущее QSO</value></data>
+  <data name="NoNewCorrespondentWillBeSelected"><value>Новый корреспондент выбран не будет.</value></data>
+  <data name="CurrentQso"><value>Текущее QSO</value></data>
+  <data name="AutomaticTXWillBeDisarmed"><value>Автоматическая передача будет снята с разрешения.</value></data>
+  <data name="AiRobotConfigurationRequired"><value>Нужно настроить AI</value></data>
+  <data name="OpenAiSettings"><value>Открыть настройки AI</value></data>
+  <data name="AiRobotModelMissing"><value>Выберите в настройках AI точный идентификатор модели.</value></data>
+  <data name="AiRobotCredentialMissing"><value>Сохраните в настройках AI API-ключ выбранного провайдера.</value></data>
+  <data name="AiRobotEndpointMissing"><value>Укажите в настройках AI адрес локального или совместимого провайдера.</value></data>
+  <data name="QsoCompletionBannerTitle"><value>QSO ЗАВЕРШЕНО</value></data>
+  <data name="QsoCompletionBannerTitleWithCallsign"><value>QSO С {0} ЗАВЕРШЕНО</value></data>
+  <data name="QsoCompletionLoggedDetail"><value>Радио вернулось в RX, связь записана в ADIF. Поле передачи очищено, чтобы исключить случайный повтор.</value></data>
+  <data name="QsoCompletionNotLoggedDetail"><value>Радио вернулось в RX. Запись в ADIF не удалась; поле передачи очищено, чтобы исключить случайный повтор.</value></data>
+  <data name="QsoCompletionLoggedRobotListening"><value>Радио вернулось в RX, связь записана в ADIF. Перед продолжением приёма действует короткое окно контроля завершения.</value></data>
+  <data name="RepeatedClosingDetected"><value>Корреспондент повторил 73/SK — вероятно, не принял предыдущее завершение. Подготовлен один повтор ответа; второй записи в ADIF не будет.</value></data>
+  <data name="RepeatedClosingSentStillListening"><value>Завершение повторено без новой записи в ADIF. Радио снова в RX.</value></data>
+  <data name="Repeated73WillReceiveOneClosingReply"><value>Повторной записи связи не будет. В течение контрольного окна на повторное адресованное 73/SK разрешён один ответ завершения.</value></data>
+  <data name="AiReplyNotSent"><value>AI · ОТВЕТ НЕ ПЕРЕДАН</value></data>
+  <data name="AiReplyRejectedByLocalPolicy"><value>Провайдер ответил, но локальная политика безопасности CW отклонила текст.</value></data>
+  <data name="AiPolicyEmptyReply"><value>AI-провайдер вернул пустой ответ. Передачи не было; прослушивание продолжается.</value></data>
+  <data name="AiPolicyBodyTooLong"><value>Ответ AI длиннее разрешённого текста CW. Передачи не было; прослушивание продолжается.</value></data>
+  <data name="AiPolicyUnsupportedCharacter"><value>В ответе AI есть символы, которые нельзя безопасно передать выбранным CW-кодированием. Передачи не было.</value></data>
+  <data name="AiPolicyUnexpectedCallsign"><value>В ответе AI обнаружен позывной вне ожидаемой служебной обёртки. Передача отменена, чтобы исключить неверную адресацию.</value></data>
+  <data name="AiPolicyMessageTooLong"><value>Полный адресованный ответ AI превышает ограничение сообщения. Передачи не было.</value></data>
+  <data name="AiPolicyMessageNotCwSafe"><value>Ответ AI не удалось преобразовать в безопасный план CW-передачи. Передачи не было.</value></data>
+  <data name="AiPolicyDurationTooLong"><value>Ответ AI потребовал бы держать TX дольше разрешённого. Передачи не было.</value></data>
+  <data name="AiPolicyNotAddressed"><value>Принятый фрагмент не удалось уверенно адресовать текущему AI-QSO. Прослушивание продолжается.</value></data>
+  <data name="AiPolicyGenericRejection"><value>Ответ AI не прошёл локальную политику CW. Передачи не было; код причины сохранён в диагностическом аудите.</value></data>
+  <data name="AiRobotControlRoleRequired"><value>У этого подключения нет разрешения на запуск робота. Проверьте права доступа на сервере станции.</value></data>
+  <data name="ProductStartupTitle" xml:space="preserve"><value>CWCopilot — запуск</value></data>
+  <data name="ProductTrainingRoom" xml:space="preserve"><value>Учебный эфир</value></data>
+  <data name="ProductTrainingHeading" xml:space="preserve"><value>Настоящее CW. Виртуальный эфир.</value></data>
+  <data name="ProductTrainingExplanation" xml:space="preserve"><value>Обычный трансивер, декодер и журнал работают с виртуальным аудио. Можно использовать свой позывной: он остаётся в приватных данных и передаётся участникам этого эфира.</value></data>
+  <data name="ProductCreateOrJoin" xml:space="preserve"><value>Создать эфир / подключиться</value></data>
+  <data name="ProductSecondStation" xml:space="preserve"><value>Открыть вторую станцию</value></data>
+  <data name="ProductSecondStationOpening" xml:space="preserve"><value>Вторая станция открывается. У неё отдельный позывной, настройки и учебный журнал.</value></data>
+  <data name="ProductConditions" xml:space="preserve"><value>Условия эфира</value></data>
+  <data name="ProductCleanSignal" xml:space="preserve"><value>Чистый сигнал</value></data>
+  <data name="ProductNoisySignal" xml:space="preserve"><value>Шумный эфир</value></data>
+  <data name="ProductFading" xml:space="preserve"><value>Замирания</value></data>
+  <data name="ProductApplyConditions" xml:space="preserve"><value>Применить условия</value></data>
+  <data name="ProductFaultTesting" xml:space="preserve"><value>Проверка отказов своей учебной станции</value></data>
+  <data name="ProductCatDisconnected" xml:space="preserve"><value>CAT отключён</value></data>
+  <data name="ProductAudioDisconnected" xml:space="preserve"><value>USB-аудио отключено</value></data>
+  <data name="ProductCatDelayed" xml:space="preserve"><value>Ответ CAT задержан на 3 секунды</value></data>
+  <data name="ProductCatStalledDuringTx" xml:space="preserve"><value>Статус CAT зависает во время TX</value></data>
+  <data name="ProductStuckTransmit" xml:space="preserve"><value>Радио остаётся в TX и игнорирует STOP</value></data>
+  <data name="ProductApplyDevices" xml:space="preserve"><value>Применить / восстановить устройства</value></data>
+  <data name="ProductStartReceive" xml:space="preserve"><value>Начать приём</value></data>
+  <data name="ProductReceiveHint" xml:space="preserve"><value>В основном окне нажмите «Взять управление», затем «Начать приём». Позывной меняется в настройках оператора.</value></data>
+  <data name="ProductTrainingStationNumber" xml:space="preserve"><value>Учебная станция {0}</value></data>
+  <data name="ProductConditionsApplied" xml:space="preserve"><value>Применено. После восстановления устройств заново запустите приём.</value></data>
+  <data name="ProductConditionsFailed" xml:space="preserve"><value>Не удалось применить изменения: проверьте соединение и права управления.</value></data>
+  <data name="ProductUnknownArgument" xml:space="preserve"><value>Неизвестный параметр запуска CWCopilot.</value></data>
+  <data name="ProductProfileMissing" xml:space="preserve"><value>Профиль запуска не найден.</value></data>
+  <data name="ProductProfileNotSelected" xml:space="preserve"><value>Профиль не выбран.</value></data>
+  <data name="ProductExecutableMissing" xml:space="preserve"><value>Соберите единый CWCopilot.exe.</value></data>
+  <data name="ProductProcessFailed" xml:space="preserve"><value>Не удалось запустить экземпляр CWCopilot.</value></data>
+  <data name="ProductServerExited" xml:space="preserve"><value>Сервер завершился при запуске. Проверьте диагностику выбранной станции.</value></data>
+  <data name="ProductServerTimeout" xml:space="preserve"><value>Сервер не ответил за отведённое время.</value></data>
+  <data name="ProductPortOccupied" xml:space="preserve"><value>Этот порт занят другой станцией. Измените порт в профиле запуска.</value></data>
+  <data name="ProductServerProfileRequired" xml:space="preserve"><value>Для сервера нужен сохранённый профиль.</value></data>
+  <data name="ProductClientCannotHost" xml:space="preserve"><value>Клиентский профиль не запускает сервер.</value></data>
+  <data name="ProductNetworkCodeRequired" xml:space="preserve"><value>Для сетевого сервера нужен код доступа из профиля запуска.</value></data>
+  <data name="ProductLaunchProfile" xml:space="preserve"><value>Профиль запуска</value></data>
+  <data name="ProductTrainingTitleSuffix" xml:space="preserve"><value> · УЧЕБНЫЙ ЭФИР</value></data>
+  <data name="ProductTrainingBadge" xml:space="preserve"><value>УЧЕБНЫЙ ЭФИР · без радиопередачи</value></data>
+  <data name="ProductMonitorTitleSuffix" xml:space="preserve"><value> · МОНИТОР</value></data>
+  <data name="ProductLocalRole" xml:space="preserve"><value>Локальная работа</value></data>
+  <data name="ProductServerRole" xml:space="preserve"><value>Сервер станции</value></data>
+  <data name="ProductClientRole" xml:space="preserve"><value>Удалённый клиент</value></data>
+  <data name="ProductTrainingMode" xml:space="preserve"><value>Учебный эфир — без аппаратуры</value></data>
+  <data name="ProductHostRoom" xml:space="preserve"><value>Создать эфир на этом компьютере</value></data>
+  <data name="ProductAllowNetwork" xml:space="preserve"><value>Также напрямую по LAN или VPN</value></data>
+  <data name="ProductMonitorMode" xml:space="preserve"><value>Открывать как монитор активности</value></data>
+  <data name="ProductAutostart" xml:space="preserve"><value>Запускать этот профиль при входе в Windows</value></data>
+  <data name="ProductProfilesTitle" xml:space="preserve"><value>CWCopilot · Запуск и подключения</value></data>
+  <data name="ProductProfilesHeading" xml:space="preserve"><value>Где и как работать</value></data>
+  <data name="ProductNewProfile" xml:space="preserve"><value>Новый профиль</value></data>
+  <data name="ProductCreateRoom" xml:space="preserve"><value>Создать учебный эфир</value></data>
+  <data name="ProductJoinRoom" xml:space="preserve"><value>Подключиться к эфиру</value></data>
+  <data name="ProductTrainingStation" xml:space="preserve"><value>Учебная станция</value></data>
+  <data name="ProductProfileName" xml:space="preserve"><value>Имя профиля запуска</value></data>
+  <data name="ProductApplicationRole" xml:space="preserve"><value>Роль приложения</value></data>
+  <data name="ProductServerPort" xml:space="preserve"><value>Порт сервера на станции</value></data>
+  <data name="ProductServerAddress" xml:space="preserve"><value>Адрес станции (удалённый клиент)</value></data>
+  <data name="ProductRoomAddress" xml:space="preserve"><value>Адрес учебного эфира (подключение своей учебной станции)</value></data>
+  <data name="ProductAccessCode" xml:space="preserve"><value>Код доступа · хранится в защищённом хранилище Windows</value></data>
+  <data name="ProductShowAccessCode" xml:space="preserve"><value>Показать код для подключения</value></data>
+  <data name="ProductSaveForCode" xml:space="preserve"><value>Сохраните профиль, чтобы создать код доступа.</value></data>
+  <data name="ProductConnectionCodeTitle" xml:space="preserve"><value>Код учебного эфира / станции</value></data>
+  <data name="ProductShowMonitorCode" xml:space="preserve"><value>Показать код только для наблюдения</value></data>
+  <data name="ProductSaveServerFirst" xml:space="preserve"><value>Сначала сохраните серверный профиль.</value></data>
+  <data name="ProductMonitorCodeTitle" xml:space="preserve"><value>Код монитора · без управления и STOP</value></data>
+  <data name="ProductProfileScope" xml:space="preserve"><value>Профиль запуска хранится на этом компьютере: роль, подключение и автозапуск. Сведения оператора, радио и журнал сохраняются на компьютере станции. Они доступны в рабочем окне. Учебные станции хранятся отдельно от аппаратных.</value></data>
+  <data name="ProductCancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="ProductSaveOpen" xml:space="preserve"><value>Сохранить и открыть</value></data>
+  <data name="ProductMyStation" xml:space="preserve"><value>Моя станция</value></data>
+  <data name="ProductSaveHint" xml:space="preserve"><value>Изменения применяются после сохранения. Действующий сервер продолжает работу до явного перезапуска.</value></data>
+  <data name="ProductPortRequired" xml:space="preserve"><value>Укажите порт сервера.</value></data>
+  <data name="ProductSeparateEnvironment" xml:space="preserve"><value>Создайте новый профиль для другой среды: аппаратные и учебные данные не смешиваются.</value></data>
+  <data name="ProductRoomCodeRequired" xml:space="preserve"><value>Введите код доступа к учебному эфиру.</value></data>
+  <data name="ProductCodeLength" xml:space="preserve"><value>Код доступа должен содержать не менее 32 символов.</value></data>
+  <data name="ProductImportStation" xml:space="preserve"><value>Импортировать прежнюю станцию</value></data>
+  <data name="ProductImportedStation" xml:space="preserve"><value>Перенесённая станция</value></data>
+  <data name="ProductImportComplete" xml:space="preserve"><value>Станция и журнал скопированы. Исходные файлы сохранены. Проверьте настройки и сохраните профиль запуска.</value></data>
+  <data name="AccessPassword" xml:space="preserve"><value>Пароль</value></data>
+  <data name="AccessTrusted" xml:space="preserve"><value>Без пароля — доверенная сеть / VPN</value></data>
+  <data name="AccessTokenAdvanced" xml:space="preserve"><value>Токен — расширенный вариант</value></data>
+  <data name="AccessMethod" xml:space="preserve"><value>Способ подключения</value></data>
+  <data name="AccessSecret" xml:space="preserve"><value>Пароль подключения (или токен в расширенном режиме)</value></data>
+  <data name="AccessMonitorPassword" xml:space="preserve"><value>Отдельный пароль для наблюдателей (необязательно)</value></data>
+  <data name="AccessNetworkInterface" xml:space="preserve"><value>Разрешить подключения через интерфейс</value></data>
+  <data name="AccessNetworkMonitor" xml:space="preserve"><value>Без пароля разрешено только наблюдение</value></data>
+  <data name="AccessAdvanced" xml:space="preserve"><value>Дополнительно</value></data>
+  <data name="AccessShowToken" xml:space="preserve"><value>Показать сохранённый токен</value></data>
+  <data name="AccessShowMonitorToken" xml:space="preserve"><value>Показать токен наблюдения</value></data>
+  <data name="AccessLocalAutomatic" xml:space="preserve"><value>На этом компьютере подключение выполняется автоматически. Пароль вводить не нужно.</value></data>
+  <data name="AccessTrustedHint" xml:space="preserve"><value>Пароль не запрашивается. На сервере выберите интерфейс VPN или доверенной сети. Права без пароля одинаковы для всех подключившихся.</value></data>
+  <data name="AccessPasswordHint" xml:space="preserve"><value>Пароль задаёт владелец сервера; при подключении введите тот же пароль. Пустое поле сохраняет прежний пароль. Для наблюдения используйте отдельный пароль наблюдателя.</value></data>
+  <data name="AccessPasswordRequired" xml:space="preserve"><value>Задайте пароль сервера или выберите подключение без пароля.</value></data>
+  <data name="AccessPasswordsDiffer" xml:space="preserve"><value>Пароли управления и наблюдения должны различаться.</value></data>
+  <data name="QsoReplyContinue" xml:space="preserve"><value>Ответить / продолжить QSO</value></data>
+  <data name="QsoModeSwitchPending" xml:space="preserve"><value>Переключаем режим: текущая передача завершится, следующая автоматически не начнётся.</value></data>
+  <data name="QsoCustomMessageSent" xml:space="preserve"><value>Ваш текст передан. Этап QSO сохранён: ожидаемый обмен ещё не выполнен.</value></data>
+  <data name="QsoTimelineListening" xml:space="preserve"><value>Ход QSO · слушаем эфир</value></data>
+  <data name="QsoTimelineWith" xml:space="preserve"><value>QSO с {0}</value></data>
+  <data name="QsoTimelineReceived" xml:space="preserve"><value>✓ Принято</value></data>
+  <data name="QsoTimelineSent" xml:space="preserve"><value>✓ Передано</value></data>
+  <data name="QsoTimelineTransmitting" xml:space="preserve"><value>Передаём сейчас</value></data>
+  <data name="QsoTimelineReview" xml:space="preserve"><value>Ваш ход · проверьте текст и нажмите «Отправить»</value></data>
+  <data name="QsoTimelineExpected" xml:space="preserve"><value>◷ Ожидаем · предполагаемый шаг</value></data>
+  <data name="QsoTimelineExpectedExchange" xml:space="preserve"><value>Ответ корреспондента и обмен рапортами RST … BK</value></data>
+  <data name="QsoTimelineExpectedClosing" xml:space="preserve"><value>Подтверждение корреспондента · TU 73 SK</value></data>
+  <data name="QsoTimelineFinish" xml:space="preserve"><value>◷ Завершение QSO</value></data>
+  <data name="QsoTimelineFinishDetail" xml:space="preserve"><value>Обмен прощаниями → подтверждённая передача → запись в журнал</value></data>
+  <data name="QsoTechnicalDetails" xml:space="preserve"><value>Технические подробности</value></data>
+<data name="QsoTimelineInterrupted" xml:space="preserve"><value>QSO не завершено</value></data>
+<data name="QsoTimelineResume" xml:space="preserve"><value>Обмен прерван. Продолжите с текущего этапа или сбросьте QSO.</value></data>
+<data name="QsoModeSwitchComplete" xml:space="preserve"><value>Режим изменён. Этап и история QSO сохранены; следующая передача зависит от выбранного режима.</value></data>
+  <data name="RobotTxSessionConfirmation" xml:space="preserve"><value>Автоматическая отправка после подтверждения запуска робота. STOP — остановить.</value></data>
+  <data name="QsoTimelineExpectedRx" xml:space="preserve"><value>Ожидаем RX · предполагаемый текст</value></data>
+  <data name="QsoTimelineExpectedTx" xml:space="preserve"><value>Планируем TX · предполагаемый текст</value></data>
+  <data name="NetworkAdvanced" xml:space="preserve"><value>Дополнительные настройки сети</value></data>
+  <data name="NetworkAny" xml:space="preserve"><value>Любые доступные подключения (включая VPN)</value></data>
+  <data name="NetworkUnavailable" xml:space="preserve"><value>сейчас недоступен</value></data>
+  <data name="RefreshNetwork" xml:space="preserve"><value>Обновить список подключений</value></data>
+  <data name="RoleServerHint" xml:space="preserve"><value>Трансивер подключён здесь. Сервер продолжит работать в трее после закрытия окна.</value></data>
+  <data name="RoleClientHint" xml:space="preserve"><value>Для прямого подключения вставьте адрес сервера. Для RustDesk укажите локальный адрес туннеля и выберите RustDesk ниже.</value></data>
+  <data name="RoleLocalHint" xml:space="preserve"><value>Трансивер подключён к этому компьютеру. Окно и его сервер запускаются и закрываются вместе.</value></data>
+  <data name="NetworkTrustedHint" xml:space="preserve"><value>Без пароля смогут подключаться все, кому доступен сервер по выбранным подключениям, включая Wi-Fi и Ethernet. Новые VPN-подключения доступны автоматически при выборе «Любые».</value></data>
+  <data name="ServerOpenOperator" xml:space="preserve">
+    <value>Открыть панель оператора</value>
+  </data>
+  <data name="ServerHide" xml:space="preserve"><value>Оставить сервер работать в трее</value></data>
+  <data name="ServerKeepsRunning" xml:space="preserve"><value>Закрытие этого окна не останавливает сервер. Завершить его можно через значок CWCopilot в трее.</value></data>
+  <data name="ServerConnectHelp" xml:space="preserve"><value>На другом компьютере выберите «Удалённый клиент» и вставьте один из адресов ниже. Для VPN используйте адрес его подключения. Список обновляется автоматически. Windows может запросить разрешение брандмауэра: входящий доступ нужен, чтобы другие компьютеры могли подключиться.</value></data>
+  <data name="ServerNetworkOff" xml:space="preserve"><value>Подключения по сети выключены. Панель оператора доступна на этом компьютере.</value></data>
+  <data name="ServerPasswordHelp" xml:space="preserve"><value>В клиенте выберите тот же способ доступа и введите заданный пароль. Если подключения нет, проверьте VPN и разрешение входящих подключений в брандмауэре Windows.</value></data>
+  <data name="ServerRunning" xml:space="preserve"><value>Сервер работает</value></data>
+  <data name="ServerCopyAddress" xml:space="preserve"><value>Копировать адрес для клиента</value></data>
+  <data name="ServerWaitingNetwork" xml:space="preserve"><value>Сетевое подключение пока не появилось. Подключите сеть или VPN — адрес появится здесь автоматически.</value></data>
+  <data name="ServerUnavailable" xml:space="preserve"><value>Сервер не отвечает · проверяем подключение…</value></data>
+  <data name="ServerOldVersionRestart" xml:space="preserve"><value>Работает сервер предыдущей версии. Один раз завершите его через значок в трее и повторите запуск. Сохранённые настройки останутся.</value></data>
+<data name="ClientCannotConnectHelp"><value>Нет связи с сервером. Проверьте, что он запущен, адрес и порт совпадают с экраном сервера, VPN подключён и брандмауэр разрешает подключение. Исправить адрес: «Профиль запуска».</value></data>
+<data name="ClientAccessHelp"><value>Сервер доступен, но не принял данные доступа. В «Профиль запуска» выберите тот же способ доступа, что на сервере, и проверьте пароль.</value></data>
+<data name="ServerOtherAddresses"><value>Другие адреса · IPv6 и виртуальные сети</value></data>
+<data name="SettingsSaveFailed"><value>Не удалось сохранить все настройки</value></data>
+<data name="OperatorCallsignRequired"><value>Укажите позывной в разделе «Оператор». Для первоначальной настройки только оборудования можно оставить весь раздел оператора пустым.</value></data>
+<data name="SettingsOperationTimedOut"><value>Сервер не ответил вовремя. Проверьте соединение и повторите операцию. Часть настроек могла сохраниться.</value></data>
+<data name="ClientOfflineHelp"><value>Нет соединения со станцией. Запустите сервер и, если используете VPN или туннель RustDesk, включите его. Затем нажмите «Подключиться». Программу закрывать не нужно.</value></data>
+<data name="ClientConnectingHelp"><value>Подключаемся к станции… Проверяем доступ и загружаем её настройки.</value></data>
+<data name="ClientConnectButton"><value>Подключиться</value></data>
+<data name="ClientEditConnection"><value>Изменить подключение</value></data>
+<data name="ClientTunnelAccessHelp"><value>Сервер ответил, но отказал в доступе. Проверьте способ подключения и пароль в профиле. Для RustDesk без пароля на компьютере с трансивером нужны обновлённый сервер, включённый сетевой доступ и режим «Без пароля — доверенная сеть / VPN».</value></data>
+<data name="ClientInvalidHttpHelp"><value>Получен некорректный ответ сервера. Если используете туннель RustDesk, включите совместимость с RustDesk в профиле запуска. Проверьте также, что порт туннеля ведёт к CWCopilot.</value></data>
+  <data name="StationConnected" xml:space="preserve">
+    <value>Подключено к станции</value>
+  </data>
+  <data name="StationDisconnected" xml:space="preserve">
+    <value>Нет соединения со станцией</value>
+  </data>
+  <data name="QsoTimelineIdleTitle" xml:space="preserve">
+    <value>Ход QSO · приём выключен</value>
+  </data>
+  <data name="QsoTimelineOfflineTitle" xml:space="preserve">
+    <value>Ход QSO · нет соединения</value>
+  </data>
+  <data name="QsoReceiveOffObserver" xml:space="preserve">
+    <value>Приём выключен. Нажмите «Начать приём» — брать управление не нужно.</value>
+  </data>
+  <data name="ReceiveStartedWithoutControl" xml:space="preserve"><value>Приём станции запущен без взятия управления передачей.</value></data>
+  <data name="StoppingUpper" xml:space="preserve"><value>ОСТАНАВЛИВАЮ…</value></data>
+  <data name="SafeRxNotConfirmed" xml:space="preserve"><value>STOP отправлен, но безопасный RX не подтверждён. Состояние трансивера неизвестно; новая передача заблокирована.</value></data>
+  <data name="QsoReceiveOffOperator" xml:space="preserve">
+    <value>Приём выключен. Нажмите «Начать приём», чтобы слушать эфир.</value>
+  </data>
+  <data name="QsoDisconnectedDetail" xml:space="preserve">
+    <value>Нет соединения со станцией. Показанные данные могут быть устаревшими.</value>
+  </data>
+  <data name="ServerConfigureHardware" xml:space="preserve">
+    <value>Настроить трансивер и аудио</value>
+  </data>
+  <data name="HardwareSelectionPending" xml:space="preserve">
+    <value>Выбранные ниже параметры ещё не сохранены. Нажмите «Сохранить», чтобы применить их к станции.</value>
+  </data>
+  <data name="HardwareSelectionSaved" xml:space="preserve">
+    <value>Параметры оборудования сохранены. Это не означает, что приём уже запущен.</value>
+  </data>
+  <data name="SavedAudioInputUnavailable" xml:space="preserve">
+    <value>Сохранённый аудиовход · сейчас недоступен</value>
+  </data>
+  <data name="ObserverReadOnlyDetail" xml:space="preserve">
+    <value>Режим наблюдения: управление станцией недоступно.</value>
+  </data>
+  <data name="DeviceNotConfigured" xml:space="preserve">
+    <value>не настроено</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>настроено · не подключено</value>
+  </data>
+  <data name="DeviceConnecting" xml:space="preserve">
+    <value>подключение…</value>
+  </data>
+  <data name="DeviceConnected" xml:space="preserve">
+    <value>подключено</value>
+  </data>
+  <data name="DeviceFaulted" xml:space="preserve">
+    <value>ошибка устройства</value>
+  </data>
+  <data name="MonitorProfileCommandDenied" xml:space="preserve">
+    <value>Этот профиль открыт только для наблюдения. Доступны команды health, status и watch.</value>
+  </data>
+  <data name="HardwareSelectionUnavailable" xml:space="preserve">
+    <value>Сохранённое оборудование сейчас недоступно. Проверьте подключение устройств к компьютеру станции.</value>
+  </data>
+  <data name="TargetFrequencyHz" xml:space="preserve">
+    <value>Частота для настройки, Гц</value>
+  </data>
+  <data name="ClientInitializationHelp" xml:space="preserve">
+    <value>Соединение со станцией установлено, но не удалось загрузить настройки клиента. После исправления локальных настроек нажмите «Подключиться».</value>
+  </data>
+  <data name="LocalProfileAlreadyOpen" xml:space="preserve">
+    <value>Локальный профиль уже открыт. Для совместной работы используйте сервер станции и отдельные клиенты.</value>
+  </data>
+  <data name="LiveAir" xml:space="preserve"><value>Эфир · в реальном времени</value></data>
+  <data name="AutoTone" xml:space="preserve"><value>Автовыбор</value></data>
+  <data name="RecentTraffic" xml:space="preserve"><value>Принятые и переданные сообщения</value></data>
+  <data name="OperationDetails" xml:space="preserve"><value>Параметры и сведения о сессии</value></data>
+  <data name="WorkspaceRadioFault" xml:space="preserve"><value>Радио требует внимания · TX заблокирован</value></data>
+  <data name="WorkspaceRadioFaultDetail" xml:space="preserve"><value>Состояние радио не подтверждено. Новая передача запрещена. Нажмите STOP для повторной остановки и проверки возврата в RX.</value></data>
+  <data name="WorkspaceOffline" xml:space="preserve"><value>Нет соединения со станцией</value></data>
+  <data name="WorkspaceTransmitting" xml:space="preserve"><value>TX · передача в эфир</value></data>
+  <data name="WorkspaceReceiving" xml:space="preserve"><value>RX · принимаем эфир</value></data>
+  <data name="WorkspaceReceiveOff" xml:space="preserve"><value>Подключено · приём выключен</value></data>
+  <data name="WorkspaceRadioTransmitting" xml:space="preserve"><value>Трансивер сообщает о передаче. STOP всегда доступен.</value></data>
+  <data name="WorkspaceOperatorListening" xml:space="preserve"><value>Приём активен. Вы управляете станцией.</value></data>
+  <data name="WorkspaceObserverListening" xml:space="preserve"><value>Приём активен. Вы наблюдаете эфир; управление не требуется.</value></data>
+  <data name="WorkspaceStartReceive" xml:space="preserve"><value>Нажмите «Начать приём». Брать управление для прослушивания не нужно.</value></data>
+  <data name="LiveReceiveOff" xml:space="preserve"><value>Включите приём, чтобы видеть живой CW</value></data>
+  <data name="LiveWaitingForCw" xml:space="preserve"><value>Слушаем · ожидаем CW…</value></data>
+  <data name="LiveSignalSummary" xml:space="preserve"><value>{0:0} Гц · {1:0} WPM · {2:0}% уверенности</value></data>
+  <data name="LiveSelectSignal" xml:space="preserve"><value>Нажмите на сигнал в водопаде</value></data>
+  <data name="LiveObservingSignals" xml:space="preserve"><value>Предварительный декод · наблюдение</value></data>
+  <data name="LiveSelectingSignal" xml:space="preserve"><value>Выбор сигнала приёма</value></data>
+  <data name="LogManagePage" xml:space="preserve"><value>Страница {0} из {1}</value></data>
+  <data name="LogManageSummary" xml:space="preserve"><value>Всего QSO: {0} · Найдено: {1} · Время в UTC</value></data>
+  <data name="LogManageSearchHint" xml:space="preserve"><value>Поиск: позывной, дата (ГГГГ-ММ-ДД), режим, частота или комментарий</value></data>
+  <data name="LogManageSearch" xml:space="preserve"><value>Найти</value></data>
+  <data name="LogManageRefresh" xml:space="preserve"><value>Обновить</value></data>
+  <data name="LogManageUtc" xml:space="preserve"><value>Дата и время · UTC</value></data>
+  <data name="LogManageCallsign" xml:space="preserve"><value>Позывной</value></data>
+  <data name="LogManageFrequency" xml:space="preserve"><value>МГц</value></data>
+  <data name="LogManageMode" xml:space="preserve"><value>Режим</value></data>
+  <data name="LogManageSent" xml:space="preserve"><value>RST передан</value></data>
+  <data name="LogManageReceived" xml:space="preserve"><value>RST принят</value></data>
+  <data name="LogManageStation" xml:space="preserve"><value>Оператор</value></data>
+  <data name="LogManageComment" xml:space="preserve"><value>Комментарий</value></data>
+  <data name="LogManageEditTitle" xml:space="preserve"><value>Исправить запись QSO</value></data>
+  <data name="LogManageUtcFormat" xml:space="preserve"><value>UTC · ГГГГ-ММ-ДД ЧЧ:ММ:СС</value></data>
+  <data name="LogManageEditHint" xml:space="preserve"><value>Перед сохранением исходная запись попадёт в резервную копию. Дополнительные поля ADIF сохраняются.</value></data>
+  <data name="LogManageSave" xml:space="preserve"><value>Сохранить изменения</value></data>
+  <data name="LogManageCancel" xml:space="preserve"><value>Отмена</value></data>
+  <data name="LogManagePrevious" xml:space="preserve"><value>← Назад</value></data>
+  <data name="LogManageNext" xml:space="preserve"><value>Далее →</value></data>
+  <data name="LogManageEdit" xml:space="preserve"><value>Исправить</value></data>
+  <data name="LogManageDelete" xml:space="preserve"><value>Удалить</value></data>
+  <data name="LogManageImport" xml:space="preserve"><value>Импорт ADIF</value></data>
+  <data name="LogManageExport" xml:space="preserve"><value>Экспорт найденного</value></data>
+  <data name="LogManageBackups" xml:space="preserve"><value>Резервные копии и восстановление</value></data>
+  <data name="LogManageBackupsHint" xml:space="preserve"><value>На станции хранятся последние 30 копий. Перед исправлением, удалением, импортом и восстановлением копия создаётся автоматически. Для отдельной копии на вашем компьютере используйте экспорт.</value></data>
+  <data name="LogManageRestore" xml:space="preserve"><value>Восстановить выбранную</value></data>
+  <data name="LogManageBackup" xml:space="preserve"><value>Создать копию</value></data>
+  <data name="LogManageInvalidDate" xml:space="preserve"><value>Введите дату и время UTC в формате ГГГГ-ММ-ДД ЧЧ:ММ:СС.</value></data>
+  <data name="LogManageInvalidFrequency" xml:space="preserve"><value>Введите положительную частоту в МГц, например 14.060.</value></data>
+  <data name="LogManageSaved" xml:space="preserve"><value>Изменения сохранены. Предыдущая версия доступна в резервных копиях.</value></data>
+  <data name="LogManageDeleted" xml:space="preserve"><value>Связь удалена. Её можно вернуть из последней резервной копии.</value></data>
+  <data name="LogManageTooLarge" xml:space="preserve"><value>Выберите ADIF-файл размером не более 20 МБ.</value></data>
+  <data name="LogManageImported" xml:space="preserve"><value>Добавлено: {0}. Уже имеющихся связей пропущено: {1}. Существующие записи сохранены.</value></data>
+  <data name="LogManageExported" xml:space="preserve"><value>Сохранено найденных QSO: {0}, со всех страниц.</value></data>
+  <data name="LogManageBackupSaved" xml:space="preserve"><value>Резервная копия журнала этой станции создана.</value></data>
+  <data name="LogManageRestored" xml:space="preserve"><value>Журнал восстановлен. Состояние до восстановления тоже сохранено в резервной копии.</value></data>
+  <data name="LogManageConflict" xml:space="preserve"><value>Другой клиент уже изменил или удалил эту запись. Отмените редактирование, обновите журнал и повторите действие.</value></data>
+  <data name="LogManageReadOnly" xml:space="preserve"><value>Это подключение разрешает только просмотр. Для изменения журнала подключитесь с правами оператора.</value></data>
+  <data name="LogManageInvalidData" xml:space="preserve"><value>Изменения не сохранены. Проверьте позывной (A–Z, 0–9, /), дату UTC, положительную частоту и целостность ADIF-файла. Исправленная связь не должна дублировать другую запись.</value></data>
+  <data name="LogManageOldServer" xml:space="preserve"><value>Эта версия станции ещё не поддерживает управление журналом. Обновите приложение на станции.</value></data>
+  <data name="LogManageConnectionError" xml:space="preserve"><value>Станция не подтвердила действие. Восстановите подключение и обновите журнал перед повтором.</value></data>
+  <data name="LogManageFileError" xml:space="preserve"><value>Не удалось прочитать или сохранить файл. Проверьте доступ к нему и свободное место.</value></data>
+  <data name="LogManageChangedWhileEditing" xml:space="preserve"><value>Журнал станции изменился. Ваш черновик сохранён; при записи программа проверит конфликт изменений.</value></data>
+  <data name="LogManageLiveDisconnected" xml:space="preserve"><value>Автообновление недоступно. Нажмите «Обновить», чтобы загрузить актуальный журнал.</value></data>
+  <data name="LogManageDiscardPrompt" xml:space="preserve"><value>Закрыть журнал без сохранения исправлений?</value></data>
+  <data name="LogManageDeletePrompt" xml:space="preserve"><value>Удалить QSO с {0} от {1:yyyy-MM-dd HH:mm:ss} UTC? Перед удалением будет создана резервная копия.</value></data>
+  <data name="LogManageImportPrompt" xml:space="preserve"><value>Добавить связи из файла в журнал текущей станции? Уже имеющиеся связи будут пропущены. Перед импортом будет создана резервная копия.</value></data>
+  <data name="LogManageRestorePrompt" xml:space="preserve"><value>Заменить текущий журнал копией от {0:yyyy-MM-dd HH:mm:ss} UTC? Текущий журнал предварительно будет сохранён в новую резервную копию.</value></data>
+  <data name="TrainingExercises" xml:space="preserve"><value>Упражнения приёма</value></data>
+  <data name="TrainingExercisesExplanation" xml:space="preserve"><value>Включите приём в рабочем окне. Упражнение создаёт настоящий CW-аудиосигнал на текущей частоте учебной станции. Повтор с тем же номером сохраняет условия и манеру передачи.</value></data>
+  <data name="TrainingTwoSignals" xml:space="preserve"><value>Два корреспондента · 520 и 940 Гц</value></data>
+  <data name="TrainingDriftingHand" xml:space="preserve"><value>Неровный ключ и уход тона</value></data>
+  <data name="TrainingImpulses" xml:space="preserve"><value>Импульсные помехи</value></data>
+  <data name="TrainingSeed" xml:space="preserve"><value>Вариант</value></data>
+  <data name="TrainingPlay" xml:space="preserve"><value>Начать упражнение</value></data>
+  <data name="TrainingStop" xml:space="preserve"><value>Остановить упражнение</value></data>
+  <data name="TrainingStopped" xml:space="preserve"><value>Упражнение остановлено.</value></data>
+  <data name="TrainingInvalidParameters" xml:space="preserve"><value>Укажите скорость 8–40 WPM и целое число для варианта упражнения.</value></data>
+  <data name="TrainingPlaying" xml:space="preserve"><value>Упражнение запущено · {0:F1} с. Проверочный текст: {1}</value></data>
+  <data name="AudioStopUnconfirmedHelp" xml:space="preserve"><value>Остановка аудио не подтверждена. Проверьте подключение USB-аудио и повторите STOP.</value></data>
+  <data name="FollowCurrentStep" xml:space="preserve"><value>К текущему шагу</value></data>
+  <data name="LiveUncertainReception" xml:space="preserve"><value>Неуверенный приём · автоответ не отправлен</value></data>
+  <data name="AudioListen" xml:space="preserve"><value>Включить звук</value></data>
+  <data name="AudioMute" xml:space="preserve"><value>Выключить звук</value></data>
+  <data name="AudioVolume" xml:space="preserve"><value>Громкость звука на этом компьютере</value></data>
+  <data name="AudioRecord" xml:space="preserve"><value>Записать эфир</value></data>
+  <data name="AudioStopRecording" xml:space="preserve"><value>Завершить запись</value></data>
+  <data name="AudioOpenRecording" xml:space="preserve"><value>Открыть запись</value></data>
+  <data name="AudioRecordingSaved" xml:space="preserve"><value>Запись сохранена. Её можно открыть и декодировать повторно.</value></data>
+  <data name="AudioWaitingForReceive" xml:space="preserve"><value>Приём выключен. Сначала включите приём станции.</value></data>
+  <data name="AudioSoundOff" xml:space="preserve"><value>Звук выключен · включается только в этом клиенте.</value></data>
+  <data name="AudioConnecting" xml:space="preserve"><value>Подключаю аудиопоток…</value></data>
+  <data name="AudioRecordingTime" xml:space="preserve"><value>● Запись · {0}</value></data>
+  <data name="AudioLiveBuffer" xml:space="preserve"><value>Живой звук · буфер {0:F0} мс</value></data>
+  <data name="AudioStreamEnded" xml:space="preserve"><value>Аудиопоток завершён. Для продолжения включите звук снова.</value></data>
+  <data name="AudioStreamFailed" xml:space="preserve"><value>Не удалось получить или воспроизвести звук. Проверьте подключение и устройство вывода; начатая запись закрыта.</value></data>
+  <data name="AudioReviewTitle" xml:space="preserve"><value>CWCopilot · Разбор записи</value></data>
+  <data name="AudioPlayRecording" xml:space="preserve"><value>▶ Слушать</value></data>
+  <data name="AudioPauseRecording" xml:space="preserve"><value>Пауза</value></data>
+  <data name="AudioDecodeRecording" xml:space="preserve"><value>Декодировать запись</value></data>
+  <data name="AudioDecodeTone" xml:space="preserve"><value>Тон, Гц</value></data>
+  <data name="AudioReviewPosition" xml:space="preserve"><value>Позиция · {0}</value></data>
+  <data name="AudioReviewFailed" xml:space="preserve"><value>Не удалось открыть или обработать WAV. Проверьте файл и устройство воспроизведения.</value></data>
+  <data name="AudioInvalidTone" xml:space="preserve"><value>Выберите тон от 300 до 1200 Гц.</value></data>
+  <data name="AudioDecodingRecording" xml:space="preserve"><value>Декодирую запись. Рабочая станция продолжает работать независимо.</value></data>
+  <data name="AudioDecodedCount" xml:space="preserve"><value>Найдено фрагментов: {0}. Двойной щелчок по строке — перейти к звуку.</value></data>
+  <data name="AudioReviewExplanation" xml:space="preserve"><value>Запись открыта. Выберите позицию для прослушивания или тон для повторного декодирования. Результаты не поступают роботу и не изменяют QSO.</value></data>
+  <data name="AudioNoFreshData" xml:space="preserve"><value>Нет свежего звука. Проверьте соединение и приём станции.</value></data>
+  <data name="AudioGaps" xml:space="preserve"><value>пропуски звука: {0}</value></data>
+  <data name="EditorKeyboardHelp" xml:space="preserve"><value>Ctrl+Enter сразу отправляет текст. F6 переводит курсор в редактор.</value></data>
+  <data name="StopKeyboardHelp" xml:space="preserve"><value>Остановить передачу и вернуть радио в RX. Во время передачи также доступна клавиша Esc.</value></data>
+  <data name="LiveDecoderBand" xml:space="preserve"><value>CW 300–1200 Гц · выберите сигнал</value></data>
+  <data name="TrainingReplayWave" xml:space="preserve"><value>Воспроизвести WAV в учебном эфире</value></data>
+  <data name="TrainingReplayStarted" xml:space="preserve"><value>Запись передаётся только в учебный эфир · {0:F1} с.</value></data>
+  <data name="TrainingReplayFailed" xml:space="preserve"><value>Не удалось воспроизвести запись. Выберите корректный WAV до 60 секунд и проверьте подключение к учебному эфиру.</value></data>
+  <data name="AudioServerUpdateNeeded" xml:space="preserve"><value>Сервер ещё не поддерживает передачу звука. Обновите CWCopilot на компьютере станции.</value></data>
+  <data name="SettingsRadioTab" xml:space="preserve"><value>Радио</value></data>
+  <data name="SettingsApplicationTab" xml:space="preserve"><value>Приложение</value></data>
+  <data name="SettingsOperatorScope" xml:space="preserve"><value>Ваш позывной и сведения оператора сохраняются в активном профиле на компьютере станции и доступны её клиентам. Они отделены от оборудования. При настройке только радио можно оставить все поля оператора пустыми.</value></data>
+  <data name="SettingsHardwareScope" xml:space="preserve"><value>Это порты и аудиовходы компьютера станции, в том числе при удалённом подключении. Настройки оборудования и лимиты TX сохраняются там и действуют для всех клиентов.</value></data>
+  <data name="SettingsCwScope" xml:space="preserve"><value>Обычно все станции на этом компьютере используют один стиль CW. Профиль, восстановленный из копии со своим стилем, хранит его отдельно. Параметры QSO и повторов сохраняются для выбранной станции.</value></data>
+  <data name="SettingsApplicationScope" xml:space="preserve"><value>Язык интерфейса и уведомления относятся к этому компьютеру. Профили запуска и адрес подключения доступны по кнопке подключения внизу.</value></data>
+  <data name="SettingsMonitorScope" xml:space="preserve"><value>Монитор активности: настройки станции доступны для просмотра. Личные настройки приложения можно менять.</value></data>
+  <data name="ServerSessionUnavailable" xml:space="preserve"><value>Состояние QSO со станции не обновляется. Передачи недоступны до восстановления связи.</value></data>
+  <data name="ServerSessionWaiting" xml:space="preserve"><value>Слушаем эфир. Выберите принятое сообщение, чтобы подготовить ответ.</value></data>
+  <data name="ServerSessionRestartPaused" xml:space="preserve"><value>Станция перезапущена. Ход QSO сохранён; автоматические передачи остановлены. Для продолжения нажмите запуск робота.</value></data>
+  <data name="ServerSessionFaulted" xml:space="preserve"><value>Сессия остановлена из-за ошибки. Проверьте состояние радио; повторный запуск требует вашего действия.</value></data>
+  <data name="ServerSessionPaused" xml:space="preserve"><value>Ход QSO сохранён. Можно отредактировать ответ и отправить вручную либо продолжить роботом.</value></data>
+  <data name="ServerSessionRunning" xml:space="preserve"><value>Робот работает на станции. Закрытие удалённого окна не прерывает сессию.</value></data>
+  <data name="ServerSessionPausedTitle" xml:space="preserve"><value>Робот на паузе</value></data>
+  <data name="ServerSessionUnconfirmed" xml:space="preserve"><value>Передача не подтверждена</value></data>
+  <data name="ServerSessionOtherOperator" xml:space="preserve"><value>Станцией управляет другой оператор. Нажмите "Запросить управление".</value></data>
+  <data name="ServerSessionDraftConflict" xml:space="preserve"><value>Станция подготовила новый ответ, пока вы редактировали текст. Ваш текст сохранён в поле; проверьте его перед отправкой.</value></data>
+  <data name="ServerSessionDraftUnsaved" xml:space="preserve"><value>Текст остаётся в этом окне, но ещё не сохранён на станции. Проверьте соединение.</value></data>
+  <data name="ServerSessionMessageExpired" xml:space="preserve"><value>Сообщение уже отсутствует в истории станции. Обновите состояние и выберите актуальное сообщение.</value></data>
+  <data name="ServerAiProvider" xml:space="preserve"><value>AI-провайдер станции</value></data>
+  <data name="ServerSessionStarting" xml:space="preserve"><value>Запускаю робота на станции</value></data>
+  <data name="ServerSessionCannotStart" xml:space="preserve"><value>Для запуска нужны управление станцией, доступ робота и актуальное состояние QSO.</value></data>
+  <data name="SettingsReviewHint" xml:space="preserve"><value>Выберите раздел. Изменения применяются кнопкой «Сохранить».</value></data>
+  <data name="AiSettingsServerScope" xml:space="preserve"><value>Настройки и ключ AI хранятся на сервере станции. Проверка API выполняется там же. Изменения применятся при следующем запуске робота.</value></data>
+  <data name="AiSettingsLocalScope" xml:space="preserve"><value>Настройки AI сохраняются на этом компьютере для совместимости с прежней версией станции.</value></data>
+  <data name="AiServerKeyCheck" xml:space="preserve"><value>Если на станции уже есть ключ этого провайдера, он будет использован. Нажмите «Проверить API».</value></data>
+  <data name="AiServerKeySaved" xml:space="preserve"><value>Ключ сохранён на станции; это окно его не получает.</value></data>
+  <data name="AiServerNotEnabled" xml:space="preserve"><value>В настройках ИИ на станции включите ИИ-робота и разрешите передачу принятого текста провайдеру.</value></data>
+  <data name="SettingsConnectionButton" xml:space="preserve"><value>Подключение…</value></data>
+  <data name="ServerSessionStationSettingsInvalid" xml:space="preserve"><value>Настройки станции повреждены или недоступны. Откройте «Станция» для восстановления профиля. Передачи заблокированы.</value></data>
+  <data name="ServerSessionRecoveryNotice" xml:space="preserve"><value>Состояние QSO недоступно. Можно сохранить его в диагностическом архиве и начать новую сессию. Журнал связей сохранится.</value></data>
+  <data name="ServerSessionRecovering" xml:space="preserve"><value>Восстановление сессии</value></data>
+  <data name="ServerSessionRecoveryConfirm" xml:space="preserve"><value>Текущая сессия будет сохранена в приватном диагностическом архиве станции. Будет создана новая сессия в ручном режиме, без передачи. Незавершённое QSO нужно будет начать заново. Журнал связей и настройки радио сохранятся. Продолжить?</value></data>
+  <data name="SettingsValidatingAll" xml:space="preserve"><value>Проверка всех настроек</value></data>
+  <data name="ServerSessionRecoverButton" xml:space="preserve"><value>Восстановить сессию</value></data>
+  <data name="SettingsSavedOperating" xml:space="preserve"><value>параметры QSO на этом компьютере</value></data>
+  <data name="SettingsSavedHardware" xml:space="preserve"><value>подключение трансивера</value></data>
+  <data name="WorkspaceRoleLocal" xml:space="preserve"><value>станция на этом компьютере</value></data>
+  <data name="SettingsAiScopeInvalid" xml:space="preserve"><value>Выберите допустимый тип доступа GigaChat.</value></data>
+  <data name="WorkspaceStationFallback" xml:space="preserve"><value>Моя станция</value></data>
+  <data name="SettingsSavedAi" xml:space="preserve"><value>настройки AI</value></data>
+  <data name="SettingsPartiallySaved" xml:space="preserve"><value>Сохранено: {0}. Возникла ошибка: {1}</value></data>
+  <data name="WorkspaceRoleRemote" xml:space="preserve"><value>удалённый клиент</value></data>
+  <data name="SettingsSavedOperator" xml:space="preserve"><value>оператор</value></data>
+  <data name="SettingsSavedCwStyle" xml:space="preserve"><value>скорость и ритм CW на этом компьютере</value></data>
+  <data name="SettingsSavedTxLimits" xml:space="preserve"><value>диапазоны и мощность передачи</value></data>
+  <data name="SettingsNothingChanged" xml:space="preserve"><value>Настройки уже сохранены — изменений нет.</value></data>
+  <data name="SettingsSavedAiCredential" xml:space="preserve"><value>ключ AI</value></data>
+  <data name="SettingsSavedSections" xml:space="preserve"><value>Сохранено: {0}.</value></data>
+  <data name="WorkspaceRoleMonitor" xml:space="preserve"><value>монитор активности</value></data>
+  <data name="SettingsAiInputInvalid" xml:space="preserve"><value>Проверьте длину полей AI и ключ: в ключе не должно быть переносов строк.</value></data>
+  <data name="SavedSessionDraftTitle" xml:space="preserve"><value>Есть несохранённый черновик</value></data>
+  <data name="SavedSessionDraftRestore" xml:space="preserve"><value>Вернуть в поле</value></data>
+  <data name="SavedSessionDraftDiscard" xml:space="preserve"><value>Удалить черновик</value></data>
+  <data name="AiSettingsMigrationFailed" xml:space="preserve"><value>Прежние настройки AI не удалось перенести. Заполните и сохраните их здесь; старый файл и ключи сохранены.</value></data>
+  <data name="UsbCwOutput" xml:space="preserve"><value>Выход USB-аудио X6100 для передачи CW</value></data>
+  <data name="UsbCwReceiveOnly" xml:space="preserve"><value>Только приём</value></data>
+  <data name="UsbCwUnavailable" xml:space="preserve"><value>Сохранённый выход сейчас недоступен</value></data>
+  <data name="UsbCwHint" xml:space="preserve"><value>Выберите USB-выход трансивера, как в WSJT-X. При передаче станция включает U-DIG. Частота в рабочем окне указывает на сигнал CW. После возврата на приём SPLIT остаётся выключенным.</value></data>
+  <data name="UsbCwLevel" xml:space="preserve"><value>Уровень тона</value></data>
+  <data name="UsbCwReady" xml:space="preserve"><value>X6100 · передача CW через USB-аудио</value></data>
+  <data name="UsbCwSetup" xml:space="preserve"><value>X6100 · приём доступен. Для передачи выберите USB-аудиовыход в настройках радио.</value></data>
+  <data name="ServerOpenBrowser" xml:space="preserve"><value>Открыть панель в браузере</value></data>
+  <data name="ServerCopyBrowserAddress" xml:space="preserve"><value>Копировать адрес панели в браузере</value></data>
+  <data name="ServerBrowserUnavailable" xml:space="preserve"><value>Не удалось открыть браузер. Скопируйте адрес панели и откройте его вручную.</value></data>
+  <data name="AutomationPolicyTitle" xml:space="preserve"><value>Расписание и правила робота</value></data>
+  <data name="AutomationUseSchedule" xml:space="preserve"><value>Разрешать автоматические передачи по расписанию</value></data>
+  <data name="AutomationTimeZone" xml:space="preserve"><value>Часовой пояс расписания</value></data>
+  <data name="AutomationFrom" xml:space="preserve"><value>С</value></data>
+  <data name="AutomationUntil" xml:space="preserve"><value>До</value></data>
+  <data name="AutomationRemoveWindow" xml:space="preserve"><value>Убрать интервал</value></data>
+  <data name="AutomationAddWindow" xml:space="preserve"><value>Добавить интервал</value></data>
+  <data name="AutomationWindowHint" xml:space="preserve"><value>Расписание действует в течение запущенного вами сеанса. Робот слушает эфир между интервалами. Если конец раньше начала, интервал заканчивается на следующий день. Одинаковое время означает полные сутки.</value></data>
+  <data name="AutomationPriority" xml:space="preserve"><value>Кому отвечать в первую очередь · позывные в порядке приоритета</value></data>
+  <data name="AutomationExcluded" xml:space="preserve"><value>Чьи вызовы пропускать · позывные через пробел или с новой строки</value></data>
+  <data name="AutomationAllBands" xml:space="preserve"><value>При проверке повторных QSO учитывать все диапазоны</value></data>
+  <data name="AutomationTransmitLimit" xml:space="preserve"><value>Максимум передач за один запуск робота</value></data>
+  <data name="AutomationLimitInvalid" xml:space="preserve"><value>Укажите число передач от 1 до {0}.</value></data>
+  <data name="AutomationTimeInvalid" xml:space="preserve"><value>Укажите часы и минуты в формате 09:30.</value></data>
+  <data name="AutomationReadOnly" xml:space="preserve"><value>Правила доступны для просмотра. Их можно изменить, когда робот остановлен и управление доступно оператору.</value></data>
+  <data name="AutomationChanged" xml:space="preserve"><value>Настройки станции изменились. Откройте правила заново, чтобы увидеть свежие значения.</value></data>
+  <data name="AutomationTakeControlSave" xml:space="preserve"><value>Взять управление и сохранить</value></data>
+  <data name="AutomationDecisions" xml:space="preserve"><value>Последние решения робота</value></data>
+  <data name="AutomationDecisionsEmpty" xml:space="preserve"><value>После запуска здесь появятся причины выбора и пропуска вызовов.</value></data>
+  <data name="AutomationWaiting" xml:space="preserve"><value>Ожидаю начала интервала</value></data>
+  <data name="AutomationWaitingDetail" xml:space="preserve"><value>Приём включён. До начала интервала робот слушает эфир.</value></data>
+  <data name="AutomationWindowOpens" xml:space="preserve"><value>Начало разрешённого интервала</value></data>
+  <data name="AutomationListenBeforeTx" xml:space="preserve"><value>Перед вызовом робот проверит, свободна ли частота.</value></data>
+  <data name="TrainingReadFailed" xml:space="preserve"><value>Не удалось загрузить состояние учебной станции. Проверьте соединение и нажмите «Обновить».</value></data>
+  <data name="BrowserAdditionalHost" xml:space="preserve"><value>Дополнительное имя панели для VPN / reverse proxy (необязательно, без порта)</value></data>
+  <data name="AiConversationStyleLabel" xml:space="preserve"><value>Как вести связь</value></data>
+  <data name="AiStyleFormal" xml:space="preserve"><value>Обычное QSO по шаблону · работает без интернета</value></data>
+  <data name="AiStyleChat" xml:space="preserve"><value>Свободная беседа</value></data>
+  <data name="AiStyleCustom" xml:space="preserve"><value>Беседа по моим указаниям</value></data>
+  <data name="AiInstructionsLabel" xml:space="preserve"><value>О чём и как говорить в эфире</value></data>
+  <data name="AiStyleInvalid" xml:space="preserve"><value>Опишите стиль беседы в пределах 1000 знаков либо выберите другой стиль.</value></data>
+  <data name="AiLimitsLabel" xml:space="preserve"><value>Расход запросов за сеанс</value></data>
+  <data name="AiLimitsHint" xml:space="preserve"><value>Повтор после сбоя тоже расходует запрос. Когда запросы закончатся, робот приостановит передачи и продолжит слушать эфир.</value></data>
+  <data name="AiRequestsLabel" xml:space="preserve"><value>Запросов за сеанс (1–100)</value></data>
+  <data name="AiTokensLabel" xml:space="preserve"><value>Токенов на ответ (64–2048)</value></data>
+  <data name="AiRetriesLabel" xml:space="preserve"><value>Повторов при сбое (0–2)</value></data>
+  <data name="AiLimitsInvalid" xml:space="preserve"><value>Укажите от 1 до 100 запросов, от 64 до 2048 токенов на ответ и от 0 до 2 повторов.</value></data>
+  <data name="AiEnableAtStation" xml:space="preserve"><value>Откройте настройки ИИ станции и разрешите запуск робота.</value></data>
+  <data name="AiRequestCount" xml:space="preserve"><value>Запросов ИИ за сеанс использовано {0}, осталось {1}.</value></data>
+  <data name="AiRequestLimitReached" xml:space="preserve"><value>Запросы ИИ на этот сеанс закончились. Передача приостановлена, станция продолжает приём.</value></data>
+  <data name="Close" xml:space="preserve"><value>Закрыть</value></data>
+  <data name="ServerAiSettingsUnavailable" xml:space="preserve"><value>Не удалось получить настройки ИИ станции. Проверьте соединение и откройте настройки ещё раз.</value></data>
+  <data name="JumpToAir" xml:space="preserve"><value>Эфир</value></data>
+  <data name="JumpToRadio" xml:space="preserve"><value>Радио</value></data>
+  <data name="JumpToDraft" xml:space="preserve"><value>Текст CW</value></data>
+  <data name="ServerTxNotConfirmed" xml:space="preserve"><value>Завершение этой передачи не подтверждено станцией.</value></data>
+  <data name="ProfileBackupCreate" xml:space="preserve"><value>Резервная копия профиля…</value></data>
+  <data name="ProfileBackupOpen" xml:space="preserve"><value>Открыть резервную копию…</value></data>
+  <data name="ProfileBackupSaveFirst" xml:space="preserve"><value>Сначала сохраните профиль. Копия содержит только сохранённые настройки выбранного профиля.</value></data>
+  <data name="ProfileBackupFilter" xml:space="preserve"><value>Копия профиля CWCopilot (*.cwprofile)|*.cwprofile</value></data>
+  <data name="ProfileBackupSaved" xml:space="preserve"><value>Копия сохранена. Открыть её на другом компьютере можно этой же кнопкой «Открыть резервную копию».</value></data>
+  <data name="ProfileBackupImportedClient" xml:space="preserve"><value>Создан новый клиентский профиль. Проверьте адрес и при необходимости введите пароль. Программа не подключалась к серверу; прежние профили сохранены.</value></data>
+  <data name="ProfileBackupImportedStation" xml:space="preserve"><value>Создан новый профиль. Перед работой заново выберите CAT и аудиоустройства. Сетевой доступ и автозапуск выключены. Ничего не запущено и не передано; прежние профили сохранены.</value></data>
+  <data name="ProfileBackupWorking" xml:space="preserve"><value>Подготавливаем копию профиля…</value></data>
+  <data name="ProfileBackupFailed" xml:space="preserve"><value>Не удалось выполнить перенос. Проверьте файл, свободное место и доступ к папке. Возможно, список профилей изменился в другом окне — откройте его заново. Прежние профили сохранены.</value></data>
+  <data name="ProfileBackupHardware" xml:space="preserve"><value>Работа с трансивером</value></data>
+  <data name="ProfileBackupSummary" xml:space="preserve"><value>Профиль: {0}&#10;Назначение: {1} · {2}&#10;Дата копии: {3:g}&#10;Вариантов станции: {4}&#10;Записей в журнале: {5}</value></data>
+  <data name="ProfileBackupClientScope" xml:space="preserve"><value>Включено: сохранённое подключение этого клиента (адрес, режим наблюдения, совместимость RustDesk), язык и стиль CW. Настройки и журнал удалённого сервера сюда не входят.</value></data>
+  <data name="ProfileBackupStationScope" xml:space="preserve"><value>Включено при наличии: варианты станции, данные оператора, настройки радио и декодера, параметры автоматизации и расписание, журналы ADIF, язык, стиль CW и настройки диапазонов.</value></data>
+  <data name="ProfileBackupExclusions" xml:space="preserve"><value>Не переносятся: пароли, ключи AI и уведомлений, внешние службы, привязки CAT/аудиоустройств, активная сессия и черновики, права управления, автозапуск, диагностические файлы и отдельные старые копии журнала.</value></data>
+  <data name="ProfileBackupImportSafety" xml:space="preserve"><value>Будет создан отдельный новый профиль. Существующие данные не заменяются. Идентификаторы станции будут новыми; сетевой доступ выключен. Программа не подключится и не начнёт передачу. Для начала работы потребуется проверить настройки и открыть профиль.</value></data>
+  <data name="ProfileBackupPrivate" xml:space="preserve"><value>Копия содержит личные данные оператора и журнал связей, если они сохранены. Выберите свою папку и передавайте файл только тем, кому доверяете. Несохранённые изменения в текущем окне не входят в копию.</value></data>
+  <data name="ProfileBackupImportNew" xml:space="preserve"><value>Создать новый профиль</value></data>
+  <data name="ProfileBackupChooseFile" xml:space="preserve"><value>Выбрать файл…</value></data>
+  <data name="UpdateVersionsTitle" xml:space="preserve"><value>Версии и обновление</value></data>
+  <data name="UpdateThisComputerHelp" xml:space="preserve"><value>Обновляется программа на этом компьютере. На компьютере станции откройте это же окно. Пакет можно передать через RustDesk: он содержит только изменившиеся части EXE.</value></data>
+  <data name="UpdateOpenPackage" xml:space="preserve"><value>Открыть пакет обновления…</value></data>
+  <data name="UpdateInstallRestart" xml:space="preserve"><value>Установить и перезапустить</value></data>
+  <data name="UpdateRestorePrevious" xml:space="preserve"><value>Вернуться к предыдущей сборке</value></data>
+  <data name="UpdateCloseInstancesHelp" xml:space="preserve"><value>Профили и журнал сохраняются. Перед установкой завершите передачу и закройте другие окна CWCopilot этой установки. Серверы закроются только после подтверждённого возврата в приём. При блокировке обновление не заменит EXE.</value></data>
+  <data name="UpdateThisComputer" xml:space="preserve"><value>Этот компьютер</value></data>
+  <data name="UpdateLegacyBuildId" xml:space="preserve"><value>старый сервер: идентификатор сборки отсутствует</value></data>
+  <data name="UpdateStationUnavailable" xml:space="preserve"><value>Станция недоступна</value></data>
+  <data name="UpdateSignatureHelp" xml:space="preserve"><value>Подпись и идентификаторы сборок проверяются до установки.</value></data>
+  <data name="UpdatePublishedExeRequired" xml:space="preserve"><value>Для установки обновлений запустите единую опубликованную CWCopilot.exe.</value></data>
+  <data name="UpdateInstalledResult" xml:space="preserve"><value>Обновление установлено. Профили и журнал сохранены.</value></data>
+  <data name="UpdateRolledBackResult" xml:space="preserve"><value>Предыдущая сборка восстановлена. Профили и журнал сохранены.</value></data>
+  <data name="UpdateNotInstalledResult" xml:space="preserve"><value>Обновление не установлено. Закройте другие окна, проверьте состояние TX и повторите. Текущая программа сохранена.</value></data>
+  <data name="UpdateReadingPackage" xml:space="preserve"><value>Проверяем подпись и данные пакета…</value></data>
+  <data name="UpdateAlreadyInstalled" xml:space="preserve"><value>Эта сборка уже установлена. Повторная установка не требуется.</value></data>
+  <data name="UpdateSignatureMatches" xml:space="preserve"><value>Подпись подтверждена. Пакет подходит этой сборке.</value></data>
+  <data name="UpdateWrongPackage" xml:space="preserve"><value>Пакет для другой сборки. Даже одинаковые номера версий могут иметь разные идентификаторы.</value></data>
+  <data name="UpdatePreparingRestart" xml:space="preserve"><value>Проверяем состояние станции и готовим перезапуск…</value></data>
+  <data name="UpdateConfirmReceiveFirst" xml:space="preserve"><value>Сначала завершите TX и подтвердите возврат станции в приём.</value></data>
+  <data name="UpdateVerificationFailed" xml:space="preserve"><value>Пакет не прошёл проверку. Нужен подписанный выпуск для этой сборки программы.</value></data>
+  <data name="UpdateStationStateUnavailable" xml:space="preserve"><value>Не удалось подтвердить состояние станции. Проверьте соединение и повторите.</value></data>
+  <data name="UpdateInstallFailure" xml:space="preserve"><value>Обновление не выполнено. Проверьте пакет, закройте другие окна программы и убедитесь, что папка доступна для записи.</value></data>
+  <data name="UpdateWindowTitle" xml:space="preserve"><value>Обновление CWCopilot</value></data>
+  <data name="UpdateWaitForWindow" xml:space="preserve"><value>Ждём закрытия рабочего окна…</value></data>
+  <data name="UpdateVerifyInstalled" xml:space="preserve"><value>Проверяем подпись и установленную сборку…</value></data>
+  <data name="UpdateFileInUse" xml:space="preserve"><value>Файл программы ещё используется</value></data>
+  <data name="UpdateInstalling" xml:space="preserve"><value>Устанавливаем проверенную сборку…</value></data>
+  <data name="UpdateRestarting" xml:space="preserve"><value>Готово. Запускаем CWCopilot…</value></data>
+  <data name="UpdateNotCompleted" xml:space="preserve"><value>Обновление не выполнено</value></data>
+  <data name="UpdateWaitForInstances" xml:space="preserve"><value>Завершите передачу и закройте другие окна этой установки. Сервер с активным TX или неподтверждённым RX продолжает работать. Максимальное ожидание — 90 секунд.</value></data>
+  <data name="UpdateKeepComputerOn" xml:space="preserve"><value>Профили и журнал остаются на месте. Не выключайте компьютер до завершения.</value></data>
+  <data name="UpdateWaitTimedOut" xml:space="preserve"><value>За 90 секунд программа не освободилась. Текущий EXE не заменён. Закройте другие окна, проверьте TX и повторите обновление.</value></data>
+  <data name="UpdateDirectoryDenied" xml:space="preserve"><value>Windows не разрешила запись в папку программы. Текущая сборка сохранена. Проверьте права на эту папку.</value></data>
+  <data name="UpdateDataInvalid" xml:space="preserve"><value>Подпись, пакет или исходная сборка не прошли проверку. Текущая программа сохранена; нужен подходящий подписанный пакет.</value></data>
+  <data name="UpdateFileReplaceFailed" xml:space="preserve"><value>Не удалось заменить файл программы. Проверьте свободное место и доступ к папке. Текущая или предыдущая проверенная сборка доступна в этой установке.</value></data>
+  <data name="UpdateExecutableUnknown" xml:space="preserve"><value>Не определена установленная программа.</value></data>
+  <data name="UpdateSingleExeOnly" xml:space="preserve"><value>Обновление доступно в единой опубликованной сборке CWCopilot.exe.</value></data>
+  <data name="UpdatePreviousUnavailable" xml:space="preserve"><value>Предыдущая проверенная сборка отсутствует.</value></data>
+  <data name="UpdateBaseMismatch" xml:space="preserve"><value>Пакет предназначен для другой сборки программы.</value></data>
+  <data name="UpdateHelperStartFailed" xml:space="preserve"><value>Не удалось запустить встроенное обновление.</value></data>
+  <data name="UpdateRequestEmpty" xml:space="preserve"><value>Пустой запрос обновления.</value></data>
+  <data name="UpdateRequestInvalid" xml:space="preserve"><value>Недопустимый запрос обновления.</value></data>
+  <data name="SessionDraftCloseUnconfirmed" xml:space="preserve"><value>Не удалось подтвердить сохранение черновика на станции при закрытии.</value></data>
+  <data name="OperatorBrowserButton" xml:space="preserve"><value>Браузер</value></data>
+  <data name="CwReplyAudioOff"><value>Звук для приёма ответа выключен. Проверьте аудиовход станции.</value></data>
+  <data name="CwReceivePreparationFailed"><value>Приём не запустился. Текст не передан. Проверьте подключение трансивера и аудиовход станции.</value></data>
+  <data name="CwTextNotSent"><value>Текст не передан.</value></data>
+  <data name="AutomaticReceive"><value>Включать приём и восстанавливать его после сбоев</value></data>
+  <data name="DraftTools" xml:space="preserve"><value>Длинный текст и шаблоны (F4)</value></data>
+  <data name="DraftHelp" xml:space="preserve"><value>Введите текст и разделите его. Выберите часть и перенесите в поле передачи. Каждая часть отправляется отдельно по Ctrl+Enter.</value></data>
+  <data name="DraftSplit" xml:space="preserve"><value>Разделить</value></data>
+  <data name="DraftLatin" xml:space="preserve"><value>В латиницу</value></data>
+  <data name="DraftUse" xml:space="preserve"><value>В поле передачи</value></data>
+  <data name="DraftRepeat" xml:space="preserve"><value>Повтор (F7)</value></data>
+  <data name="DraftInvalid" xml:space="preserve"><value>Проверьте символы и длину отдельных слов. Попробуйте увеличить скорость или сократить слово.</value></data>
+  <data name="DraftReplace" xml:space="preserve"><value>Заменить текущий текст в поле передачи?</value></data>
+  <data name="DraftNoRepeat" xml:space="preserve"><value>Ещё нет подтверждённой ручной передачи.</value></data>
+  <data name="ServerAlerts" xml:space="preserve"><value>Оповещать о сбоях, STOP и QSO с сервера без открытого окна</value></data>
+  <data name="AlertLogged" xml:space="preserve"><value>QSO записано в журнал</value></data>
+  <data name="AlertStop" xml:space="preserve"><value>Запрошен STOP</value></data>
+  <data name="AlertCat" xml:space="preserve"><value>Нет связи с трансивером</value></data>
+  <data name="AlertAudio" xml:space="preserve"><value>Нет входного аудиопотока</value></data>
+  <data name="AlertWarning" xml:space="preserve"><value>Предупреждение станции</value></data>
+  <data name="WindowsStartupUnavailable" xml:space="preserve"><value>Windows не разрешает доступ к автозагрузке. Параметр автозагрузки останется без изменений.</value></data>
+  <data name="SecretStoreUnavailable" xml:space="preserve"><value>Диспетчер учётных данных Windows недоступен. Проверьте доступ перед использованием ключа.</value></data>
+  <data name="ProductFirstProfile" xml:space="preserve"><value>Первый профиль уже открыт. Заполните форму справа и нажмите "Сохранить и открыть".</value></data>
+  <data name="ProductTunnelOnly" xml:space="preserve"><value>Этот компьютер и TCP-туннель RustDesk</value></data>
+  <data name="TunnelServerHint" xml:space="preserve"><value>Для RustDesk направьте туннель на 127.0.0.1, удалённый порт {0}. Прямой доступ по LAN и VPN выключен.</value></data>
+  <data name="TunnelClientHint" xml:space="preserve"><value>В адресе станции укажите http://127.0.0.1 и через двоеточие локальный порт из RustDesk. Например, http://127.0.0.1:17310.</value></data>
+  <data name="TunnelTrustedHint" xml:space="preserve"><value>Без пароля доступ получит любой, кто может подключиться на этом компьютере или через туннель.</value></data>
+  <data name="StationTuning" xml:space="preserve"><value>Учебный эфир</value></data>
+  <data name="CatReadback" xml:space="preserve"><value>Подтверждено по CAT</value></data>
+  <data name="ReceiveTargetBand" xml:space="preserve"><value>Диапазон для настройки</value></data>
+  <data name="OutsideBand" xml:space="preserve"><value>Вне списка диапазонов</value></data>
+  <data name="TuningPending" xml:space="preserve"><value>Изменения ещё не применены. Текущая частота станции указана выше.</value></data>
+  <data name="FollowStation" xml:space="preserve"><value>Вернуть значения станции</value></data>
+  <data name="ToneTraceHelp" xml:space="preserve"><value>Уровень выбранного CW-тона за последние 4 секунды. В паузах виден фон.</value></data>
+  <data name="ReceiveBlockedTitle" xml:space="preserve"><value>Приём выключен · управление занято</value></data>
+  <data name="RequestControl" xml:space="preserve"><value>Запросить управление</value></data>
+  <data name="HandoffWaiting" xml:space="preserve"><value>Ждём ответа</value></data>
+  <data name="HandoffWaitingForOwner" xml:space="preserve"><value>Ожидается подтверждение в другом окне ({0}).</value></data>
+  <data name="ReceiveOwned" xml:space="preserve"><value>Управление у другого окна ({0}). Запросите управление здесь или нажмите "Освободить" в том окне.</value></data>
+  <data name="ReceiveOwnedReadOnly" xml:space="preserve"><value>Управление у другого окна ({0}). Приём настраивает оператор.</value></data>
+  <data name="ReceiveAutomationBusy" xml:space="preserve"><value>Станцией управляет робот. Для ручной настройки нажмите "Взять управление".</value></data>
+  <data name="ReceiveControlChanged" xml:space="preserve"><value>Во время запуска приёма управление было занято. Сейчас можно повторить попытку.</value></data>
+  <data name="ReceiveNotConfirmed" xml:space="preserve"><value>Станция не подтвердила приём на заданной частоте в выбранном режиме. Проверьте показания радио.</value></data>
+  <data name="OwnerRemote" xml:space="preserve"><value>Удалённый клиент</value></data>
+  <data name="OwnerAtStation" xml:space="preserve"><value>Панель станции</value></data>
+  <data name="TunnelAccessHelp" xml:space="preserve"><value>В клиенте выберите тот же способ входа. Для RustDesk укажите локальный порт туннеля и включите "Подключаться через TCP-туннель RustDesk".</value></data>
+  <data name="ReceiveOtherOwner" xml:space="preserve"><value>Управление занято. Запросите его или освободите в другом окне.</value></data>
+  <data name="RadioResponseTimeout" xml:space="preserve"><value>{0} не ответил вовремя. Проверьте питание, порт CAT и скорость обмена.</value></data>
+  <data name="RadioPortBusy" xml:space="preserve"><value>Порт CAT для {0} недоступен или занят другой программой.</value></data>
+  <data name="RadioPortOpen" xml:space="preserve"><value>Не удалось открыть порт CAT для {0}.</value></data>
+  <data name="RadioPortFailed" xml:space="preserve"><value>Прервалась связь с {0} по CAT. Проверьте кабель и настройки порта.</value></data>
+  <data name="RadioOpenFailed" xml:space="preserve"><value>Не удалось подключиться к {0}. Проверьте питание и настройки CAT.</value></data>
+  <data name="AudioDeviceBusy" xml:space="preserve"><value>Вход USB-аудио занят другой программой.</value></data>
+  <data name="AudioFormatUnsupported" xml:space="preserve"><value>Формат входного USB-аудио не поддерживается.</value></data>
+  <data name="AudioInputFailed" xml:space="preserve"><value>Нет входного аудиопотока. Проверьте выбранное устройство USB-аудио.</value></data>
+  <data name="AudioReconnectFailed" xml:space="preserve"><value>Не удалось возобновить приём. Проверьте CAT и USB-аудио.</value></data>
+  <data name="AudioReconnected" xml:space="preserve"><value>Автоматический приём включён.</value></data>
+  <data name="EventMessageTooLong" xml:space="preserve"><value>Достигнут предел длины CW. Декодирование продолжится после паузы.</value></data>
+  <data name="EventSignalBreak" xml:space="preserve"><value>В аудиопотоке был пропуск. Незаконченное сообщение CW отброшено.</value></data>
+  <data name="EventRadioDisconnected" xml:space="preserve"><value>Соединение с трансивером закрыто.</value></data>
+  <data name="EventAudioStopped" xml:space="preserve"><value>Приём аудио остановлен.</value></data>
+  <data name="ErrorTimeout" xml:space="preserve"><value>Станция не ответила вовремя. Проверьте соединение и обновите состояние.</value></data>
+  <data name="ErrorConflict" xml:space="preserve"><value>Состояние станции изменилось. Нажмите "Обновить" и проверьте, кому доступно управление.</value></data>
+  <data name="ErrorReadOnly" xml:space="preserve"><value>Недостаточно прав. Проверьте роль и способ входа в профиле.</value></data>
+  <data name="ErrorService" xml:space="preserve"><value>Сервер отклонил запрос (HTTP {0}). Проверьте параметры и состояние станции.</value></data>
+  <data name="ErrorInput" xml:space="preserve"><value>Проверьте введённые значения и выбранные параметры.</value></data>
+  <data name="ErrorFiles" xml:space="preserve"><value>Не удалось прочитать или сохранить данные. Проверьте доступ к файлам.</value></data>
+  <data name="ErrorDesktop" xml:space="preserve"><value>Не удалось выполнить действие. Проверьте настройки и состояние станции.</value></data>
+  <data name="OperationError" xml:space="preserve"><value>{0}. Причина отказа - {1}</value></data>
+  <data name="OperationFailedReason" xml:space="preserve"><value>Ошибка. {0}</value></data>
+  <data name="ProtocolIssue" xml:space="preserve"><value>Не удалось прочитать ответ станции. {0}</value></data>
+  <data name="RestoreError" xml:space="preserve"><value>Не удалось восстановить станцию после STOP. {0}</value></data>
+  <data name="HandoffRefused" xml:space="preserve"><value>Запрос управления от {0} отклонён.</value></data>
+  <data name="AudioDbLevels" xml:space="preserve"><value>RMS {0:F1} дБFS · пик {1:F1} дБFS</value></data>
+  <data name="RobotTxArmed" xml:space="preserve"><value>Передача робота QSO разрешена до {0}. Осталось сообщений - {1}.</value></data>
+  <data name="AdifWriteError" xml:space="preserve"><value>Связь завершена, запись в ADIF не удалась. {0}</value></data>
+  <data name="AiReviewBeforeSend" xml:space="preserve"><value>Ответ прошёл проверку CW. Перед отправкой его можно отредактировать.</value></data>
+  <data name="DigestTitle" xml:space="preserve"><value>Сводка CWCopilot</value></data>
+  <data name="NotifyDecoderTitle" xml:space="preserve"><value>Декодер CWCopilot</value></data>
+  <data name="NotifyCompleteTitle" xml:space="preserve"><value>CWCopilot · QSO завершено</value></data>
+  <data name="NotifyTranscriptTitle" xml:space="preserve"><value>CWCopilot · переписка QSO</value></data>
+  <data name="NotifyDisconnectedTitle" xml:space="preserve"><value>CWCopilot · связь со станцией потеряна</value></data>
+  <data name="NotifyConnectingBody" xml:space="preserve"><value>Клиент восстанавливает подключение.</value></data>
+  <data name="NotifyStartTitle" xml:space="preserve"><value>CWCopilot · начало QSO</value></data>
+  <data name="NotifyStartBody" xml:space="preserve"><value>Началась связь с {0}.</value></data>
+  <data name="ReceiveErrorDetail" xml:space="preserve"><value>Приём не запущен. {0}</value></data>
+  <data name="AiPreviewAudit" xml:space="preserve"><value>{0} · получено символов {1}, подготовлено {2} · {3}. Передачи не было.</value></data>
+  <data name="AiStepSummary" xml:space="preserve"><value>Шаг ИИ {0} · {1} · {2} · {3}</value></data>
+  <data name="RobotStepSummary" xml:space="preserve"><value>Шаг робота {0} · символов {1} · {2} · {3}</value></data>
+  <data name="TxAccepted" xml:space="preserve"><value>команда передачи принята</value></data>
+  <data name="TxNotAccepted" xml:space="preserve"><value>передача не подтверждена</value></data>
+  <data name="RestoreConfirmed" xml:space="preserve"><value>настройки восстановлены</value></data>
+  <data name="RestoreUnconfirmed" xml:space="preserve"><value>восстановление не подтверждено</value></data>
+  <data name="RobotTimeout" xml:space="preserve"><value>истекло время сеанса</value></data>
+  <data name="RobotTxLimit" xml:space="preserve"><value>достигнут лимит передач</value></data>
+  <data name="RobotAttemptLimit" xml:space="preserve"><value>исчерпаны попытки вызова</value></data>
+  <data name="RobotFinished" xml:space="preserve"><value>сеанс завершён</value></data>
+  <data name="RobotInterrupted" xml:space="preserve"><value>сеанс прерван</value></data>
+  <data name="StateTrue" xml:space="preserve"><value>да</value></data>
+  <data name="StateFalse" xml:space="preserve"><value>нет</value></data>
+  <data name="RadioBaudDescription" xml:space="preserve"><value>{0} · {1} · {2} бод</value></data>
+  <data name="RobotReviewing" xml:space="preserve"><value>Проверка ответа</value></data>
+  <data name="AudioFileType" xml:space="preserve"><value>Аудиозапись WAV (*.wav)|*.wav</value></data>
+  <data name="UpdateFileType" xml:space="preserve"><value>Обновление CWCopilot (*.cwupdate)|*.cwupdate</value></data>
+  <data name="PolicyAllowed" xml:space="preserve"><value>разрешено</value></data>
+  <data name="PolicyBlocked" xml:space="preserve"><value>заблокировано</value></data>
+  <data name="NotificationCheckSettings" xml:space="preserve"><value>проверьте адрес и параметры доступа</value></data>
+  <data name="AgentRoleViewer" xml:space="preserve"><value>наблюдатель</value></data>
+  <data name="AgentRoleOperator" xml:space="preserve"><value>оператор</value></data>
+  <data name="AgentRoleRobot" xml:space="preserve"><value>оператор с автоматикой</value></data>
+  <data name="AgentRoleUnknown" xml:space="preserve"><value>неизвестна</value></data>
+  <data name="SendDraftHint" xml:space="preserve"><value>Для передачи нажмите "Отправить".</value></data>
+  <data name="DecisionScheduleNoWindow" xml:space="preserve"><value>До конца сеанса нет разрешённых окон работы.</value></data>
+  <data name="DecisionScheduleWaiting" xml:space="preserve"><value>Робот ждёт следующего окна работы.</value></data>
+  <data name="DecisionScheduleWindowOpen" xml:space="preserve"><value>Окно работы открыто. Перед каждой передачей робот проверяет оставшееся время.</value></data>
+  <data name="DecisionScheduleWindowClosed" xml:space="preserve"><value>Окно работы закрыто. Незавершённое QSO сброшено.</value></data>
+  <data name="DecisionScheduleTxDeferred" xml:space="preserve"><value>До конца окна не хватит времени на передачу. Приём продолжается.</value></data>
+  <data name="DecisionOutsideTimeWindow" xml:space="preserve"><value>Расписание сейчас запрещает передачу.</value></data>
+  <data name="DecisionCorrespondentExcluded" xml:space="preserve"><value>Позывной в списке исключений. Робот не ответит.</value></data>
+  <data name="DecisionRepeatQsoSkipped" xml:space="preserve"><value>Повторное QSO пропущено из-за ограничений журнала или другой активной сессии.</value></data>
+  <data name="DecisionCorrespondentSelected" xml:space="preserve"><value>Робот выбрал корреспондента из принятых вызовов.</value></data>
+  <data name="DecisionTxConfirmed" xml:space="preserve"><value>Передача завершена. Возврат в приём подтверждён.</value></data>
+  <data name="DecisionAiTxConfirmed" xml:space="preserve"><value>Ответ ИИ передан. Возврат в приём подтверждён.</value></data>
+  <data name="DecisionTxRejected" xml:space="preserve"><value>Станция не подтвердила успешное завершение передачи. Проверьте состояние радио.</value></data>
+  <data name="DecisionAiDecision" xml:space="preserve"><value>Отправка ответа ИИ не подтверждена.</value></data>
+  <data name="DecisionStopRequested" xml:space="preserve"><value>Робот остановлен по команде STOP или при завершении работы сервера.</value></data>
+  <data name="DecisionModeHandoff" xml:space="preserve"><value>Робот передал управление оператору.</value></data>
+  <data name="DecisionOperatorLock" xml:space="preserve"><value>Автоматическая передача запрещена оператором или настройками станции.</value></data>
+  <data name="DecisionOperatorProfileMissing" xml:space="preserve"><value>Сохраните позывной оператора в настройках станции.</value></data>
+  <data name="DecisionRadioNotReady" xml:space="preserve"><value>Трансивер не подтвердил частоту, режим CW или готовность к передаче.</value></data>
+  <data name="DecisionReceivePipelineUnhealthy" xml:space="preserve"><value>Приём звука прерван. Автоматическая передача остановлена.</value></data>
+  <data name="DecisionFrequencyOutsideCwSegment" xml:space="preserve"><value>Частота вне рекомендованного участка CW.</value></data>
+  <data name="DecisionRfPowerLimit" xml:space="preserve"><value>Мощность превышает предел, заданный на станции.</value></data>
+  <data name="DecisionMessageLengthLimit" xml:space="preserve"><value>Ответ слишком длинный для одной передачи.</value></data>
+  <data name="DecisionMessageDurationLimit" xml:space="preserve"><value>Расчётное время передачи превышает лимит.</value></data>
+  <data name="DecisionAttemptLimit" xml:space="preserve"><value>Достигнут лимит автоматических передач.</value></data>
+  <data name="DecisionMessageLimitReached" xml:space="preserve"><value>Лимит сообщений ИИ исчерпан. Для нового запуска подтвердите передачу заново.</value></data>
+  <data name="DecisionSessionTimeout" xml:space="preserve"><value>Время работы робота истекло.</value></data>
+  <data name="DecisionEmptyReply" xml:space="preserve"><value>ИИ вернул пустой ответ. Передачи не было.</value></data>
+  <data name="DecisionAiRequestStarted" xml:space="preserve"><value>Запрос учтён в лимите сеанса. Ожидается ответ ИИ.</value></data>
+  <data name="DecisionAiRequestRetry" xml:space="preserve"><value>Повторный запрос к ИИ тоже учитывается в лимите сеанса.</value></data>
+  <data name="DecisionAiRequestLimitReached" xml:space="preserve"><value>Лимит запросов к ИИ исчерпан. Робот остановлен, приём продолжается.</value></data>
+  <data name="DecisionAuthenticationFailed" xml:space="preserve"><value>Провайдер ИИ отклонил авторизацию. Проверьте ключ на сервере станции.</value></data>
+  <data name="DecisionEndpointNotFound" xml:space="preserve"><value>Проверьте адрес и модель в настройках провайдера ИИ.</value></data>
+  <data name="DecisionRateLimited" xml:space="preserve"><value>Провайдер ИИ временно ограничил частоту запросов.</value></data>
+  <data name="DecisionProviderTimeout" xml:space="preserve"><value>ИИ не ответил вовремя. Передачи не было.</value></data>
+  <data name="DecisionNetworkFailure" xml:space="preserve"><value>Провайдер ИИ недоступен. Ответ не передан.</value></data>
+  <data name="DecisionProviderRejectedRequest" xml:space="preserve"><value>Провайдер ИИ не вернул корректный ответ. Передачи не было.</value></data>
+  <data name="DecisionResponseTooLarge" xml:space="preserve"><value>Запрос или ответ ИИ превышает допустимый размер.</value></data>
+  <data name="DecisionRedirectBlocked" xml:space="preserve"><value>Проверьте адрес провайдера ИИ. Подключение заблокировано.</value></data>
+  <data name="DecisionNotAddressedToSession" xml:space="preserve"><value>Сообщение адресовано другому корреспонденту. Ответ не отправлен.</value></data>
+  <data name="DecisionUnsupportedCharacter" xml:space="preserve"><value>Ответ содержит символы, которые нельзя передать в выбранной кодировке CW.</value></data>
+  <data name="DecisionCallsignInBody" xml:space="preserve"><value>ИИ добавил лишний позывной. Ответ отклонён.</value></data>
+  <data name="DecisionRadioRestoreNotConfirmed" xml:space="preserve"><value>Возврат в приём не подтверждён. Проверьте состояние трансивера.</value></data>
+  <data name="DecisionQsoCompleted" xml:space="preserve"><value>Связь завершена и записана в журнал.</value></data>
+  <data name="DecisionFormalQsoCompleted" xml:space="preserve"><value>Стандартный обмен завершён.</value></data>
+  <data name="DecisionSoftStopCompleted" xml:space="preserve"><value>Робот завершил работу по запросу оператора.</value></data>
+  <data name="DecisionTransmissionCancelled" xml:space="preserve"><value>Передача отменена.</value></data>
+  <data name="DecisionStaleContact" xml:space="preserve"><value>Данные связи устарели. Проверьте корреспондента и ответ перед продолжением.</value></data>
+  <data name="DecisionReservationLost" xml:space="preserve"><value>Бронь корреспондента потеряна. Ответ не отправлен.</value></data>
+  <data name="DecisionEventStreamEnded" xml:space="preserve"><value>Работа робота прервана. Проверьте состояние станции.</value></data>
+  <data name="DecisionAiServerNotConfigured" xml:space="preserve"><value>Настройте и включите ИИ на сервере станции.</value></data>
+  <data name="DecisionAiPrivacyPermissionRequired" xml:space="preserve"><value>В настройках ИИ разрешите отправку принятого текста провайдеру.</value></data>
+  <data name="DecisionOperatorProfileChanged" xml:space="preserve"><value>Профиль оператора изменился. Для продолжения подтвердите новый запуск.</value></data>
+  <data name="DecisionUnknown" xml:space="preserve"><value>Нет описания этого решения. Проверьте состояние станции.</value></data>
+  <data name="ErrorAiChanged" xml:space="preserve"><value>Настройки ИИ уже изменены. Откройте их заново перед сохранением.</value></data>
+  <data name="ErrorAiInvalid" xml:space="preserve"><value>Проверьте параметры ИИ и доступ к файлу настроек на сервере станции.</value></data>
+  <data name="ErrorContactStale" xml:space="preserve"><value>Ответ корреспондента устарел или приём прерывался. Продолжите вручную или сбросьте QSO перед запуском робота.</value></data>
+  <data name="ErrorContactChanged" xml:space="preserve"><value>Частота или позывной не совпадают с текущим QSO. Проверьте их перед запуском робота.</value></data>
+  <data name="ErrorManualCall" xml:space="preserve"><value>На выбранный вызов можно ответить только вручную. Для новой связи сбросьте QSO.</value></data>
+  <data name="ErrorEditedReply" xml:space="preserve"><value>Текст ответа изменён. Проверьте его и отправьте вручную перед запуском робота.</value></data>
+  <data name="ErrorRobotTxBusy" xml:space="preserve"><value>Передача ещё идёт. Дождитесь возврата в RX перед запуском робота.</value></data>
+  <data name="ErrorSessionAction" xml:space="preserve"><value>Станция отклонила действие. Проверьте режим, параметры связи и состояние робота.</value></data>
+  <data name="EventLogbookChanged" xml:space="preserve"><value>Журнал станции обновлён.</value></data>
+  <data name="EventReceptionUpdated" xml:space="preserve"><value>Данные приёма CW обновлены.</value></data>
+  <data name="OwnerAutomation" xml:space="preserve"><value>Автомат станции</value></data>
+  <data name="OwnerBrowser" xml:space="preserve"><value>Панель в браузере</value></data>
+  <data name="OwnerSettings" xml:space="preserve"><value>Настройки станции</value></data>
+  <data name="OwnerQsoRobot" xml:space="preserve"><value>QSO-робот</value></data>
+  <data name="OwnerAiRobot" xml:space="preserve"><value>ИИ-робот</value></data>
+  <data name="MeterSplitOff" xml:space="preserve"><value>SPLIT выкл.</value></data>
+  <data name="MeterSplitUnknown" xml:space="preserve"><value>SPLIT/DUP неизвестен</value></data>
+  <data name="MeterOffset" xml:space="preserve"><value>{0} · частота TX может отличаться</value></data>
+  <data name="MeterActive" xml:space="preserve"><value>Идёт TX · пики</value></data>
+  <data name="MeterLast" xml:space="preserve"><value>Последний TX · пики</value></data>
+  <data name="MeterValues" xml:space="preserve"><value>Po {0} · КСВ {1}</value></data>
+  <data name="MeterNoData" xml:space="preserve"><value>Po нет данных · КСВ нет данных</value></data>
+  <data name="MeterZero" xml:space="preserve"><value>Po 0% · ВЧ не зафиксирована</value></data>
+  <data name="MeterSamples" xml:space="preserve"><value>Отсчёты Po / КСВ · {0} / {1}</value></data>
+  <data name="MeterHelp" xml:space="preserve"><value>Po показывает относительный выход по шкале трансивера. Пики измеряются во время CW. Ноль возможен в паузах. КСВ учитывается при ненулевом Po. Приём на другой станции проверяется отдельно.</value></data>
+</root>

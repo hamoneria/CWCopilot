@@ -1,0 +1,7 @@
+{
+  "error": "operator_lease_unavailable",
+  "currentLease": {
+    "clientName": "Android synthetic client",
+    "expiresAtUtc": "2026-01-02T03:09:05\u002B00:00"
+  }
+}

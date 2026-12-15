@@ -1,0 +1,1556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="TakeControl" xml:space="preserve"><value>Take control</value></data>
+  <data name="ReleaseControl" xml:space="preserve"><value>Release</value></data>
+  <data name="Logbook" xml:space="preserve"><value>Logbook</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Station" xml:space="preserve"><value>Station</value></data>
+  <data name="Connection" xml:space="preserve"><value>Connection</value></data>
+  <data name="Send" xml:space="preserve"><value>Send</value></data>
+  <data name="CallCq" xml:space="preserve"><value>Prepare CQ</value></data>
+  <data name="StopAndRestore" xml:space="preserve"><value>Stop and restore</value></data>
+  <data name="ResetQso" xml:space="preserve"><value>Reset QSO</value></data>
+  <data name="StartQsoRobot" xml:space="preserve"><value>START QSO ROBOT</value></data>
+  <data name="StartAiRobot" xml:space="preserve"><value>START AI ROBOT</value></data>
+  <data name="RadioAndReceive" xml:space="preserve"><value>Radio and receive</value></data>
+  <data name="UsbAudio" xml:space="preserve"><value>USB audio</value></data>
+  <data name="AutomaticTransmission" xml:space="preserve"><value>Automatic transmission</value></data>
+  <data name="CwTraffic" xml:space="preserve"><value>CW traffic</value></data>
+  <data name="Timeline" xml:space="preserve"><value>Timeline</value></data>
+  <data name="CwTransmission" xml:space="preserve"><value>CW transmission</value></data>
+  <data name="QsoControl" xml:space="preserve"><value>QSO control</value></data>
+  <data name="OperatingMode" xml:space="preserve"><value>Operating mode</value></data>
+  <data name="Band" xml:space="preserve"><value>Band</value></data>
+  <data name="FrequencyHz" xml:space="preserve"><value>Frequency, Hz</value></data>
+  <data name="Mode" xml:space="preserve"><value>Mode</value></data>
+  <data name="Correspondent" xml:space="preserve"><value>Correspondent</value></data>
+  <data name="Callsign" xml:space="preserve"><value>Callsign</value></data>
+  <data name="Equipment" xml:space="preserve"><value>Equipment</value></data>
+  <data name="QsoRobotParameters" xml:space="preserve"><value>QSO robot parameters</value></data>
+  <data name="AiRobotParameters" xml:space="preserve"><value>AI robot parameters</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Operator" xml:space="preserve"><value>Operator</value></data>
+  <data name="LocalSettings" xml:space="preserve"><value>Settings</value></data>
+  <data name="AgentEquipment" xml:space="preserve"><value>Station radio and audio</value></data>
+  <data name="CwStyle" xml:space="preserve"><value>CW sending style</value></data>
+  <data name="Speed" xml:space="preserve"><value>Speed</value></data>
+  <data name="HumanKeying" xml:space="preserve"><value>Human keying</value></data>
+  <data name="Provider" xml:space="preserve"><value>Provider</value></data>
+  <data name="TestApi" xml:space="preserve"><value>Test API</value></data>
+  <data name="OfflineTest" xml:space="preserve"><value>Offline test</value></data>
+  <data name="PrivateQsoLog" xml:space="preserve"><value>Private QSO log</value></data>
+  <data name="CopyText" xml:space="preserve"><value>Copy text</value></data>
+  <data name="PrepareReply" xml:space="preserve"><value>Prepare reply / start QSO</value></data>
+  <data name="HowAiWorks" xml:space="preserve"><value>How AI mode works</value></data>
+  <data name="ParameterHelp" xml:space="preserve"><value>Parameter help</value></data>
+  <data name="Simulator"><value>SIMULATOR</value></data>
+  <data name="LogbookWindowTitle"><value>QSO logbook — CWCopilot</value></data>
+  <data name="SettingsWindowTitle"><value>CWCopilot settings</value></data>
+  <data name="NotificationsWindowTitle"><value>CWCopilot notifications</value></data>
+  <data name="ConnectionWindowTitle"><value>CWCopilot connection</value></data>
+  <data name="StationsWindowTitle"><value>CWCopilot stations</value></data>
+  <data name="TrafficDescription"><value>Received and transmitted messages; newest first · right-click for actions</value></data>
+  <data name="AutomationScenario"><value>AUTOMATION SCENARIO</value></data>
+  <data name="Strategy"><value>STRATEGY</value></data>
+  <data name="CqPerSeries"><value>CQ/SERIES</value></data>
+  <data name="QuietSeconds"><value>QUIET, S</value></data>
+  <data name="ReplySeconds"><value>REPLY, S</value></data>
+  <data name="BetweenSeconds"><value>BETWEEN, S</value></data>
+  <data name="SessionSeconds"><value>SESSION, S</value></data>
+  <data name="OptionalCorrespondent"><value>CORRESPONDENT (OPTIONAL)</value></data>
+  <data name="MaximumReplies"><value>MAX. REPLIES</value></data>
+  <data name="CwStyleSettingsHint"><value>CW STYLE · change in settings</value></data>
+  <data name="Phase"><value>Phase</value></data>
+  <data name="InterfaceLanguage"><value>Interface language</value></data>
+  <data name="LanguageRestartHint"><value>Saving a new language restarts Desktop automatically.</value></data>
+  <data name="NotificationsButton"><value>Notifications…</value></data>
+  <data name="City"><value>City</value></data>
+  <data name="Name"><value>Name</value></data>
+  <data name="Country"><value>Country</value></data>
+  <data name="ApiBaseUrl"><value>API base URL</value></data>
+  <data name="ApiKey"><value>Your API key / authorization key</value></data>
+  <data name="HistoryTurns"><value>History turns (1–20)</value></data>
+  <data name="ModelUri"><value>Model / full model URI</value></data>
+  <data name="RecentDiagnostics"><value>Recent diagnostic files</value></data>
+  <data name="AiDisclosure"><value>Data allowed to be sent to the provider</value></data>
+  <data name="CatPort"><value>Radio CAT port on the station server</value></data>
+  <data name="UsbAudioInput"><value>Audio input on the station server</value></data>
+  <data name="TxBandsAndPower"><value>TX bands and maximum power</value></data>
+  <data name="DeleteApiKey"><value>Delete saved key…</value></data>
+  <data name="Add"><value>Add</value></data>
+  <data name="Delete"><value>Delete</value></data>
+  <data name="SaveAndConnect"><value>Save and connect</value></data>
+  <data name="LocalAgentOption"><value>Local — Desktop and Agent on this computer</value></data>
+  <data name="RemoteAgentOption"><value>Remote — Agent runs near the radio</value></data>
+  <data name="TrustedNetworkOption"><value>Trusted LAN/VPN — connect without an access token</value></data>
+  <data name="RustDeskCompatibility"><value>Connect via RustDesk TCP tunnel</value></data>
+  <data name="ConnectionNodes"><value>Connection nodes</value></data>
+  <data name="StationProfiles"><value>Station profiles on Agent</value></data>
+  <data name="MakeActive"><value>Make active</value></data>
+  <data name="Destinations"><value>Destinations</value></data>
+  <data name="DestinationSettings"><value>Destination settings</value></data>
+  <data name="NotificationEvents"><value>Events to send</value></data>
+  <data name="NameLabel"><value>Name</value></data>
+  <data name="Transport"><value>Transport</value></data>
+  <data name="Enabled"><value>Enabled</value></data>
+  <data name="ApplyToList"><value>Apply to list</value></data>
+  <data name="SyntheticNotificationTest"><value>Test XX0TEST</value></data>
+  <data name="NotifyDecodedFragments"><value>Every decoder fragment (noisy)</value></data>
+  <data name="NotifyReceivedMessages"><value>Assembled received messages</value></data>
+  <data name="NotifyCq"><value>Detected CQ</value></data>
+  <data name="NotifyOwnCallsign"><value>My callsign detected</value></data>
+  <data name="NotifyEveryTransmission"><value>Every transmission</value></data>
+  <data name="NotifyQsoStarted"><value>QSO started</value></data>
+  <data name="NotifyQsoCompleted"><value>QSO completion only</value></data>
+  <data name="NotifyQsoTranscript"><value>Full completed QSO transcript</value></data>
+  <data name="NotifyFailures"><value>Errors, STOP, Agent/radio/audio loss</value></data>
+  <data name="NotifyDigest"><value>Periodic digest</value></data>
+  <data name="Start"><value>Start</value></data>
+  <data name="Pause"><value>Pause</value></data>
+  <data name="Resume"><value>Resume</value></data>
+  <data name="Step"><value>Step</value></data>
+  <data name="Reset"><value>Reset</value></data>
+  <data name="InjectCw"><value>Transmit CW</value></data>
+  <data name="CheckingLocalPackage"><value>Checking the local package…</value></data>
+  <data name="AwaitingCq"><value>Waiting for CQ</value></data>
+  <data name="AwaitingCqReply"><value>Waiting for a CQ reply</value></data>
+  <data name="ProfileNotConfigured"><value>Profile not configured</value></data>
+  <data name="AutomationDisabled"><value>Automation disabled</value></data>
+  <data name="NoActionsPlanned"><value>No actions planned</value></data>
+  <data name="Waiting"><value>Waiting</value></data>
+  <data name="RequestingAi"><value>Requesting AI</value></data>
+  <data name="CorrespondentSelected"><value>Correspondent selected</value></data>
+  <data name="WaitingBeforeCq"><value>Waiting before CQ</value></data>
+  <data name="WaitingNextSeries"><value>Waiting for next series</value></data>
+  <data name="AiPreviewProcessing"><value>AI preview · processing</value></data>
+  <data name="AiPreviewWaiting"><value>AI preview · waiting</value></data>
+  <data name="AiPreviewBlocked"><value>AI preview blocked</value></data>
+  <data name="AiPreviewUnavailable"><value>AI preview unavailable</value></data>
+  <data name="AiPreviewRejected"><value>AI preview rejected</value></data>
+  <data name="AiPreviewReady"><value>AI preview ready</value></data>
+  <data name="AiRobotCompleted"><value>AI robot completed</value></data>
+  <data name="AiRobotStarting"><value>AI robot starting</value></data>
+  <data name="AiRobotListening"><value>AI robot listening</value></data>
+  <data name="QsoRobotReady"><value>QSO robot ready to arm</value></data>
+  <data name="Connecting"><value>Connecting…</value></data><data name="Unknown"><value>Unknown</value></data>
+  <data name="NotConfigured"><value>not configured</value></data><data name="NotLoaded"><value>not loaded</value></data><data name="AdifNotLoaded"><value>ADIF not loaded</value></data>
+  <data name="ManualMode"><value>Manual mode</value></data><data name="Manual"><value>Manual</value></data><data name="SemiAutomatic"><value>Semi-automatic</value></data>
+  <data name="ReplyOnly"><value>Reply to CQ only</value></data><data name="ReplyAndCallCq"><value>Reply and call CQ periodically</value></data>
+  <data name="SemiAutomaticHintsDisabled"><value>Semi-automatic suggestions are disabled</value></data><data name="SelectAmateurBand"><value>Select an amateur band</value></data>
+  <data name="ManualSendHint" xml:space="preserve"><value>Send or Ctrl+Enter starts transmission immediately.</value></data><data name="TxNotStarted"><value>TX not started</value></data>
+  <data name="QsoRobotTxDisabled"><value>QSO robot TX disabled</value></data><data name="CqRobotNotStarted"><value>CQ robot not started</value></data>
+  <data name="ManualModeUpper"><value>MANUAL MODE</value></data><data name="AutomaticCallsDisabled"><value>Automatic replies and calls are disabled.</value></data>
+  <data name="StartReceiveOrSendManually"><value>Start receiving or send the prepared text manually.</value></data>
+  <data name="EachTransmissionExplicit"><value>Every transmission requires an explicit operator action.</value></data>
+  <data name="SelectAutomaticMode"><value>Select an automatic mode and start a session.</value></data><data name="AutomaticTxInactive"><value>Automatic transmission is inactive.</value></data>
+  <data name="ScenarioAfterStart"><value>The scenario appears after start.</value></data><data name="StartingInterface"><value>Starting interface</value></data>
+  <data name="LoadingControlState"><value>Observing · loading control state</value></data>
+  <data name="Scenario"><value>Scenario</value></data><data name="ScenarioSpeed"><value>Scenario speed</value></data><data name="ManualCwInjection"><value>Correspondent transmission text</value></data>
+  <data name="SimulationSafetyBanner"><value>SIMULATION · Virtual TX · PTT and real radio are unavailable</value></data>
+  <data name="SimulationTransportSummary"><value>SIMULATION · virtual radio · real TX is unavailable</value></data>
+  <data name="LogbookLoading"><value>Loading the private ADIF logbook…</value></data>
+  <data name="LogbookEmpty"><value>The logbook is empty. Its file will be created in Agent's private directory.</value></data>
+  <data name="LogbookCountSummary"><value>Total QSOs: {0}. Shown: {1}.</value></data>
+  <data name="LoadingCancelled"><value>Loading cancelled</value></data>
+  <data name="CredentialPendingSave"><value>The new credential will be stored after you select Save.</value></data>
+  <data name="CredentialAlreadySaved"><value>A credential is already stored. Leave the field empty to keep it unchanged.</value></data>
+  <data name="CredentialNotSaved"><value>A credential has not been stored yet.</value></data>
+  <data name="CredentialNotRequired"><value>This connection does not require a credential.</value></data>
+  <data name="StartupRustDeskCompatibility"><value>Starting RustDesk compatibility…</value></data>
+  <data name="StartupCheckingAgentConnection"><value>Checking the Agent connection…</value></data>
+  <data name="StartupAgentReady"><value>Agent is ready.</value></data>
+  <data name="StartupRemoteAgentUnavailable"><value>Remote Agent is unavailable. Check the tunnel, address, and Agent window.</value></data>
+  <data name="StartupAgentExecutableMissing"><value>CWCopilot.Agent.exe is missing from the package.</value></data>
+  <data name="StartupCheckingRadioSettings"><value>Checking saved radio settings…</value></data>
+  <data name="StartupCheckingComponents"><value>Checking required components…</value></data>
+  <data name="StartupStartingLocalAgent"><value>Starting local Agent…</value></data>
+  <data name="StartupAgentProcessCreateFailed"><value>Could not start the CWCopilot.Agent process.</value></data>
+  <data name="StartupAgentExited"><value>Agent exited during startup. Check the latest cwcopilot-agent-*.log in the private diagnostics directory.</value></data>
+  <data name="StartupAgentTimeout"><value>Agent did not become ready within 60 seconds. Check the private diagnostics directory.</value></data>
+  <data name="StartupComponentDoctorFailed"><value>The component check found a critical problem. Open the latest cwcopilot-doctor-*.log in the private diagnostics directory.</value></data>
+  <data name="RemoteCredentialMissing"><value>No stored credential was found for the remote Agent.</value></data>
+  <data name="LegacyConnectionMigrationFailed"><value>The legacy remote-connection settings could not be migrated. Open the standard connection settings.</value></data>
+  <data name="SelectConnectionNode"><value>Select a connection node.</value></data>
+  <data name="ConnectionNodeCredentialMissing"><value>Node “{0}” has no credential configured.</value></data>
+  <data name="ConnectionNodeTokenTooShort"><value>The access token for node “{0}” must contain at least 32 characters.</value></data>
+  <data name="ConnectionNodeTokenRequired"><value>Enter the access token for node “{0}”.</value></data>
+  <data name="NewConnectionNode"><value>New node</value></data>
+  <data name="ConnectionNodeNumber"><value>Node {0}</value></data>
+  <data name="NotificationNameAndTargetRequired"><value>Enter a name and recipient.</value></data>
+  <data name="IntegerRangeRequired"><value>{0}: enter an integer from {1} to {2}.</value></data>
+  <data name="ConnectionNodeName"><value>Connection node name</value></data><data name="AgentLocation"><value>Where does Agent run?</value></data><data name="AgentAddress"><value>Agent address</value></data>
+  <data name="ConnectionNodeExplanation"><value>A node is a computer running Agent. LAN, VPN and tunnels only change the connection path; radio settings are stored in station profiles on Agent.</value></data>
+  <data name="ConnectionTransportHint"><value>For a regular VPN, enter the network address of Agent and disable compatibility. For a local RustDesk TCP tunnel port, use http://127.0.0.1:7310 in the usual setup.</value></data>
+  <data name="StationName"><value>Station name</value></data><data name="RadioModel"><value>Radio model</value></data>
+  <data name="StationProfileExplanation"><value>A profile contains the operator, radio, CAT, USB audio, TX bands and power limits. Changes apply only after pressing Save.</value></data>
+  <data name="StationSwitchExplanation"><value>When switching, Agent performs STOP, disconnects the previous CAT and audio, then loads the selected station. Start receiving separately.</value></data>
+  <data name="DestinationExplanation"><value>Each destination has its own transport and event filter.</value></data>
+  <data name="NotificationTarget"><value>Recipient: chat_id, user:ID, e-mail or webhook label</value></data><data name="NotificationTopic"><value>Topic / thread (optional)</value></data>
+  <data name="NotificationEndpoint"><value>Endpoint: webhook URL or smtp://host; leave empty for standard Telegram/MAX</value></data>
+  <data name="NotificationCredential"><value>Credential: bot token / Discord webhook URL / bearer / SMTP password</value></data>
+  <data name="NotificationMinimumInterval"><value>Minimum interval between messages to this destination, s</value></data>
+  <data name="SmtpUser"><value>SMTP user (SMTP only)</value></data><data name="SmtpPort"><value>SMTP port (SMTP only)</value></data>
+  <data name="DigestInterval"><value>Global digest interval, minutes (all destinations)</value></data>
+  <data name="NotificationCredentialHint"><value>The credential is stored in Windows Credential Manager and never enters JSON or diagnostics.</value></data>
+  <data name="EventAgentStarted"><value>Agent started.</value></data><data name="EventStatusChanged"><value>Agent status changed.</value></data>
+  <data name="EventControlAcquired"><value>Control acquired.</value></data><data name="EventControlRenewed"><value>Control lease renewed.</value></data>
+  <data name="EventControlReleased"><value>Control released.</value></data><data name="EventHandoffRequested"><value>Control handoff requested.</value></data>
+  <data name="EventHandoffResolved"><value>Control handoff resolved.</value></data><data name="EventStopRequested"><value>STOP requested; safe state restoration started.</value></data>
+  <data name="EventCwDecoded"><value>CW message decoded.</value></data><data name="EventRobotArmed"><value>Robot TX armed.</value></data>
+  <data name="EventRobotDisarmed"><value>Robot TX disarmed.</value></data><data name="EventWarning"><value>Agent reported a warning.</value></data>
+  <data name="EventError"><value>Agent reported an error.</value></data><data name="EventTxStarted"><value>Physical CW transmission confirmed.</value></data>
+  <data name="EventAudioUpdated"><value>Audio visualization updated.</value></data><data name="EventQsoLogged"><value>Completed QSO added to the private logbook.</value></data>
+  <data name="EventUnknown"><value>Agent event received.</value></data>
+  <data name="SafeSimulator"><value>Safe simulator</value></data>
+  <data name="LanguageSystem"><value>System language</value></data>
+  <data name="QsoParametersExplanation"><value>CQ/SERIES is the number of calls in a row; QUIET is the receive period before the first CQ; REPLY is the wait after a call; BETWEEN is the receive period between series; SESSION is the total automation window. In Reply only mode no CQ is transmitted. Passive receive and logging continue after the session.</value></data>
+  <data name="AiModeExplanation"><value>Reply only continuously listens for other stations' CQ calls. Reply and call CQ periodically listens first, transmits a CQ series when the frequency stays quiet, and listens again. Leave the correspondent empty to call CQ. AI is invoked only after a correspondent is selected; ordinary CQ is generated locally without API usage. The key stays in Windows Credential Manager and never enters configuration or diagnostics.</value></data>
+  <data name="CwStyleGlobalExplanation"><value>Speed and rhythm apply across bands and operating modes. The robot can reduce the speed for an individual transmission.</value></data>
+  <data name="HardwareChangeExplanation"><value>When hardware changes, Agent performs STOP/restore first. Start receiving again after saving.</value></data>
+  <data name="PowerLimitExplanation"><value>The limit is stored by Agent and applies to every client. 100% represents the radio's full power scale.</value></data>
+  <data name="NoTransmitBandExplanation"><value>Agent blocks every TX when no band is selected. Robot sessions also apply their own conservative limits. Receive remains available on other bands.</value></data>
+  <data name="AiProviderExplanation"><value>This provider supplies replies during a conversation. Choose the built-in offline option to practise.</value></data>
+  <data name="GigaChatScopeExplanation"><value>GigaChat scope (leave PERS for ordinary personal access)</value></data>
+  <data name="AllowAddressedCwToAi"><value>Allow sending received addressed CW text to the selected provider</value></data>
+  <data name="AllowAiRobot"><value>Allow automatic replies. You confirm each session before it starts.</value></data>
+  <data name="AiCredentialExplanation"><value>Enter the key issued by the selected provider. Saved keys stay hidden. Leave the field empty to keep the current key.</value></data>
+  <data name="AiApiTestExplanation"><value>The test sends a short practice message to the provider. The provider may charge for this request.</value></data>
+  <data name="LocalAgent"><value>local Agent</value></data>
+  <data name="RemoteAgent"><value>remote Agent</value></data>
+  <data name="ManualModeLocation"><value>Manual mode · {0}</value></data>
+  <data name="SemiAutomaticModeLocation"><value>Semi-automatic mode · {0}</value></data>
+  <data name="QsoRobotModeLocation"><value>QSO robot · {0} · automatic TX only after arm</value></data>
+  <data name="AiRobotModeLocation"><value>AI robot · {0} · automatic TX only after arm</value></data>
+  <data name="HumanKeyingUnavailable"><value>Human keying unavailable</value></data>
+  <data name="EvenRhythm"><value>Even rhythm</value></data>
+  <data name="SpeedWpm"><value>Speed · {0:0} WPM</value></data>
+  <data name="SpeedGuide"><value>Guide: {0}</value></data>
+  <data name="HumanKeyingRequiresMatchingAgent"><value>Update Agent to the same version to use human keying</value></data>
+  <data name="HumanKeyingDescription"><value>Human keying: {0}</value></data>
+  <data name="EvenRhythmDescription"><value>Even rhythm: standard machine timing</value></data>
+  <data name="TransmitPowerFullScale"><value>TX power · about {0}% of full scale ({1}/255)</value></data>
+  <data name="TransmitPowerLimited"><value>Requested about {0}% · currently limited to {1}% ({2}/255)</value></data>
+  <data name="TransmitPowerProfileLimit"><value>Available up to about {0}% · station safety profile limit</value></data>
+  <data name="ApplyAndContinueReceive"><value>Apply and continue receiving</value></data>
+  <data name="StartReceive"><value>Start receiving</value></data>
+  <data name="SpeedFirstSteps"><value>first steps</value></data>
+  <data name="SpeedCalm"><value>calm on-air pace</value></data>
+  <data name="SpeedComfortable"><value>comfortable everyday pace</value></data>
+  <data name="SpeedConfident"><value>confident intermediate pace</value></data>
+  <data name="SpeedExperienced"><value>fast experienced pace</value></data>
+  <data name="SpeedHigh"><value>high pace</value></data>
+  <data name="SpeedHighSpeed"><value>high-speed CW</value></data>
+  <data name="HumanizationNoticeable"><value>noticeable pauses and speed drift</value></data>
+  <data name="HumanizationModerate"><value>moderate pauses and speed drift</value></data>
+  <data name="HumanizationSmall"><value>small pauses and speed drift</value></data>
+  <data name="HumanizationLight"><value>light irregularity</value></data>
+  <data name="HumanizationRare"><value>occasional light irregularity</value></data>
+  <data name="HumanizationSubtle"><value>barely noticeable irregularity</value></data>
+  <data name="AutomaticTransmissionIsOff"><value>Automatic transmission is off.</value></data>
+  <data name="TheAutomaticSessionWillContinueInTheSelectedMode"><value>The automatic session will continue in the selected mode.</value></data>
+  <data name="AutomaticTXFinished"><value>Automatic TX finished</value></data>
+  <data name="AddressingRecognizedAutomationEnteredTheQSO"><value>Addressing recognized; automation entered the QSO.</value></data>
+  <data name="ActivityDetectedOnTheFrequencyTheNextCQSeriesIsPostponed"><value>Activity detected on the frequency; the next CQ series is postponed.</value></data>
+  <data name="NoTimer"><value>no timer</value></data>
+  <data name="TheSelectedStrategyWillBeUsed"><value>The selected strategy will be used.</value></data>
+  <data name="ReturnToRX"><value>Return to RX</value></data>
+  <data name="ReturnToFrequencyPatrol"><value>Return to frequency patrol</value></data>
+  <data name="ReturnToListening"><value>Return to listening</value></data>
+  <data name="ObserveTheQuietWindow"><value>Observe the quiet window</value></data>
+  <data name="RunningTheAutomaticScenario"><value>Running the automatic scenario</value></data>
+  <data name="ANewAutomaticSessionRequiresASeparateStart"><value>A new automatic session requires a separate start.</value></data>
+  <data name="IfNoOtherCallIsReceivedBeforeTheQuietWindowEnds"><value>If no other call is received before the quiet window ends.</value></data>
+  <data name="IfThereIsNoReplyListen"><value>If there is no reply, listen</value></data>
+  <data name="UnlessAnotherCQOrAnAddressedCallIsReceivedFirst"><value>Unless another CQ or an addressed call is received first.</value></data>
+  <data name="UnlessAnotherCQIsReceivedFirst"><value>Unless another CQ is received first.</value></data>
+  <data name="WaitForAnAddressedReply"><value>Wait for an addressed reply</value></data>
+  <data name="WaitForTheNextCQFromAnotherStation"><value>Wait for the next CQ from another station</value></data>
+  <data name="WaitForAnotherStationSCQ"><value>Wait for another station's CQ</value></data>
+  <data name="WaitingForTheCorrespondentSExchange"><value>Waiting for the correspondent's exchange</value></data>
+  <data name="WaitingForAReplyToTheLastCQ"><value>Waiting for a reply to the last CQ</value></data>
+  <data name="WaitingForAnotherStationSCQOrAnAddressedCallOwnCQ"><value>Waiting for another station's CQ or an addressed call; own CQ is disabled.</value></data>
+  <data name="Finished"><value>finished</value></data>
+  <data name="StartABoundedSession"><value>Start a bounded session</value></data>
+  <data name="Then"><value>then</value></data>
+  <data name="ThenLogTheCompletedQSO"><value>Then log the completed QSO.</value></data>
+  <data name="CorrespondentDetected"><value>Correspondent detected</value></data>
+  <data name="WaitingToStart"><value>waiting to start</value></data>
+  <data name="AReplyWillBePreparedImmediatelyAfterConfidentDecodingAndAddressingValidation"><value>A reply will be prepared immediately after confident decoding and addressing validation.</value></data>
+  <data name="ReplyToTheReceivedCQ"><value>Reply to the received CQ</value></data>
+  <data name="OpenContinuousReceive"><value>Open continuous receive</value></data>
+  <data name="Passive"><value>passive</value></data>
+  <data name="TransmitTheReply"><value>Transmit the reply</value></data>
+  <data name="TransmitRSTAndOperatorDetails"><value>Transmit RST and operator details.</value></data>
+  <data name="TransmitTUN73SK"><value>Transmit TU 73 SK</value></data>
+  <data name="TransmittingTheQSOClosing"><value>Transmitting the QSO closing</value></data>
+  <data name="TransmittingACQReply"><value>Transmitting a CQ reply</value></data>
+  <data name="TransmittingRSTAndOperatorDetails"><value>Transmitting RST and operator details</value></data>
+  <data name="OnCommand"><value>on command</value></data>
+  <data name="OnEvent"><value>on event</value></data>
+  <data name="RepeatTheCallInTheCurrentSeries"><value>Repeat the call in the current series.</value></data>
+  <data name="PreparingTheRadio"><value>Preparing the radio</value></data>
+  <data name="PrepareTheQSOClosing"><value>Prepare the QSO closing</value></data>
+  <data name="PrepareTheExchange"><value>Prepare the exchange</value></data>
+  <data name="PrepareTheStandardCQReply"><value>Prepare the standard CQ reply.</value></data>
+  <data name="ConfirmRXAndLogTheQSO"><value>Confirm RX and log the QSO</value></data>
+  <data name="AfterSelectingAStrategyAndConfirmingItsParameters"><value>After selecting a strategy and confirming its parameters.</value></data>
+  <data name="AfterTheCurrentActionCompletes"><value>After the current action completes.</value></data>
+  <data name="AfterStart"><value>after start</value></data>
+  <data name="AfterTheListeningPause"><value>after the listening pause</value></data>
+  <data name="AfterAgentConfirmsASafeState"><value>After Agent confirms a safe state.</value></data>
+  <data name="AfterTheConfirmedReturnToRX"><value>After the confirmed return to RX.</value></data>
+  <data name="AfterChecks"><value>after checks</value></data>
+  <data name="AfterRecognizingTheCorrespondentSExchange"><value>After recognizing the correspondent's exchange.</value></data>
+  <data name="AfterRecognizingRSTAndTheCorrespondentSDetails"><value>After recognizing RST and the correspondent's details.</value></data>
+  <data name="AfterRX"><value>after RX</value></data>
+  <data name="AfterTX"><value>after TX</value></data>
+  <data name="AnAddressedReplyStartsTheQSOImmediatelyWithoutWaitingForTheTimer"><value>An addressed reply starts the QSO immediately without waiting for the timer.</value></data>
+  <data name="ReceivingRSTNameAndQTHTheTimerBelowShowsTheWholeSession"><value>Receiving RST, name and QTH; the timer below shows the whole session limit.</value></data>
+  <data name="ReceivedMessagesRemainInTheOperatorLog"><value>Received messages remain in the operator log.</value></data>
+  <data name="ReceiveTheCorrespondentSExchange"><value>Receive the correspondent's exchange</value></data>
+  <data name="ReceiveTheCorrespondentSFirstFragment"><value>Receive the correspondent's first fragment</value></data>
+  <data name="CheckingCATCWRXUSBAudioAndSafetyInterlocks"><value>Checking CAT, CW RX, USB audio and safety interlocks.</value></data>
+  <data name="CheckingThatTheFrequencyIsClearBeforeTheFirstCQSeries"><value>Checking that the frequency is clear before the first CQ series.</value></data>
+  <data name="ConductAStandardQSO"><value>Conduct a standard QSO</value></data>
+  <data name="ContinueDecoding"><value>Continue decoding</value></data>
+  <data name="ContinueTheExchange"><value>Continue the exchange</value></data>
+  <data name="ContinueTheQSOScenario"><value>Continue the QSO scenario</value></data>
+  <data name="TheRadioIsInASafeStatePassiveReceiveIsAvailable"><value>The radio is in a safe state; passive receive is available.</value></data>
+  <data name="Now"><value>now</value></data>
+  <data name="NextEvent"><value>next event</value></data>
+  <data name="TheNextStepDependsOnReceivedCWAndRadioState"><value>The next step depends on received CW and radio state.</value></data>
+  <data name="ListenAndCallCQPeriodically"><value>Listen and call CQ periodically</value></data>
+  <data name="ListeningToTheFrequency"><value>Listening to the frequency</value></data>
+  <data name="Listening"><value>Listening</value></data>
+  <data name="WaitForAReplyAgain"><value>Wait for a reply again</value></data>
+  <data name="OwnCallsAreDisabledInThisMode"><value>Own calls are disabled in this mode.</value></data>
+  <data name="OwnCQIsAllowedOnlyAfterListeningToTheFrequency"><value>Own CQ is allowed only after listening to the frequency.</value></data>
+  <data name="ImmediatelyAfterTX"><value>immediately after TX</value></data>
+  <data name="AgentControlsThePhysicalTransmissionAndReturnToRX"><value>Agent controls the physical transmission and return to RX.</value></data>
+  <data name="AgentWillConfirmTheEndOfTXAndReopenAudioReceive"><value>Agent will confirm the end of TX and reopen audio receive.</value></data>
+  <data name="AgentWillVerifyThatTheRadioReturnedToReceive"><value>Agent will verify that the radio returned to receive.</value></data>
+  <data name="QSOLoggedListening"><value>QSO logged; listening</value></data>
+  <data name="QSORobotIsNotRunning"><value>QSO robot is not running</value></data>
+  <data name="RSTAndOperatorDetailsWillBePreparedByTheScenario"><value>RST and operator details will be prepared by the scenario.</value></data>
+  <data name="RSTOperatorDetailsClosingAndADIFLogging"><value>RST, operator details, closing and ADIF logging.</value></data>
+  <data name="TimelineRemaining"><value>{0} remaining</value></data>
+  <data name="TimelineIn"><value>in {0}</value></data>
+  <data name="TimelineSessionRemaining"><value>session: {0}</value></data>
+  <data name="TimelineSendFirstCq"><value>Transmit CQ 1/{0}</value></data>
+  <data name="TimelineTransmittingCq"><value>Transmitting CQ {0}/{1}</value></data>
+  <data name="TimelineNoReplyNextCq"><value>If there is no reply, CQ {0}/{1}</value></data>
+  <data name="TimelinePrepareCqSeries"><value>Prepare CQ series {0}</value></data>
+  <data name="TimelinePauseBeforeCqSeries"><value>Pause before CQ series {0}.</value></data>
+  <data name="TimelinePauseBeforeNextCqSeries"><value>Pause before the next CQ series {0}.</value></data>
+  <data name="TimelineCqSeriesPhysicalTx"><value>CQ series {0} is in progress; Agent confirms physical TX.</value></data>
+  <data name="TimelineReplyWindow"><value>Reply window: up to {0}.</value></data>
+  <data name="TimelineAfterCqReplyWindow"><value>After CQ, wait up to {0} for a reply.</value></data>
+  <data name="TimelineReplyWindowOpensAfterCq"><value>After CQ, a reply window of up to {0} opens.</value></data>
+  <data name="TimelineNextReplyWindow"><value>Next reply window: up to {0}.</value></data>
+  <data name="TimelineAfterListeningPause"><value>After a listening pause of {0}.</value></data>
+  <data name="TimelineSeriesEndsWithoutReply"><value>Series {0} will end without a reply.</value></data>
+  <data name="SimulationScenarioManual"><value>Manual input</value></data>
+  <data name="SimulationScenarioReplyToSecondCq"><value>Reply to the second CQ</value></data>
+  <data name="SimulationScenarioNoReply"><value>No reply</value></data>
+  <data name="SimulationScenarioForeignCq"><value>Another station calls CQ</value></data>
+  <data name="SimulationScenarioCompleteQso"><value>Complete standard QSO</value></data>
+  <data name="SimulationScenarioPartialDecode"><value>Partial decode</value></data>
+  <data name="SimulationScenarioMultipleCallers"><value>Multiple callers</value></data>
+  <data name="SimulationScenarioTimeout"><value>Reply timeout</value></data>
+  <data name="SimulationScenarioAgentError"><value>Agent error</value></data>
+  <data name="SimulationScenarioAiChat"><value>AI conversation</value></data>
+  <data name="SimulationRxInjected"><value>Correspondent transmitted CW: {0}</value></data>
+  <data name="SimulationPaused"><value>Scenario paused.</value></data>
+  <data name="SimulationResumed"><value>Scenario resumed.</value></data>
+  <data name="SimulationStepInjected"><value>One scenario step injected.</value></data>
+  <data name="SimulationStopConfirmed"><value>Virtual STOP confirmed.</value></data>
+  <data name="SimulationReset"><value>Simulation reset.</value></data>
+  <data name="SimulationStarted"><value>Scenario started: {0}, {1:0.0}×.</value></data>
+  <data name="AutomaticSelection"><value>automatic selection</value></data>
+  <data name="AutomaticExchangeStartsOnlyAfterAIRobotIsStartedAndArmed"><value>Automatic exchange starts only after AI robot is started and armed.</value></data>
+  <data name="AutomaticTXFinishedPassiveReceiveContinues"><value>Automatic TX finished; passive receive continues</value></data>
+  <data name="WithoutArmingThisWorksAsAnEditableAIAssistant"><value>Without arming, this works as an editable AI assistant.</value></data>
+  <data name="SendingAddressedCWTextToTheAIProviderIsNotAllowedIn"><value>Sending addressed CW text to the AI provider is not allowed in settings.</value></data>
+  <data name="AutomaticTXIsDisabledOnAgent"><value>Automatic TX is disabled on Agent.</value></data>
+  <data name="TakeControlAndSelectSTARTAIROBOT"><value>Take control and select START AI ROBOT.</value></data>
+  <data name="TakeControlAndSelectSTARTQSOROBOT"><value>Take control and select START QSO ROBOT.</value></data>
+  <data name="SelectAStrategyAndCheckTheCQSchedule"><value>Select a strategy and check the CQ schedule.</value></data>
+  <data name="HighPrioritySTOP"><value>High-priority STOP</value></data>
+  <data name="WaitForConfirmedRXAndListenForACQReply"><value>Wait for confirmed RX and listen for a CQ reply.</value></data>
+  <data name="WaitForConfirmedRXAndReopenAudioReceive"><value>Wait for confirmed RX and reopen audio receive.</value></data>
+  <data name="WaitForTheNextFragment"><value>Wait for the next fragment</value></data>
+  <data name="WaitForACQOrAnAddressedCall"><value>Wait for a CQ or an addressed call.</value></data>
+  <data name="ClosingPrepared"><value>Closing prepared</value></data>
+  <data name="CompletedQSOAddedToThePrivateADIFLog"><value>Completed QSO added to the private ADIF log.</value></data>
+  <data name="TheTXWatchdogMarginMustBePositive"><value>The TX watchdog margin must be positive.</value></data>
+  <data name="TheRequestWillUseTheConfiguredAIProvider"><value>The request will use the configured AI provider.</value></data>
+  <data name="TheControlHandoffRequestExpiredWithoutConfirmation"><value>The control handoff request expired without confirmation.</value></data>
+  <data name="ControlRequestRejectedAnActiveLeaseCannotBeTakenOver"><value>Control request rejected: an active lease cannot be taken over.</value></data>
+  <data name="StartingReceive"><value>Starting receive</value></data>
+  <data name="StartingCWReceiveAndCheckingInterlocks"><value>Starting CW receive and checking interlocks</value></data>
+  <data name="StartAISession"><value>Start AI session</value></data>
+  <data name="AIHistoryClearedTheReplyRemainsEditableAutomaticTXIsOff"><value>AI history cleared. The reply remains editable; automatic TX is off.</value></data>
+  <data name="TheCallCQButtonIsAvailableInSemiAutomaticMode"><value>The Prepare CQ button is available in semi-automatic mode.</value></data>
+  <data name="LocalPolicyWillCheckLengthAddressingAndTXLimits"><value>Local policy will check length, addressing and TX limits.</value></data>
+  <data name="MonitoringIsOff"><value>monitoring is off</value></data>
+  <data name="PowerMustBeBetweenN0AndN255TheStationProfileIsApplied"><value>Power must be between 0 and 255; the station profile is applied automatically.</value></data>
+  <data name="OBSERVINGHandoffRequestExpired"><value>OBSERVING · handoff request expired</value></data>
+  <data name="OBSERVINGControlHandoffRejected"><value>OBSERVING · control handoff rejected</value></data>
+  <data name="OBSERVINGControlIsAvailable"><value>OBSERVING · control is available</value></data>
+  <data name="OBSERVINGControlLeaseLost"><value>OBSERVING · control lease lost</value></data>
+  <data name="Unavailable"><value>Unavailable</value></data>
+  <data name="InvalidResponse"><value>Invalid response</value></data>
+  <data name="NotConnected"><value>not connected</value></data>
+  <data name="ExchangeSentWaitingForTUN73OrSK"><value>Exchange sent. Waiting for TU, 73 or SK.</value></data>
+  <data name="ExchangePrepared"><value>Exchange prepared</value></data>
+  <data name="AddressedReplyDetectedContinuingTheQSO"><value>Addressed reply detected; continuing the QSO</value></data>
+  <data name="RefreshingAgentStatus"><value>Refreshing Agent status</value></data>
+  <data name="WaitingForClosing"><value>Waiting for closing</value></data>
+  <data name="WaitingForExchange"><value>Waiting for exchange</value></data>
+  <data name="WaitingForAPI"><value>waiting for API</value></data>
+  <data name="WaitingForTheNextReceivedFragment"><value>Waiting for the next received fragment.</value></data>
+  <data name="OperationCancelledWhileClosingTheApplication"><value>Operation cancelled while closing the application</value></data>
+  <data name="ReleasingControl"><value>Releasing control</value></data>
+  <data name="StoppingAndRestoringTheRadio"><value>Stopping and restoring the radio</value></data>
+  <data name="STOPPED"><value>STOPPED</value></data>
+  <data name="AReplyCanBePreparedOnlyFromAReceivedMessage"><value>A reply can be prepared only from a received message.</value></data>
+  <data name="CQReplySentWaitingForAnExchangeAddressedToYourCallsign"><value>CQ reply sent. Waiting for an exchange addressed to your callsign.</value></data>
+  <data name="CQReplyPrepared"><value>CQ reply prepared</value></data>
+  <data name="TheReplyIsPreparedInTheTransmitFieldReviewItBeforeSending"><value>The reply is prepared in the transmit field; review it before sending.</value></data>
+  <data name="ErrorOrTimeoutSTOPRestoreRequested"><value>Error or timeout: STOP/restore requested</value></data>
+  <data name="PassiveReceive"><value>Passive receive</value></data>
+  <data name="TransmitApprovedCW"><value>Transmit approved CW</value></data>
+  <data name="ManualSendAction" xml:space="preserve"><value>select Send to transmit.</value></data>
+  <data name="TransmissionCancelledByTheOperator"><value>Transmission cancelled by the operator</value></data>
+  <data name="TransmissionIsAllowedOnlyInsideTheSelectedBandSListedCWSegment"><value>Transmission is allowed only inside the selected band's listed CW segment.</value></data>
+  <data name="ControlHandoffConfirmedByThePreviousOperator"><value>Control handoff confirmed by the previous operator.</value></data>
+  <data name="TransmittingAIReply"><value>Transmitting AI reply</value></data>
+  <data name="TransmittingCQ"><value>Transmitting CQ</value></data>
+  <data name="Reconnecting"><value>Reconnecting…</value></data>
+  <data name="PREPARING"><value>PREPARING</value></data>
+  <data name="PREPARINGAI"><value>PREPARING AI</value></data>
+  <data name="PREPARINGTXWaitingForHardwareConfirmation"><value>PREPARING TX · waiting for hardware confirmation</value></data>
+
+  <data name="GeneralCQCallPrepared"><value>CQ is ready to edit. Press Send when you want to transmit.</value></data>
+  <data name="ReplyToTheReceivedTextPrepared"><value>Reply to the received text prepared.</value></data>
+  <data name="PreparedCWText"><value>Prepared CW text</value></data>
+  <data name="SemiAutomaticUpper"><value>SEMI-AUTOMATIC</value></data>
+  <data name="SemiReplyPrepared" xml:space="preserve"><value>Reply ready. Review the text and select Send.</value></data>
+  <data name="SemiAutomaticModeRecognizedTheManuallySentCQAndIsWaitingFor"><value>Semi-automatic mode recognized the manually sent CQ and is waiting for a reply.</value></data>
+  <data name="AcquiringControl"><value>Acquiring control</value></data>
+  <data name="AfterTheCurrentStepCompletes"><value>After the current step completes.</value></data>
+  <data name="AfterTXLogTheQSOAndRunSTOPRestore"><value>After TX: log the QSO and run STOP/restore.</value></data>
+  <data name="AfterTXReturnToRXAndWaitForAnAddressedReply"><value>After TX: return to RX and wait for an addressed reply.</value></data>
+  <data name="AfterTXReturnToRXAndReceiveTheCorrespondentSRST"><value>After TX: return to RX and receive the correspondent's RST.</value></data>
+  <data name="StartTheNextCQSeriesAfterTheInterval"><value>Start the next CQ series after the interval.</value></data>
+  <data name="AfterTheAPIReply"><value>after the API reply</value></data>
+  <data name="AfterSeparateConfirmationItCanRunABoundedAutomaticExchange"><value>After separate confirmation it can run a bounded automatic exchange.</value></data>
+  <data name="AutomaticSTOPRestoreCompletedAfterTheStartupError"><value>Automatic STOP/restore completed after the startup error.</value></data>
+  <data name="AfterReceivingRSTPrepareAndTransmitTUN73SK"><value>After receiving RST: prepare and transmit TU 73 SK.</value></data>
+  <data name="AfterCheckingAddressingAndQSOContext"><value>After checking addressing and QSO context.</value></data>
+  <data name="AfterChecksObserveTheQuietWindowBeforeTheFirstCQ"><value>After checks: observe the quiet window before the first CQ.</value></data>
+  <data name="AfterChecksContinuouslyListenForAnotherStationSCQ"><value>After checks: continuously listen for another station's CQ.</value></data>
+  <data name="SelectTheCorrespondentOnAReplyOtherwiseReturnToLongReceive"><value>Select the correspondent on a reply; otherwise return to long receive.</value></data>
+  <data name="SelectTheCorrespondentOnAReplyOtherwiseTransmitTheNextCQ"><value>Select the correspondent on a reply; otherwise transmit the next CQ.</value></data>
+  <data name="TransmitTheFirstCQIfTheFrequencyRemainsQuiet"><value>Transmit the first CQ if the frequency remains quiet.</value></data>
+  <data name="TheScenarioContinuesImmediatelyAfterAConfidentDecode"><value>The scenario continues immediately after a confident decode.</value></data>
+  <data name="SemiReplyPlan" xml:space="preserve"><value>Review the suggested reply, edit it if needed and select Send.</value></data>
+  <data name="ReceiveStartedByTheOperator"><value>Receive started by the operator.</value></data>
+  <data name="ReceiveStoppedTheOriginalRadioStateWasRestored"><value>Receive stopped; the original radio state was restored.</value></data>
+  <data name="ReceivingRSTAndCorrespondentDetails"><value>Receiving RST and correspondent details</value></data>
+  <data name="CheckAddressingAndPrepareTheFirstReply"><value>Check addressing and prepare the first reply.</value></data>
+  <data name="ReviewThePreparedText"><value>Review the prepared text</value></data>
+  <data name="CheckTheReplyAgainstLocalCWPolicyThenPermitTX"><value>Check the reply against local CW policy, then permit TX.</value></data>
+  <data name="CheckCWPolicy"><value>Check CW policy</value></data>
+  <data name="ReviewTheSuggestedReplyAndSelectSend"><value>Review the suggested reply and select Send.</value></data>
+  <data name="CheckThatTheCWFrequencyIsClearAndReviewTheSessionParameters"><value>Check that the CW frequency is clear and review the session parameters.</value></data>
+  <data name="CheckThatTheCWFrequencyIsClearReviewTheSettingsAndStart"><value>Check that the CW frequency is clear, review the settings and start the bounded session.</value></data>
+  <data name="CheckFrequencyWPMPOWERAndAIRobotParameters"><value>Check frequency, WPM, POWER and AI robot parameters.</value></data>
+  <data name="CheckTheAIProviderAndBoundedSessionParameters"><value>Check the AI provider and bounded-session parameters.</value></data>
+  <data name="ContinueAIScenario"><value>Continue AI scenario</value></data>
+  <data name="Radio"><value>Radio</value></data>
+  <data name="TheConversationContinuesWithTheCurrentSessionContext"><value>The conversation continues with the current session context.</value></data>
+  <data name="PermissionToSendAddressedCWTextToTheProviderIsOff"><value>Permission to send addressed CW text to the provider is off.</value></data>
+  <data name="AllowAddressedCWTextToBeSentToTheSelectedAIProvider"><value>Allow addressed CW text to be sent to the selected AI provider.</value></data>
+  <data name="RecognizeACallOrFragment"><value>Recognize a call or fragment</value></data>
+  <data name="ManualCWTransmission"><value>Manual CW transmission</value></data>
+  <data name="SessionCompletedRadioRestored"><value>Session completed; radio restored.</value></data>
+  <data name="TheSessionIsNotActiveCheckStatusAndTimeline"><value>The session is not active; check status and timeline.</value></data>
+  <data name="AIRobotSession"><value>AI robot session</value></data>
+  <data name="CQRobotSession"><value>CQ robot session</value></data>
+  <data name="SpeedMustBeAnIntegerFromN6ToN48WPM"><value>Speed must be an integer from 6 to 48 WPM.</value></data>
+  <data name="NextStepsDependOnReceivedCWAndTheAIReply"><value>Next steps depend on received CW and the AI reply.</value></data>
+  <data name="NextStepTransmitRSTAndOperatorDetails"><value>Next step: transmit RST and operator details.</value></data>
+  <data name="ListenAnswerAnotherCQOrSendYourCQSeriesListenAgainQSO"><value>Listen → answer another CQ or send your CQ series → listen again → QSO → STOP.</value></data>
+  <data name="ListenAndReply"><value>Listen and reply</value></data>
+  <data name="ListenForTheFirstRecognizedCQOrACallAddressedToYou"><value>Listen for the first recognized CQ or a call addressed to you.</value></data>
+  <data name="ListenIfTheFrequencyRemainsQuietProceedWithYourOwnCQ"><value>Listen; if the frequency remains quiet, proceed with your own CQ.</value></data>
+  <data name="ManualListeningHint" xml:space="preserve"><value>Receiving. Enter text and select Send.</value></data>
+  <data name="SemiListeningHint" xml:space="preserve"><value>Receiving. You can edit the suggested reply before sending.</value></data>
+  <data name="ListeningBeforeTheFirstCQ"><value>Listening before the first CQ</value></data>
+  <data name="ListeningAndPreparingEditableSuggestions"><value>Listening and preparing editable suggestions.</value></data>
+  <data name="TakeControlOfAgentFirst"><value>Take control of Agent first.</value></data>
+  <data name="SelectAIRobotModeFirst"><value>Select AI robot mode first.</value></data>
+  <data name="SelectQSORobotModeFirst"><value>Select QSO robot mode first.</value></data>
+  <data name="ConfigureTheOperatorProfileFirst"><value>Configure the operator profile first.</value></data>
+  <data name="StopTheActiveOperationFirstItsOperatingModeIsFixedUntilCompletion"><value>Stop the active operation first; its operating mode is fixed until completion.</value></data>
+  <data name="EnableAIRobotInAISettingsFirst"><value>Enable AI robot in AI settings first.</value></data>
+  <data name="SaveTheOperatorCallsignBeforeAIPreview"><value>Save the operator callsign before AI preview.</value></data>
+  <data name="SaveTheOperatorCallsignBeforeEnablingSemiAutomaticMode"><value>Save the operator callsign before enabling semi-automatic mode.</value></data>
+  <data name="TheAICredentialReferenceDoesNotMatchTheSelectedProvider"><value>The AI credential reference does not match the selected provider.</value></data>
+  <data name="PrepareAIReply"><value>Prepare AI reply</value></data>
+  <data name="TheCurrentOperatorRejectedTheControlHandoff"><value>The current operator rejected the control handoff.</value></data>
+  <data name="OnlyAnApprovedReplyCanProceedToAutomaticTX"><value>Only an approved reply can proceed to automatic TX.</value></data>
+  <data name="ControlReleasedDesktopContinuesObserving"><value>Control released; Desktop continues observing.</value></data>
+  <data name="ControlTransferredToThisDesktop"><value>Control transferred to this Desktop.</value></data>
+  <data name="USBAudioInputLevelUpdated"><value>USB audio input level updated.</value></data>
+  <data name="Level"><value>Level: —</value></data>
+  <data name="OnlyAnEditableSuggestionIsGeneratedTXIsNotInvoked"><value>Only an editable suggestion is generated; TX is not invoked.</value></data>
+  <data name="FragmentReceivedButAddressedTUN73OrSKHasNotBeenRecognized"><value>Fragment received, but addressed TU, 73 or SK has not been recognized yet.</value></data>
+  <data name="FragmentReceivedButAnAddressedRSTExchangeHasNotBeenRecognizedYet"><value>Fragment received, but an addressed RST exchange has not been recognized yet.</value></data>
+  <data name="FragmentReceivedButAReplyContainingBothCallsignsHasNotBeenRecognized"><value>Fragment received, but a reply containing both callsigns has not been recognized yet.</value></data>
+  <data name="FragmentReceivedButAConfidentCQWithAValidCallsignHasNot"><value>Fragment received, but a confident CQ with a valid callsign has not been recognized yet.</value></data>
+  <data name="FrequencyMustBeAnIntegerFromN100000ToN500000000Hz"><value>Frequency must be an integer from 100000 to 500000000 Hz.</value></data>
+  <data name="FrequencyAndModeAppliedAudioDecoderRestarted"><value>Frequency and mode applied; audio decoder restarted.</value></data>
+  <data name="QSORobotFrequencyMustBeSpecifiedInHz"><value>QSO robot frequency must be specified in Hz.</value></data>
+  <data name="ADIFUpdated"><value>ADIF updated</value></data>
+  <data name="AgentWillTransmitAndConfirmTheReturnToRX"><value>Agent will transmit and confirm the return to RX.</value></data>
+  <data name="AgentDidNotConfirmFullRadioRestorationAfterTransmission"><value>Agent did not confirm full radio restoration after transmission.</value></data>
+  <data name="AgentConnectsCATConfiguresCWRXAndOpensUSBAudio"><value>Agent connects CAT, configures CW RX and opens USB audio.</value></data>
+  <data name="AgentConfirmedSTOPRestore"><value>Agent confirmed STOP/restore.</value></data>
+  <data name="AgentWillConfirmTheEndOfTransmissionAndReopenAudioReceive"><value>Agent will confirm the end of transmission and reopen audio receive.</value></data>
+  <data name="AIREADY"><value>AI · READY</value></data>
+  <data name="AICOMPLETED"><value>AI · COMPLETED</value></data>
+  <data name="AICORRESPONDENT"><value>AI · CORRESPONDENT</value></data>
+  <data name="AIPREPARINGREPLY"><value>AI · PREPARING REPLY</value></data>
+  <data name="AIReceivesOnlyOperatorApprovedDataTheKeyRemainsInWindowsCredential"><value>AI receives only operator-approved data; the key remains in Windows Credential Manager.</value></data>
+  <data name="AIIsPreparingAReply"><value>AI is preparing a reply</value></data>
+  <data name="AIRobotReady"><value>AI robot ready</value></data>
+  <data name="AudioIsNotConfigured"><value>audio is not configured</value></data>
+  <data name="AudioMonitorIsNotRunning"><value>Audio monitor is not running.</value></data>
+  <data name="AutoTXIsOffRadioRestored"><value>Auto-TX is off; radio restored.</value></data>
+  <data name="AutoTXDisarmedDecodingAndTheOperatorLogContinueRepliesAreNot"><value>Auto-TX disarmed. Decoding and the operator log continue; replies are not transmitted.</value></data>
+  <data name="CATIsNotConfigured"><value>CAT is not configured</value></data>
+  <data name="CATConfirmedTXRXRadioRestored"><value>CAT confirmed TX→RX; radio restored</value></data>
+  <data name="CQIsNotPreparedCWReceiveMustStartSuccessfullyFirst"><value>CQ is not prepared: CW receive must start successfully first.</value></data>
+  <data name="CQSentManuallyListeningForAReplyContainingBothCallsigns"><value>CQ sent manually. Listening for a reply containing both callsigns.</value></data>
+  <data name="CQSentListeningForAReplyAddressedToYourCallsign"><value>CQ sent. Listening for a reply addressed to your callsign.</value></data>
+  <data name="CQPrepared"><value>CQ prepared</value></data>
+  <data name="CQRobotStopped"><value>CQ robot stopped</value></data>
+  <data name="CQRobotIsAllowedOnlyInsideTheListedCWSegment"><value>CQ robot is allowed only inside the listed CW segment.</value></data>
+  <data name="CWSENTReturnToRXNotConfirmed"><value>CW SENT · return to RX not confirmed</value></data>
+  <data name="CWSEQUENCECOMPLETEWaitingForRX"><value>CW SEQUENCE COMPLETE · waiting for RX</value></data>
+  <data name="RadioIsNotConnected"><value>Radio is not connected.</value></data>
+  <data name="QSOCompleted"><value>QSO completed</value></data>
+  <data name="QSOCompletedAndLoggedToADIF"><value>QSO completed and logged to ADIF</value></data>
+  <data name="QSOCompletedResetTheScenarioAndWaitForTheNextCQ"><value>QSO completed. Once it is saved in the logbook, you can prepare a new CQ. An active exchange is kept intact.</value></data>
+  <data name="QSOLoggedWaitingForTheNextCQFromAnotherStation"><value>QSO logged; waiting for the next CQ from another station.</value></data>
+  <data name="QSOLoggedListeningBeforeTheNextCQSeries"><value>QSO logged; listening before the next CQ series.</value></data>
+  <data name="QsoRobotReadyUpper"><value>QSO ROBOT · READY</value></data>
+  <data name="QSORobotCapabilityIsAvailableButTXIsNotArmed"><value>QSO robot capability is available, but TX is not armed</value></data>
+  <data name="QSORobotCapabilityIsUnavailableRestartCWCopilotAgentExe"><value>QSO robot capability is unavailable. Restart CWCopilot.Agent.exe.</value></data>
+  <data name="QSORobotTXIsDisabledOnAgent"><value>QSO robot TX is disabled on Agent</value></data>
+  <data name="RXPASSIVERECEIVE"><value>RX · PASSIVE RECEIVE</value></data>
+  <data name="RXNOTTRANSMITTING"><value>RX · NOT TRANSMITTING</value></data>
+  <data name="RXRECEIVE"><value>RX · RECEIVE</value></data>
+  <data name="RXTEXTNOTREADY"><value>RX · TEXT NOT READY</value></data>
+  <data name="RXSelectCorrespondentAIReplyLocalPolicyTXRXSTOP"><value>RX → select correspondent → AI reply → local policy → TX → RX → STOP.</value></data>
+  <data name="SQLMustBeAnIntegerFromN0ToN255"><value>SQL must be an integer from 0 to 255.</value></data>
+  <data name="STOPAcceptedByAgent"><value>STOP accepted by Agent.</value></data>
+  <data name="TXTRANSMITTING"><value>TX · TRANSMITTING</value></data>
+  <data name="TXONAIR"><value>TX · ON AIR</value></data>
+  <data name="TXCOMPLETECATConfirmedReturnToRX"><value>TX COMPLETE · CAT confirmed return to RX</value></data>
+  <data name="TXSTOPPEDRestoring"><value>TX STOPPED · restoring</value></data>
+  <data name="TXSTOPPEDCATConfirmedReturnToRX"><value>TX STOPPED · CAT confirmed return to RX</value></data>
+  <data name="TXREJECTEDTransmissionNotConfirmed"><value>TX REJECTED · transmission not confirmed</value></data>
+  <data name="TXINTERRUPTEDRadioRestorationNotConfirmed"><value>TX INTERRUPTED · radio restoration not confirmed</value></data>
+  <data name="TXINTERRUPTEDRunningSTOPRestore"><value>TX INTERRUPTED · running STOP/restore</value></data>
+  <data name="TXWatchdogExceededTheEstimatedDeadlineAndRequestedSTOPRestore"><value>TX watchdog exceeded the estimated deadline and requested STOP/restore.</value></data>
+  <data name="BandRestored"><value>Loaded {0} settings. Apply them in the receive panel to retune.</value></data>
+  <data name="BandSuggested"><value>Selected {0}. Check the frequency and apply it in the receive panel.</value></data>
+  <data name="WaitNextFragmentFrom"><value>Wait for the next fragment from {0}.</value></data>
+  <data name="CqSeriesPostponed"><value>Activity detected; CQ series {0} postponed</value></data>
+  <data name="ListeningBeforeCqSeries"><value>Series {0}: listening before the next CQ calls</value></data>
+  <data name="TransmittingCqInSeries"><value>Transmitting CQ {0}/{1} · series {2}</value></data>
+  <data name="CqSentWaitingReply"><value>CQ {0}/{1} sent · series {2}; waiting for a reply</value></data>
+  <data name="NextCqCountdown"><value>Next step: CQ {0}/{1} in {2} s.</value></data>
+  <data name="ReplyOrNextCqCountdown"><value>Start a QSO on reply; otherwise CQ {0}/{1} in {2} s.</value></data>
+  <data name="ReplyOrListenBeforeSeries"><value>Start a QSO on reply; otherwise listen again before series {0}.</value></data>
+  <data name="ControlAcquiredUntil"><value>Control acquired until {0}.</value></data>
+  <data name="ControlYouUntil"><value>CONTROL · you · until {0}</value></data>
+  <data name="ControlClientUntil"><value>CONTROL · {0} · until {1}</value></data>
+  <data name="ObservingControlledBy"><value>OBSERVING · controlled by {0} · {1}</value></data>
+  <data name="ControlHandoffRequested"><value>Control handoff requested from {0}; request valid until {1}.</value></data>
+  <data name="ControlTransferredTo"><value>Control transferred to {0}; the new owner must confirm receipt.</value></data>
+  <data name="ReceiveActiveInput"><value>Receive active · {0}</value></data>
+  <data name="AiProviderReady"><value>{0} is ready for an addressed message. Automatic exchange starts only after AI robot is started and armed.</value></data>
+  <data name="SessionStopped"><value>Session stopped: {0}</value></data>
+  <data name="AiRobotFinished"><value>AI robot completed: outcome={0}, tx={1}.</value></data>
+  <data name="CqRobotFinished"><value>CQ robot completed: outcome={0}, tx={1}.</value></data>
+  <data name="CharactersSentRadioRestored"><value>{0} characters sent; CAT confirmed TX→RX; radio restored.</value></data>
+  <data name="TrafficCopied"><value>{0} message copied to clipboard.</value></data>
+  <data name="ConfirmControlHandoffTitle"><value>Transfer control?</value></data>
+  <data name="ConfirmControlHandoffBody"><value>Client “{0}” is requesting control of the radio.&#xA;&#xA;If confirmed, Agent will stop receive/transmit, disarm the robot, restore a safe radio state and transfer control to this client.</value></data>
+  <data name="SimulatorExecutableNotFound"><value>CWCopilot.Desktop.exe could not be located.</value></data>
+  <data name="RestartFailedBody"><value>The profile was saved, but Desktop could not restart automatically.&#xA;&#xA;{0}</value></data>
+  <data name="RestartCwcopilotTitle"><value>Restart CWCopilot</value></data>
+
+  
+  <data name="ConfirmQsoRobotTitle"><value>ARM QSO robot</value></data>
+  <data name="ConfirmQsoRobotBody"><value>QSO robot will make real automatic transmissions without confirming each one.&#xA;&#xA;Strategy: {0}&#xA;Frequency: {1} MHz&#xA;Speed: {2} WPM&#xA;Timing: {3}&#xA;RF power: {4} of 255&#xA;{5}Session: up to {6} s&#xA;&#xA;The whole session is limited to {7} TX. Agent grants hardware windows of at most five TX and five minutes. At a normal timeout or limit, auto-TX is disarmed while passive RX and the operator log continue. STOP fully stops and restores the radio.&#xA;&#xA;Have you checked that the permitted CW frequency is clear, the TX antenna is connected for this band and the amplifier is off?</value></data>
+  <data name="ConfirmQsoRobotSimulationBody"><value>This session uses Virtual Ether. Every CW transmission is simulated: no radio hardware is keyed and real RF transmission is impossible.&#xA;&#xA;Strategy: {0}&#xA;Frequency: {1} MHz&#xA;Speed: {2} WPM&#xA;Timing: {3}&#xA;Simulated RF power: {4} of 255&#xA;{5}Session: up to {6} s&#xA;&#xA;The session is limited to {7} simulated TX events. STOP immediately ends automatic simulation and returns the virtual station to receive.&#xA;&#xA;Start this virtual QSO-robot session?</value></data>
+  <data name="ConfirmQsoRobotCqDetails"><value>CQ calls per series: up to {0}&#xA;Quiet period before first CQ: {1} s&#xA;Reply wait: {2} s&#xA;RX between CQ series: {3} s&#xA;</value></data>
+  <data name="ConfirmQsoRobotNoOwnCq"><value>Own CQ calls: disabled by this strategy&#xA;</value></data>
+  <data name="ConfirmAiRobotTitle"><value>ARM AI robot</value></data>
+  <data name="AutomaticCorrespondent"><value>automatic selection from the first CQ/call</value></data>
+  <data name="ConfirmAiRobotBody"><value>AI robot will transmit real CW replies without confirming each message.&#xA;&#xA;Provider: {0}&#xA;Correspondent: {1}&#xA;Frequency: {2} MHz&#xA;Speed: {3} WPM&#xA;Timing: {4}&#xA;RF power: {5} of 255&#xA;Session: up to {6} s&#xA;Replies: up to {7}&#xA;&#xA;Every reply passes local length, duration and addressing limits. On an error, limit or STOP, Agent disarms TX and restores the radio.&#xA;&#xA;Have you checked that the CW frequency is clear, the TX antenna is connected for this band and the selected AI data-sharing permissions are correct?</value></data>
+  <data name="ClipboardBusy"><value>The clipboard is currently busy in another application. Try copying again.</value></data>
+  <data name="CopyFailedTitle"><value>Copy failed</value></data>
+  <data name="YandexModelUriHint"><value>For YandexGPT enter the full URI: gpt://&lt;folder-id&gt;/yandexgpt-lite</value></data>
+  <data name="ProviderModelIdHint"><value>Enter the model identifier in the selected provider's format.</value></data>
+  <data name="AiNetworkNotUsed"><value>The network is not used.</value></data>
+  <data name="AiEffectiveRequest"><value>Effective generation request: {0}</value></data>
+  <data name="AiInvalidBaseUrl"><value>Enter a valid API base URL.</value></data>
+  <data name="Loading"><value>Loading…</value></data>
+  <data name="LoadingTheActiveStation"><value>Loading the active station…</value></data>
+  <data name="LocalValuesAreNeverIncludedInThePublicRepository"><value>Local values are never included in the public repository.</value></data>
+  <data name="TheSelectedAPIConnectionHasNotBeenTestedYet"><value>The selected API connection has not been tested yet.</value></data>
+  <data name="NoKeyIsRequired"><value>No key is required.</value></data>
+  <data name="TheOfflineTestHasNotBeenRunYet"><value>The offline test has not been run yet.</value></data>
+  <data name="EvenMachineTimingWithoutPausesOrSpeedDrift"><value>Even machine timing without pauses or speed drift.</value></data>
+  <data name="USBAudioInputIsNotConfigured"><value>USB audio input is not configured</value></data>
+  <data name="OptionalKeySaved"><value>Optional key saved.</value></data>
+  <data name="KeySavedInWindowsCredentialManager"><value>Key saved in Windows Credential Manager.</value></data>
+  <data name="YourAPIKeyIsRequired"><value>Your API key is required.</value></data>
+  <data name="SavedUSBAudioInput"><value>Saved USB audio input</value></data>
+  <data name="SelectTheCOMPortAndUSBAudioInputNearAgent"><value>Select the COM port and USB audio input near Agent.</value></data>
+  <data name="AISettingsSavedTheUserKeyIsStoredInWindowsCredentialManager"><value>AI settings saved; the user key is stored in Windows Credential Manager.</value></data>
+  <data name="AIHistoryMustContainFromN1ToN20Turns"><value>AI history must contain from 1 to 20 turns.</value></data>
+  <data name="OperationCancelled"><value>Operation cancelled</value></data>
+  <data name="CWSpeedMustBeAnIntegerFromN6ToN48WPM"><value>CW speed must be an integer from 6 to 48 WPM.</value></data>
+  <data name="CATSpeedMustBeFromN300ToN921600"><value>CAT speed must be from 300 to 921600.</value></data>
+  <data name="NotificationDestinationDefaultName"><value>Destination {0}</value></data>
+  <data name="NotificationDraftChanged"><value>Changes were applied to the draft. Select Save to commit them.</value></data>
+  <data name="NotificationTestDelivered"><value>Synthetic notification delivered. Radio and TX were not used.</value></data>
+  <data name="NotificationTestFailed"><value>Test was not delivered: {0}.</value></data>
+  <data name="NotificationNoActiveDestination"><value>no active destination</value></data>
+  <data name="StationProfilesRequireControl"><value>Take control in the main window before changing station profiles.</value></data>
+  <data name="StationProfilesMaximum"><value>A maximum of 32 station profiles is allowed.</value></data>
+  <data name="StationProfileCannotDeleteOnly"><value>The only station profile cannot be deleted.</value></data>
+  <data name="StationProfileDeleteBody"><value>Delete profile “{0}” when saving?</value></data>
+  <data name="StationProfileDeleteTitle"><value>Delete station profile</value></data>
+  <data name="StationProfileDetails"><value>Callsign: {0} · CAT and audio: {1}</value></data>
+  <data name="NotSet"><value>not set</value></data>
+  <data name="Configured"><value>configured</value></data>
+  <data name="TrainingRadioModel"><value>{0} simulator</value></data>
+  <data name="X6100CapabilitySummary"><value>CAT controls the X6100. Select its USB input for reception and its USB output for CW transmission. USB-CW uses simplex.</value></data>
+  <data name="StationWillBeActive"><value>This station will be active after saving.</value></data>
+  <data name="StationRemainsActive"><value>After saving, the active station remains: {0}.</value></data>
+  <data name="SelectActiveStation"><value>Select an active station.</value></data>
+  <data name="StationNameLength"><value>Station name must contain from 1 to 80 characters.</value></data>
+  <data name="StationNamesUnique"><value>Station profile names must be unique.</value></data>
+  <data name="ConnectionCannotDeleteOnly"><value>The only connection node cannot be deleted.</value></data>
+  <data name="ConnectionDeleteBody"><value>Delete node “{0}”?&#xA;&#xA;Agent settings and the log near the radio will not be deleted.</value></data>
+  <data name="ConnectionDeleteTitle"><value>Delete connection node</value></data>
+  <data name="DeleteApiKeyBody"><value>Delete the saved API key for the selected provider? This is a separate irreversible action; Cancel cannot restore it.</value></data>
+  <data name="DeleteApiKeyTitle"><value>Delete API key</value></data>
+  <data name="ConnectionSavedRestart"><value>Connection settings saved. They will be applied after Desktop restarts.</value></data>
+  <data name="StartupFailedBody"><value>CWCopilot could not start.&#xA;&#xA;{0}&#xA;&#xA;Details were saved in the private diagnostics directory.</value></data>
+  <data name="StartupFailedTitle"><value>CWCopilot startup error</value></data>
+  <data name="CrashReportWriteFailed"><value>The crash report could not be written.</value></data>
+  <data name="CrashReportSaved"><value>A sanitized crash report was saved in local/diagnostics.</value></data>
+  <data name="FatalUiErrorBody"><value>CWCopilot encountered an unhandled interface error and will close.&#xA;&#xA;{0}&#xA;&#xA;{1}</value></data>
+  <data name="FatalUiErrorTitle"><value>CWCopilot fatal error</value></data>
+  <data name="AgentProtocolRole"><value>{0} · protocol {1} · role {2}</value></data>
+  <data name="DeviceNotConnected"><value>{0} · not connected</value></data>
+  <data name="AudioMonitoringOff"><value>{0} · monitoring is off</value></data>
+  <data name="SavedHardwareSummary"><value>{0} · {1} · USB audio saved</value></data>
+  <data name="OperationCompleted"><value>{0}: completed</value></data>
+  <data name="StationSummary"><value>Station: {0} · {1}</value></data>
+  <data name="LoadingSettings"><value>Loading settings</value></data>
+  <data name="CWCopilotOfflineTest"><value>CWCopilot offline test</value></data>
+  <data name="OllamaLocal"><value>Ollama (local)</value></data>
+  <data name="LMStudioLocal"><value>LM Studio (local)</value></data>
+  <data name="LlamaCppServerLocal"><value>llama.cpp server (local)</value></data>
+  <data name="OtherOpenAICompatibleServer"><value>Other OpenAI-compatible server</value></data>
+  <data name="TransmitDurationProgress"><value>{0} / {1} s</value></data>
+  <data name="OfflineProviderReadyAutomaticExchangeStartsOnlyAfterAIRobotIsStarted"><value>Offline provider ready. Automatic exchange starts only after AI robot is started and armed.</value></data>
+  <data name="ConnectionLocalSimulationMode"><value>Virtual station — Simulator runs on this computer</value></data>
+  <data name="ConnectionRemoteSimulationMode"><value>Remote virtual station — Simulator runs over the network</value></data>
+  <data name="LegacySimulationConnectionRequiresReconfiguration"><value>This legacy Simulator connection must be replaced with the address of a normal Virtual Agent. Select Local or Remote, verify the Agent URL, then save.</value></data>
+  <data name="AccessToken"><value>Access token</value></data>
+  <data name="SimulatorRequiresVirtualStationTitle"><value>Virtual station required</value></data>
+  <data name="SimulatorRequiresVirtualStationHeading"><value>The test correspondent needs a virtual radio</value></data>
+  <data name="SimulatorRequiresVirtualStationBody"><value>The current Agent controls a real radio. Select a virtual station to open the test correspondent controls.</value></data>
+  <data name="ChooseVirtualStation"><value>Choose virtual station</value></data>
+  <data name="StartupSimulatorExecutableMissing"><value>The packaged Simulator executable is missing.</value></data>
+  <data name="StartupStartingLocalSimulator"><value>Starting the local Simulator…</value></data>
+  <data name="SimulatorControlConnecting"><value>Connecting to the Simulator controls…</value></data>
+  <data name="DefaultVirtualStationName"><value>Virtual station</value></data>
+  <data name="StationTransportRemote"><value>{0} · {1} · remote</value></data>
+  <data name="StationTransportLocal"><value>{0} · {1} · local</value></data>
+  <data name="SavingProfile"><value>Saving profile</value></data>
+  <data name="SavingCwStyle"><value>Saving CW style</value></data>
+  <data name="SavingAiSettings"><value>Saving AI settings</value></data>
+  <data name="DeletingAiKey"><value>Deleting AI key</value></data>
+  <data name="RunningAiOfflineTest"><value>Running AI offline test</value></data>
+  <data name="TestingAiConnection"><value>Testing AI connection</value></data>
+  <data name="AiOfflineAuditSummary"><value>Policy: {0}; network: {1}; TX: unavailable; {2} chars; {3:0.0} s; shared profile fields: {4}.</value></data>
+  <data name="AiConnectionTestSummary"><value>{0}: connection works; {1:0.0} s, reply received ({2} chars). TX was not used.</value></data>
+  <data name="RadioComPortNotConfigured"><value>{0}: COM port is not configured</value></data>
+  <data name="NewStation"><value>New station</value></data>
+  <data name="NewStationNumber"><value>New station {0}</value></data>
+  <data name="StationNumber"><value>Station {0}</value></data>
+  <data name="DigestIntervalLabel"><value>Digest interval</value></data>
+  <data name="MinimumIntervalLabel"><value>Minimum interval</value></data>
+  <data name="FrequencyUnknown"><value>frequency unknown</value></data>
+  <data name="ControlHandoffAwaitingReply"><value>HANDOFF REQUEST · awaiting {0}</value></data>
+  <data name="SimulationCorrespondentExplanation"><value>This is the other station. CW transmitted here is received by the main CWCopilot window, which remains your station. Both windows can be used at the same time; no real radio or PTT is involved.</value></data>
+  <data name="VirtualCorrespondent"><value>Virtual correspondent</value></data>
+  <data name="CorrespondentStation"><value>Correspondent station</value></data>
+  <data name="CorrespondentReady"><value>Ready to transmit</value></data>
+  <data name="CorrespondentTransmitting"><value>Transmitting CW · {0:0}% · {1:0.0} s total</value></data>
+  <data name="CorrespondentPaused"><value>Scenario paused</value></data>
+  <data name="CorrespondentUnavailable"><value>Simulator unavailable</value></data>
+  <data name="ScenarioGeneratedCw"><value>Scenario-generated CW</value></data>
+  <data name="CorrespondentTransmissionText"><value>Correspondent transmission text</value></data>
+  <data name="TransmitVirtualCw"><value>Transmit CW</value></data>
+  <data name="StartCorrespondentScenario"><value>Start correspondent scenario</value></data>
+  <data name="EventSimulationRxStarted"><value>Synthetic CW signal is on air.</value></data>
+  <data name="EventSimulationRxCompleted"><value>Synthetic CW signal completed.</value></data>
+  <data name="EventSimulationRxCancelled"><value>Synthetic CW signal cancelled.</value></data>
+  <data name="EventSimulationRxDecoded"><value>Synthetic CW message decoded.</value></data>
+  <data name="SimulationCorrespondentWpm"><value>Correspondent WPM</value></data>
+  <data name="SimulationAutomaticReplies"><value>Automatic replies</value></data>
+  <data name="SimulationCorrespondentCallsignInvalid"><value>The synthetic correspondent callsign must contain 3–16 ASCII letters, digits or '/'.</value></data>
+  <data name="SimulationCorrespondentWpmInvalid"><value>Correspondent speed must be between 5 and 60 WPM.</value></data>
+  <data name="QsoSuggestionCallCq"><value>CQ is ready to edit. Press Send when you want to transmit.</value></data>
+  <data name="QsoSuggestionAnswerCq"><value>A CQ and caller callsign were detected. A reply is ready.</value></data>
+  <data name="QsoSuggestionSendExchange"><value>Your callsign was found in the received text. RST and profile data are ready.</value></data>
+  <data name="QsoSuggestionCloseQso"><value>The closing exchange is ready.</value></data>
+  <data name="CqRobotArmingCancelled"><value>CQ robot arming was cancelled by the operator.</value></data>
+  <data name="AiRobotArmingCancelled"><value>AI robot arming was cancelled by the operator.</value></data>
+  <data name="QsoRobotCqPlan"><value>1. Listen to the frequency; the first CQ is allowed after {0} seconds of quiet.&#xA;2. On another station's CQ, immediately prepare a reply and conduct a QSO.&#xA;3. If the frequency remains quiet, transmit up to {1} CQ calls and wait {2} seconds after each.&#xA;4. If there is no reply, listen again for {3} seconds, then start a new CQ series.&#xA;5. After each QSO, resume waiting; end auto-TX only on STOP, an interlock, or the session limit.</value></data>
+  <data name="QsoRobotReplyOnlyPlan"><value>1. Continuously listen to and decode the frequency; own CQ is disabled.&#xA;2. Automatically conduct a standard QSO after another station's CQ.&#xA;3. Log the QSO to ADIF and resume waiting for the next CQ.&#xA;4. End auto-TX only on STOP, an interlock, or the session limit.</value></data>
+  <data name="RobotPassiveResult"><value>Result: {0}. Auto-TX disarmed; CAT and USB audio receive remain active.</value></data>
+  <data name="RobotRestoredResult"><value>Result: {0}. STOP/restore completed; the audit contains metadata only.</value></data>
+  <data name="CqRobotDisarmedAudit"><value>CQ robot disarmed: outcome={0}, tx={1}; passive RX continues.</value></data>
+  <data name="AiRobotNotReady"><value>AI robot is not ready: {0}</value></data>
+  <data name="ListenOnlyFor"><value>Listen only for {0}.</value></data>
+  <data name="AiRobotOwnCqPlanLine"><value>2. If the frequency remains quiet, send up to {0} CQ calls per series and return to RX.</value></data>
+  <data name="AiRobotNoOwnCqPlanLine"><value>2. Do not transmit own CQ; wait for another station's call.</value></data>
+  <data name="AiRobotPlan"><value>1. Listen to and decode CW.&#xA;{0}&#xA;3. Select one correspondent for the current conversation.&#xA;4. Generate replies through {1}; apply the local CW policy.&#xA;5. Transmit no more than {2} AI replies and return to RX after each one.&#xA;6. On STOP, error, limit, or timeout, disarm TX and restore the radio.</value></data>
+  <data name="AiRobotResult"><value>Result: {0}; replies transmitted: {1}.</value></data>
+  <data name="UsbAudioSaved"><value>USB audio saved</value></data>
+  <data name="CwTextLength"><value>CW text must contain from 1 to {0} characters.</value></data>
+  <data name="CwMaximumDuration"><value>Estimated CW duration must not exceed {0} seconds.</value></data>
+  <data name="CqRobotLimits"><value>Check limits: WPM 6–48, power 0–255, CQ 1–3, quiet 0–3600, reply 5–120, pause 5–7200, and session 30–28800 seconds.</value></data>
+  <data name="AiRobotLimits"><value>Check the CW frequency and robot settings. Use 6–48 WPM, power 0–255, session 30–28800 s, 1–{0} replies, 1–3 CQ calls, quiet 0–3600 s, reply wait 5–120 s and cycle 5–7200 s. Leave the callsign empty for periodic CQ.</value></data>
+  <data name="AiReplyLimitLabel"><value>Replies (1–{0})</value></data>
+  <data name="RobotRemainingSeconds"><value> · {0:0} s remaining</value></data>
+  <data name="QsoRobotActiveState"><value>QSO ROBOT ACTIVE · {0}{1}</value></data>
+  <data name="NextCqWithoutCountdown"><value>Next step: CQ {0}/{1}.</value></data>
+  <data name="ReplyOrNextCqWithoutCountdown"><value>On reply, start QSO; otherwise CQ {0}/{1}.</value></data>
+  <data name="AiRobotTransmittingCq"><value>AI robot is transmitting CQ</value></data>
+  <data name="AiRobotTransmitting"><value>AI robot is transmitting</value></data>
+  <data name="AiTxInterruptedRestoreNotConfirmed"><value>AI TX INTERRUPTED · radio restoration not confirmed</value></data>
+  <data name="AiTxCompleteRxConfirmed"><value>AI TX COMPLETE · CAT confirmed return to RX</value></data>
+  <data name="AiCwSentRxNotConfirmed"><value>AI CW SENT · return to RX not confirmed</value></data>
+  <data name="AiRobotTxRxConfirmed"><value>AI robot · TX→RX confirmed</value></data>
+  <data name="AiRobotRestoreNotConfirmed"><value>AI robot · radio restoration not confirmed</value></data>
+  <data name="RestoreClosingFailed"><value>Restore was not confirmed while closing: {0}</value></data>
+  <data name="ControlLost"><value>Control lost: {0}</value></data>
+  <data name="HandoffResultFailed"><value>Could not obtain the handoff result: {0}</value></data>
+  <data name="HandoffFailed"><value>Control handoff did not complete: {0}</value></data>
+  <data name="QsoAssistantRejectedFragment"><value>The QSO assistant rejected the fragment: {0}</value></data>
+  <data name="LocalPolicyNoTxText"><value>Local policy did not prepare TX text: {0}.</value></data>
+  <data name="TxControlEstimate"><value>TX control: estimated signal duration {0:F1} s; emergency limit {1:F1} s</value></data>
+  <data name="TxControlElapsed"><value>TX control: elapsed {0:F1} s; emergency STOP in {1:F1} s</value></data>
+  <data name="QsoRobotTxRxConfirmed"><value>QSO robot · TX→RX confirmed</value></data>
+  <data name="QsoRobotRestoreNotConfirmed"><value>QSO robot · radio restoration not confirmed</value></data>
+  <data name="QsoLogCount"><value>{0} QSO · ADIF</value></data>
+  <data name="WorkedBeforeBadge"><value>WORKED</value></data>
+  <data name="WorkedBeforeReason"><value>{1}</value></data>
+  <data name="WorkedBeforeReasonAt"><value>{1} · {2:MM/dd HH:mm}</value></data>
+  <data name="WorkedBeforeReservedBadge"><value>IN USE</value></data>
+  <data name="WorkedBeforeReservedReason"><value>{1} · another automatic session</value></data>
+  <data name="WorkedBeforeOtherBandBadge"><value>OTHER BAND</value></data>
+  <data name="WorkedBeforeOtherBandReason"><value>{1} → current {2}</value></data>
+  <data name="UnknownBand"><value>unknown band</value></data>
+  <data name="SemiWorkedBeforeWarning"><value>{0} was already worked on {1}. The reply is prepared for review; sending it is an explicit operator override.</value></data>
+  <data name="SemiWorkedBeforeTimeline"><value>Worked-before warning for {0} on {1}; semi-automatic override remains available.</value></data>
+  <data name="WorkedBeforeWindowLabel"><value>Worked-before window, hours</value></data>
+  <data name="WorkedBeforeWindowHint"><value>Automatic modes skip the same normalized callsign on the same band during this window. Zero disables persisted history; current-session protection remains active.</value></data>
+  <data name="WorkedBeforeWindowInvalid"><value>Worked-before window must be between 0 and 8760 hours.</value></data>
+  <data name="RobotWorkedBeforeSkipped"><value>Skipped {0} on {1}: this station was already worked on this band.</value></data>
+  <data name="RepeatedQsoPolicy"><value>Repeated QSO policy</value></data>
+  <data name="SavingOperatingPreferences"><value>Saving operating preferences</value></data>
+  <data name="StopAfterCurrentQso"><value>Stop after current QSO</value></data>
+  <data name="StopAfterCurrentQsoRequested"><value>Stop after current QSO requested</value></data>
+  <data name="StopAfterCurrentQsoCompleted"><value>Soft stop completed</value></data>
+  <data name="RobotWillStopAfterCurrentQso"><value>The robot will finish the current QSO, return to RX, and stop without selecting a new correspondent.</value></data>
+  <data name="RobotRetryAndCooldown"><value>Robot retries and cooldown</value></data>
+  <data name="ExchangeTimeoutSeconds"><value>Exchange timeout, seconds</value></data>
+  <data name="ClosingTimeoutSeconds"><value>Closing timeout, seconds</value></data>
+  <data name="MaximumPhaseRetries"><value>Retries per phase</value></data>
+  <data name="CooldownSeconds"><value>Cooldown, seconds</value></data>
+  <data name="RobotRetrySettingsHint"><value>Corrupt or foreign decodes do not reset a phase timer. After the retry limit, the robot enters RX cooldown and safely restarts listening.</value></data>
+  <data name="RobotRetrySettingsInvalid"><value>Exchange and closing timeouts must be 5–300 seconds, retries 0–5, and cooldown 1–300 seconds.</value></data>
+  <data name="WaitingForCorrespondentExchange"><value>Waiting for the correspondent's exchange</value></data>
+  <data name="WaitingForCorrespondentClosing"><value>Waiting for the correspondent's closing</value></data>
+  <data name="RepeatingCurrentQsoPhase"><value>Repeating the current QSO phase</value></data>
+  <data name="WaitingAfterQsoPhaseRetry"><value>Waiting after the QSO phase retry</value></data>
+  <data name="RobotCooldown"><value>RX cooldown</value></data>
+  <data name="WaitForExchangeOrRepeatCurrentPhase"><value>Wait for a valid addressed exchange; repeat this phase only when its timer expires.</value></data>
+  <data name="WaitForClosingOrRepeatCurrentPhase"><value>Wait for a valid addressed closing; repeat this phase only when its timer expires.</value></data>
+  <data name="AfterRetryReturnToRXAndContinueTheSamePhase"><value>After the retry, return to RX and continue the same phase.</value></data>
+  <data name="WaitForValidAddressedResponseBeforeRetryLimit"><value>Wait for a valid addressed response before the bounded retry limit.</value></data>
+  <data name="AfterCooldownReturnToSafeListening"><value>After cooldown, return to safe listening.</value></data>
+  <data name="RepeatCurrentQsoPhase"><value>Repeat the current QSO phase</value></data>
+  <data name="OnlyIfThePhaseTimerExpires"><value>Only if the current phase timer expires without a valid addressed response.</value></data>
+  <data name="EnterSafeCooldown"><value>Enter safe RX cooldown</value></data>
+  <data name="AfterTheConfiguredRetryLimit"><value>After the configured retry limit is exhausted.</value></data>
+  <data name="IfExhausted"><value>If exhausted</value></data>
+  <data name="TheSamePhaseDeadlineStartsAgain"><value>The same bounded phase deadline starts again.</value></data>
+  <data name="AutomaticRepliesArePausedToPreventAnImmediateRepeat"><value>Automatic replies are paused to prevent an immediate repeat.</value></data>
+  <data name="CooldownExchangeRetriesExhausted"><value>No addressed exchange was received after all retries. Automatic TX is paused before listening restarts.</value></data>
+  <data name="CooldownClosingRetriesExhausted"><value>No addressed QSO closing confirmation was received after all retries. Automatic TX is paused before listening restarts.</value></data>
+  <data name="CooldownQsoRetriesExhausted"><value>No valid addressed response was received after all retries. Automatic TX is paused before listening restarts.</value></data>
+  <data name="CooldownDuplicatePrevented"><value>{0} on {1} was skipped to prevent a duplicate QSO. The robot remains in RX during this pause.</value></data>
+  <data name="CooldownAfterSuccessfulQso"><value>The QSO was completed and logged. A short RX pause prevents an immediate duplicate contact.</value></data>
+  <data name="ReturnToSafeListening"><value>Return to safe listening</value></data>
+  <data name="NoAutomaticTXOccursDuringCooldown"><value>No automatic TX occurs during cooldown.</value></data>
+  <data name="TheScenarioRestartsFromListening"><value>The scenario restarts from listening.</value></data>
+  <data name="OnCompletion"><value>On completion</value></data>
+  <data name="CompleteCurrentQso"><value>Complete the current QSO</value></data>
+  <data name="NoNewCorrespondentWillBeSelected"><value>No new correspondent will be selected.</value></data>
+  <data name="CurrentQso"><value>Current QSO</value></data>
+  <data name="AutomaticTXWillBeDisarmed"><value>Automatic TX will be disarmed.</value></data>
+  <data name="AiRobotConfigurationRequired"><value>AI setup required</value></data>
+  <data name="OpenAiSettings"><value>Open AI settings</value></data>
+  <data name="AiRobotModelMissing"><value>Select the exact model identifier in AI settings.</value></data>
+  <data name="AiRobotCredentialMissing"><value>Save the API key for the selected provider in AI settings.</value></data>
+  <data name="AiRobotEndpointMissing"><value>Specify the local or custom provider endpoint in AI settings.</value></data>
+  <data name="QsoCompletionBannerTitle"><value>QSO COMPLETED</value></data>
+  <data name="QsoCompletionBannerTitleWithCallsign"><value>QSO WITH {0} COMPLETED</value></data>
+  <data name="QsoCompletionLoggedDetail"><value>Returned to RX and logged to ADIF. The transmit field was cleared to prevent an accidental duplicate.</value></data>
+  <data name="QsoCompletionNotLoggedDetail"><value>Returned to RX. ADIF logging failed; the transmit field was cleared to prevent an accidental duplicate.</value></data>
+  <data name="QsoCompletionLoggedRobotListening"><value>Returned to RX and logged to ADIF. The robot is in a short closing guard before continuing to listen.</value></data>
+  <data name="RepeatedClosingDetected"><value>The correspondent repeated 73/SK, probably because the previous closing was not received. One closing reply is prepared; ADIF will not be duplicated.</value></data>
+  <data name="RepeatedClosingSentStillListening"><value>The repeated closing was sent without creating another ADIF record. Returned to RX.</value></data>
+  <data name="Repeated73WillReceiveOneClosingReply"><value>The completed exchange is protected from duplicate logging. A repeated addressed 73/SK can receive one closing acknowledgement during the guard interval.</value></data>
+  <data name="AiReplyNotSent"><value>AI · REPLY NOT SENT</value></data>
+  <data name="AiReplyRejectedByLocalPolicy"><value>The provider replied, but the local CW safety policy rejected the text.</value></data>
+  <data name="AiPolicyEmptyReply"><value>The AI provider returned an empty reply. Nothing was transmitted; listening continues.</value></data>
+  <data name="AiPolicyBodyTooLong"><value>The AI reply is longer than the permitted CW body. Nothing was transmitted; listening continues.</value></data>
+  <data name="AiPolicyUnsupportedCharacter"><value>The AI reply contains characters that cannot be sent safely as configured CW. Nothing was transmitted.</value></data>
+  <data name="AiPolicyUnexpectedCallsign"><value>The AI reply contains a callsign outside the expected envelope. It was not transmitted to avoid incorrect addressing.</value></data>
+  <data name="AiPolicyMessageTooLong"><value>The complete addressed AI reply exceeds the message limit. Nothing was transmitted.</value></data>
+  <data name="AiPolicyMessageNotCwSafe"><value>The AI reply could not be converted to a safe CW keying plan. Nothing was transmitted.</value></data>
+  <data name="AiPolicyDurationTooLong"><value>The AI reply would keep TX active longer than allowed. Nothing was transmitted.</value></data>
+  <data name="AiPolicyNotAddressed"><value>The decoded fragment is not confidently addressed to the current AI QSO. Listening continues.</value></data>
+  <data name="AiPolicyGenericRejection"><value>The AI reply did not pass the local CW policy. Nothing was transmitted; see the diagnostic audit code.</value></data>
+  <data name="AiRobotControlRoleRequired"><value>This connection is not allowed to run a robot. Connect with the Robot role or change the trusted-LAN Agent access policy.</value></data>
+  <data name="ProductStartupTitle" xml:space="preserve"><value>CWCopilot — startup</value></data>
+  <data name="ProductTrainingRoom" xml:space="preserve"><value>Training airwaves</value></data>
+  <data name="ProductTrainingHeading" xml:space="preserve"><value>Real CW. Virtual airwaves.</value></data>
+  <data name="ProductTrainingExplanation" xml:space="preserve"><value>The normal radio, decoder and logbook use virtual audio. You may use your own callsign; it stays in private storage and is transmitted to participants in this room.</value></data>
+  <data name="ProductCreateOrJoin" xml:space="preserve"><value>Create or join airwaves</value></data>
+  <data name="ProductSecondStation" xml:space="preserve"><value>Open a second station</value></data>
+  <data name="ProductSecondStationOpening" xml:space="preserve"><value>Opening another station with its own callsign, settings and training logbook.</value></data>
+  <data name="ProductConditions" xml:space="preserve"><value>Airwave conditions</value></data>
+  <data name="ProductCleanSignal" xml:space="preserve"><value>Clean signal</value></data>
+  <data name="ProductNoisySignal" xml:space="preserve"><value>Noisy airwaves</value></data>
+  <data name="ProductFading" xml:space="preserve"><value>Fading</value></data>
+  <data name="ProductApplyConditions" xml:space="preserve"><value>Apply conditions</value></data>
+  <data name="ProductFaultTesting" xml:space="preserve"><value>Test faults on this training station</value></data>
+  <data name="ProductCatDisconnected" xml:space="preserve"><value>CAT disconnected</value></data>
+  <data name="ProductAudioDisconnected" xml:space="preserve"><value>USB audio disconnected</value></data>
+  <data name="ProductCatDelayed" xml:space="preserve"><value>CAT replies delayed by 3 seconds</value></data>
+  <data name="ProductCatStalledDuringTx" xml:space="preserve"><value>CAT status freezes during TX</value></data>
+  <data name="ProductStuckTransmit" xml:space="preserve"><value>Radio remains in TX and ignores STOP</value></data>
+  <data name="ProductApplyDevices" xml:space="preserve"><value>Apply / restore devices</value></data>
+  <data name="ProductStartReceive" xml:space="preserve"><value>Start receiving</value></data>
+  <data name="ProductReceiveHint" xml:space="preserve"><value>In the main window, take control and start receiving. Change your callsign in operator settings.</value></data>
+  <data name="ProductTrainingStationNumber" xml:space="preserve"><value>Training station {0}</value></data>
+  <data name="ProductConditionsApplied" xml:space="preserve"><value>Applied. Restart reception after restoring devices.</value></data>
+  <data name="ProductConditionsFailed" xml:space="preserve"><value>Could not apply changes. Check the connection and control permissions.</value></data>
+  <data name="ProductUnknownArgument" xml:space="preserve"><value>Unknown CWCopilot startup argument.</value></data>
+  <data name="ProductProfileMissing" xml:space="preserve"><value>Launch profile not found.</value></data>
+  <data name="ProductProfileNotSelected" xml:space="preserve"><value>No profile selected.</value></data>
+  <data name="ProductExecutableMissing" xml:space="preserve"><value>Build the unified CWCopilot.exe.</value></data>
+  <data name="ProductProcessFailed" xml:space="preserve"><value>Could not start CWCopilot.</value></data>
+  <data name="ProductServerExited" xml:space="preserve"><value>The server exited during startup. Check the selected station&apos;s diagnostics.</value></data>
+  <data name="ProductServerTimeout" xml:space="preserve"><value>The server did not respond in time.</value></data>
+  <data name="ProductPortOccupied" xml:space="preserve"><value>Another station uses this port. Change the port in the launch profile.</value></data>
+  <data name="ProductServerProfileRequired" xml:space="preserve"><value>A saved profile is required for the server.</value></data>
+  <data name="ProductClientCannotHost" xml:space="preserve"><value>A client profile cannot start a server.</value></data>
+  <data name="ProductNetworkCodeRequired" xml:space="preserve"><value>A network server requires the launch profile&apos;s access code.</value></data>
+  <data name="ProductLaunchProfile" xml:space="preserve"><value>Launch profile</value></data>
+  <data name="ProductTrainingTitleSuffix" xml:space="preserve"><value> · TRAINING AIRWAVES</value></data>
+  <data name="ProductTrainingBadge" xml:space="preserve"><value>TRAINING AIRWAVES · no RF transmission</value></data>
+  <data name="ProductMonitorTitleSuffix" xml:space="preserve"><value> · MONITOR</value></data>
+  <data name="ProductLocalRole" xml:space="preserve"><value>Local operation</value></data>
+  <data name="ProductServerRole" xml:space="preserve"><value>Station server</value></data>
+  <data name="ProductClientRole" xml:space="preserve"><value>Remote client</value></data>
+  <data name="ProductTrainingMode" xml:space="preserve"><value>Training airwaves — no hardware</value></data>
+  <data name="ProductHostRoom" xml:space="preserve"><value>Host airwaves on this computer</value></data>
+  <data name="ProductAllowNetwork" xml:space="preserve"><value>Also allow direct LAN or VPN connections</value></data>
+  <data name="ProductMonitorMode" xml:space="preserve"><value>Open as an activity monitor</value></data>
+  <data name="ProductAutostart" xml:space="preserve"><value>Start this profile when signing in to Windows</value></data>
+  <data name="ProductProfilesTitle" xml:space="preserve"><value>CWCopilot · Startup and connections</value></data>
+  <data name="ProductProfilesHeading" xml:space="preserve"><value>Where and how to operate</value></data>
+  <data name="ProductNewProfile" xml:space="preserve"><value>New profile</value></data>
+  <data name="ProductCreateRoom" xml:space="preserve"><value>Create training airwaves</value></data>
+  <data name="ProductJoinRoom" xml:space="preserve"><value>Join training airwaves</value></data>
+  <data name="ProductTrainingStation" xml:space="preserve"><value>Training station</value></data>
+  <data name="ProductProfileName" xml:space="preserve"><value>Launch profile name</value></data>
+  <data name="ProductApplicationRole" xml:space="preserve"><value>Application role</value></data>
+  <data name="ProductServerPort" xml:space="preserve"><value>Station server port</value></data>
+  <data name="ProductServerAddress" xml:space="preserve"><value>Station address (remote client)</value></data>
+  <data name="ProductRoomAddress" xml:space="preserve"><value>Training airwaves address (connect your training station)</value></data>
+  <data name="ProductAccessCode" xml:space="preserve"><value>Access code · stored in Windows Credential Manager</value></data>
+  <data name="ProductShowAccessCode" xml:space="preserve"><value>Show connection code</value></data>
+  <data name="ProductSaveForCode" xml:space="preserve"><value>Save the profile to create an access code.</value></data>
+  <data name="ProductConnectionCodeTitle" xml:space="preserve"><value>Training airwaves / station code</value></data>
+  <data name="ProductShowMonitorCode" xml:space="preserve"><value>Show observation-only code</value></data>
+  <data name="ProductSaveServerFirst" xml:space="preserve"><value>Save the server profile first.</value></data>
+  <data name="ProductMonitorCodeTitle" xml:space="preserve"><value>Monitor code · no control or STOP</value></data>
+  <data name="ProductProfileScope" xml:space="preserve"><value>The launch profile is stored on this computer: role, connection and startup. Operator details, radio settings and logbook are stored on the station computer and available in the workspace. Training stations are separate from hardware stations.</value></data>
+  <data name="ProductCancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="ProductSaveOpen" xml:space="preserve"><value>Save and open</value></data>
+  <data name="ProductMyStation" xml:space="preserve"><value>My station</value></data>
+  <data name="ProductSaveHint" xml:space="preserve"><value>Changes apply after saving. A running server continues until explicitly restarted.</value></data>
+  <data name="ProductPortRequired" xml:space="preserve"><value>Enter the server port.</value></data>
+  <data name="ProductSeparateEnvironment" xml:space="preserve"><value>Create a new profile for another environment. Hardware and training data stay separate.</value></data>
+  <data name="ProductRoomCodeRequired" xml:space="preserve"><value>Enter the training airwaves access code.</value></data>
+  <data name="ProductCodeLength" xml:space="preserve"><value>The access code must contain at least 32 characters.</value></data>
+  <data name="ProductImportStation" xml:space="preserve"><value>Import previous station</value></data>
+  <data name="ProductImportedStation" xml:space="preserve"><value>Imported station</value></data>
+  <data name="ProductImportComplete" xml:space="preserve"><value>Station and logbook copied. Original files are unchanged. Review settings and save the launch profile.</value></data>
+  <data name="AccessPassword" xml:space="preserve"><value>Password</value></data>
+  <data name="AccessTrusted" xml:space="preserve"><value>No password — trusted network / VPN</value></data>
+  <data name="AccessTokenAdvanced" xml:space="preserve"><value>Token — advanced option</value></data>
+  <data name="AccessMethod" xml:space="preserve"><value>Connection method</value></data>
+  <data name="AccessSecret" xml:space="preserve"><value>Connection password (or token in advanced mode)</value></data>
+  <data name="AccessMonitorPassword" xml:space="preserve"><value>Separate observer password (optional)</value></data>
+  <data name="AccessNetworkInterface" xml:space="preserve"><value>Allow connections through this interface</value></data>
+  <data name="AccessNetworkMonitor" xml:space="preserve"><value>Without a password, allow observation only</value></data>
+  <data name="AccessAdvanced" xml:space="preserve"><value>Advanced</value></data>
+  <data name="AccessShowToken" xml:space="preserve"><value>Show saved token</value></data>
+  <data name="AccessShowMonitorToken" xml:space="preserve"><value>Show observer token</value></data>
+  <data name="AccessLocalAutomatic" xml:space="preserve"><value>Connections on this computer are automatic. No password entry is needed.</value></data>
+  <data name="AccessTrustedHint" xml:space="preserve"><value>No password is requested. Select the VPN or trusted network interface on the server. All passwordless connections receive the same permissions.</value></data>
+  <data name="AccessPasswordHint" xml:space="preserve"><value>The server owner sets the password; enter the same password when connecting. An empty field keeps a saved password. Use the separate observer password for observation.</value></data>
+  <data name="AccessPasswordRequired" xml:space="preserve"><value>Set the server password or select passwordless access.</value></data>
+  <data name="AccessPasswordsDiffer" xml:space="preserve"><value>Control and observer passwords must be different.</value></data>
+  <data name="QsoReplyContinue" xml:space="preserve"><value>Reply / continue QSO</value></data>
+  <data name="QsoModeSwitchPending" xml:space="preserve"><value>Switching mode: finish the current transmission; do not start the next one.</value></data>
+  <data name="QsoCustomMessageSent" xml:space="preserve"><value>Your text was sent. The QSO stage is unchanged; the expected exchange is still pending.</value></data>
+  <data name="QsoTimelineListening" xml:space="preserve"><value>QSO progress · listening</value></data>
+  <data name="QsoTimelineWith" xml:space="preserve"><value>QSO with {0}</value></data>
+  <data name="QsoTimelineReceived" xml:space="preserve"><value>✓ Received</value></data>
+  <data name="QsoTimelineSent" xml:space="preserve"><value>✓ Sent</value></data>
+  <data name="QsoTimelineTransmitting" xml:space="preserve"><value>Transmitting now</value></data>
+  <data name="QsoTimelineReview" xml:space="preserve"><value>Your turn · review the text and select Send</value></data>
+  <data name="QsoTimelineExpected" xml:space="preserve"><value>◷ Expected · anticipated step</value></data>
+  <data name="QsoTimelineExpectedExchange" xml:space="preserve"><value>Correspondent reply and RST … BK exchange</value></data>
+  <data name="QsoTimelineExpectedClosing" xml:space="preserve"><value>Correspondent confirmation · TU 73 SK</value></data>
+  <data name="QsoTimelineFinish" xml:space="preserve"><value>◷ Complete QSO</value></data>
+  <data name="QsoTimelineFinishDetail" xml:space="preserve"><value>Closing exchange → confirmed transmission → logbook entry</value></data>
+  <data name="QsoTechnicalDetails" xml:space="preserve"><value>Technical details</value></data>
+<data name="QsoTimelineInterrupted" xml:space="preserve"><value>QSO not completed</value></data>
+<data name="QsoTimelineResume" xml:space="preserve"><value>Exchange interrupted. Continue from the current stage or reset QSO.</value></data>
+<data name="QsoModeSwitchComplete" xml:space="preserve"><value>Mode changed. The QSO stage and history are preserved; the selected mode controls the next transmission.</value></data>
+  <data name="RobotTxSessionConfirmation" xml:space="preserve"><value>Automatic transmission after robot session confirmation. STOP stops the session.</value></data>
+  <data name="QsoTimelineExpectedRx" xml:space="preserve"><value>Expected RX · predicted text, [CALL]/[RST] not yet known</value></data>
+  <data name="QsoTimelineExpectedTx" xml:space="preserve"><value>Planned TX · predicted text</value></data>
+  <data name="NetworkAdvanced" xml:space="preserve"><value>Advanced network settings</value></data>
+  <data name="NetworkAny" xml:space="preserve"><value>Any available connection (including VPN)</value></data>
+  <data name="NetworkUnavailable" xml:space="preserve"><value>currently unavailable</value></data>
+  <data name="RefreshNetwork" xml:space="preserve"><value>Refresh connections</value></data>
+  <data name="RoleServerHint" xml:space="preserve"><value>The radio is here. The server stays in the tray after the window closes.</value></data>
+  <data name="RoleClientHint" xml:space="preserve"><value>For a direct connection, paste the server address. For RustDesk, enter the local tunnel address and select RustDesk below.</value></data>
+  <data name="RoleLocalHint" xml:space="preserve"><value>The radio is attached to this computer. The window and its server start and close together.</value></data>
+  <data name="NetworkTrustedHint" xml:space="preserve"><value>Without a password, anyone who can reach the server through the selected connections can connect, including Wi-Fi and Ethernet. Any connection also includes VPN connections added later.</value></data>
+  <data name="ServerOpenOperator" xml:space="preserve">
+    <value>Open operator panel</value>
+  </data>
+  <data name="ServerHide" xml:space="preserve"><value>Leave server running in tray</value></data>
+  <data name="ServerKeepsRunning" xml:space="preserve"><value>Closing this window does not stop the server. Exit using the CWCopilot tray icon.</value></data>
+  <data name="ServerConnectHelp" xml:space="preserve"><value>On the other computer choose Remote client and paste an address below. For VPN use its connection address. This list refreshes automatically. Windows may request firewall permission: inbound access is needed for other computers to connect.</value></data>
+  <data name="ServerNetworkOff" xml:space="preserve"><value>Network connections are disabled. The operator panel is available on this computer.</value></data>
+  <data name="ServerPasswordHelp" xml:space="preserve"><value>Choose the same access method and enter the configured password in the client. If connection fails, check VPN and inbound access in Windows Firewall.</value></data>
+  <data name="ServerRunning" xml:space="preserve"><value>Server is running</value></data>
+  <data name="ServerCopyAddress" xml:space="preserve"><value>Copy address for client</value></data>
+  <data name="ServerWaitingNetwork" xml:space="preserve"><value>No network connection is available yet. Connect to a network or VPN; its address will appear here automatically.</value></data>
+  <data name="ServerUnavailable" xml:space="preserve"><value>Server is not responding · checking connection…</value></data>
+  <data name="ServerOldVersionRestart" xml:space="preserve"><value>An older server version is running. Exit it once using its tray icon and start again. Saved settings are preserved.</value></data>
+<data name="ClientCannotConnectHelp"><value>Cannot reach the server. Check that it is running, address and port match the server screen, VPN is connected and the firewall allows access. Edit the address in Launch profile.</value></data>
+<data name="ClientAccessHelp"><value>Server is reachable but rejected access. In Launch profile choose the same access method as the server and check the password.</value></data>
+<data name="ServerOtherAddresses"><value>Other addresses · IPv6 and virtual networks</value></data>
+<data name="SettingsSaveFailed"><value>Could not save all settings</value></data>
+<data name="OperatorCallsignRequired"><value>Enter a callsign in the Operator section. For initial hardware setup only, you can leave the entire operator section empty.</value></data>
+<data name="SettingsOperationTimedOut"><value>The server did not respond in time. Check the connection and retry. Some settings may have been saved.</value></data>
+<data name="ClientOfflineHelp"><value>No connection to the station. Start the server and enable your VPN or RustDesk tunnel if you use one. Then click Connect. You can keep this application open.</value></data>
+<data name="ClientConnectingHelp"><value>Connecting to the station… Checking access and loading its settings.</value></data>
+<data name="ClientConnectButton"><value>Connect</value></data>
+<data name="ClientEditConnection"><value>Edit connection</value></data>
+<data name="ClientTunnelAccessHelp"><value>The server responded but denied access. Check the connection method and password in the profile. Passwordless RustDesk requires an updated station server with network access enabled and the passwordless trusted network / VPN mode selected.</value></data>
+<data name="ClientInvalidHttpHelp"><value>The server returned an invalid response. For a RustDesk tunnel, enable RustDesk compatibility in the launch profile. Also check that the tunnel port leads to CWCopilot.</value></data>
+  <data name="StationConnected" xml:space="preserve">
+    <value>Connected to station</value>
+  </data>
+  <data name="StationDisconnected" xml:space="preserve">
+    <value>Disconnected from station</value>
+  </data>
+  <data name="QsoTimelineIdleTitle" xml:space="preserve">
+    <value>QSO · receive is off</value>
+  </data>
+  <data name="QsoTimelineOfflineTitle" xml:space="preserve">
+    <value>QSO · disconnected</value>
+  </data>
+  <data name="QsoReceiveOffObserver" xml:space="preserve">
+    <value>Receive is off. Press “Start receive”; taking control is not required.</value>
+  </data>
+  <data name="ReceiveStartedWithoutControl" xml:space="preserve"><value>Station receive started without taking transmission control.</value></data>
+  <data name="StoppingUpper" xml:space="preserve"><value>STOPPING…</value></data>
+  <data name="SafeRxNotConfirmed" xml:space="preserve"><value>STOP was sent, but safe RX was not confirmed. The radio state is unknown; new TX is blocked.</value></data>
+  <data name="QsoReceiveOffOperator" xml:space="preserve">
+    <value>Reception is off. Click Start listening to receive.</value>
+  </data>
+  <data name="QsoDisconnectedDetail" xml:space="preserve">
+    <value>No connection to the station. Displayed data may be outdated.</value>
+  </data>
+  <data name="ServerConfigureHardware" xml:space="preserve">
+    <value>Configure radio and audio</value>
+  </data>
+  <data name="HardwareSelectionPending" xml:space="preserve">
+    <value>The selection below has not been saved. Click Save to apply it to the station.</value>
+  </data>
+  <data name="HardwareSelectionSaved" xml:space="preserve">
+    <value>Equipment settings are saved. Reception may still be off.</value>
+  </data>
+  <data name="SavedAudioInputUnavailable" xml:space="preserve">
+    <value>Saved audio input · currently unavailable</value>
+  </data>
+  <data name="ObserverReadOnlyDetail" xml:space="preserve">
+    <value>Observation mode: station control is unavailable.</value>
+  </data>
+  <data name="DeviceNotConfigured" xml:space="preserve">
+    <value>not configured</value>
+  </data>
+  <data name="DeviceDisconnected" xml:space="preserve">
+    <value>configured · disconnected</value>
+  </data>
+  <data name="DeviceConnecting" xml:space="preserve">
+    <value>connecting…</value>
+  </data>
+  <data name="DeviceConnected" xml:space="preserve">
+    <value>connected</value>
+  </data>
+  <data name="DeviceFaulted" xml:space="preserve">
+    <value>device error</value>
+  </data>
+  <data name="MonitorProfileCommandDenied" xml:space="preserve">
+    <value>This profile is read-only. Only health, status and watch commands are available.</value>
+  </data>
+  <data name="HardwareSelectionUnavailable" xml:space="preserve">
+    <value>Saved equipment is currently unavailable. Check device connections on the station computer.</value>
+  </data>
+  <data name="TargetFrequencyHz" xml:space="preserve">
+    <value>Target frequency, Hz</value>
+  </data>
+  <data name="ClientInitializationHelp" xml:space="preserve">
+    <value>Connected to the station, but client settings could not be loaded. After correcting local settings, click Connect.</value>
+  </data>
+  <data name="LocalProfileAlreadyOpen" xml:space="preserve">
+    <value>This local profile is already open. For shared operation, use a station server and separate clients.</value>
+  </data>
+  <data name="LiveAir" xml:space="preserve"><value>Live air</value></data>
+  <data name="AutoTone" xml:space="preserve"><value>Auto select</value></data>
+  <data name="RecentTraffic" xml:space="preserve"><value>Received and sent messages</value></data>
+  <data name="OperationDetails" xml:space="preserve"><value>Session settings and details</value></data>
+  <data name="WorkspaceRadioFault" xml:space="preserve"><value>Radio needs attention · TX blocked</value></data>
+  <data name="WorkspaceRadioFaultDetail" xml:space="preserve"><value>Radio state is unconfirmed. New transmissions are blocked. Press STOP to retry stopping and verify the return to RX.</value></data>
+  <data name="WorkspaceOffline" xml:space="preserve"><value>Station disconnected</value></data>
+  <data name="WorkspaceTransmitting" xml:space="preserve"><value>TX · transmitting</value></data>
+  <data name="WorkspaceReceiving" xml:space="preserve"><value>RX · receiving</value></data>
+  <data name="WorkspaceReceiveOff" xml:space="preserve"><value>Connected · receive off</value></data>
+  <data name="WorkspaceRadioTransmitting" xml:space="preserve"><value>Radio reports transmission. STOP remains available.</value></data>
+  <data name="WorkspaceOperatorListening" xml:space="preserve"><value>Reception active. You control the station.</value></data>
+  <data name="WorkspaceObserverListening" xml:space="preserve"><value>Reception active. You are observing; control is not required.</value></data>
+  <data name="WorkspaceStartReceive" xml:space="preserve"><value>Press Start receiving. Taking control is not required for listening.</value></data>
+  <data name="LiveReceiveOff" xml:space="preserve"><value>Start receiving to see live CW</value></data>
+  <data name="LiveWaitingForCw" xml:space="preserve"><value>Listening · waiting for CW…</value></data>
+  <data name="LiveSignalSummary" xml:space="preserve"><value>{0:0} Hz · {1:0} WPM · {2:0}% confidence</value></data>
+  <data name="LiveSelectSignal" xml:space="preserve"><value>Click a signal in the waterfall</value></data>
+  <data name="LiveObservingSignals" xml:space="preserve"><value>Live preview · observing</value></data>
+  <data name="LiveSelectingSignal" xml:space="preserve"><value>Selecting receive signal</value></data>
+  <data name="LogManagePage" xml:space="preserve"><value>Page {0} of {1}</value></data>
+  <data name="LogManageSummary" xml:space="preserve"><value>Total QSO: {0} · Found: {1} · Times are UTC</value></data>
+  <data name="LogManageSearchHint" xml:space="preserve"><value>Search callsign, date (YYYY-MM-DD), mode, frequency or comment</value></data>
+  <data name="LogManageSearch" xml:space="preserve"><value>Find</value></data>
+  <data name="LogManageRefresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="LogManageUtc" xml:space="preserve"><value>Date and time · UTC</value></data>
+  <data name="LogManageCallsign" xml:space="preserve"><value>Callsign</value></data>
+  <data name="LogManageFrequency" xml:space="preserve"><value>MHz</value></data>
+  <data name="LogManageMode" xml:space="preserve"><value>Mode</value></data>
+  <data name="LogManageSent" xml:space="preserve"><value>RST sent</value></data>
+  <data name="LogManageReceived" xml:space="preserve"><value>RST received</value></data>
+  <data name="LogManageStation" xml:space="preserve"><value>Operator</value></data>
+  <data name="LogManageComment" xml:space="preserve"><value>Comment</value></data>
+  <data name="LogManageEditTitle" xml:space="preserve"><value>Edit QSO</value></data>
+  <data name="LogManageUtcFormat" xml:space="preserve"><value>UTC · YYYY-MM-DD HH:MM:SS</value></data>
+  <data name="LogManageEditHint" xml:space="preserve"><value>The original record and all extra ADIF fields are preserved in a backup before saving.</value></data>
+  <data name="LogManageSave" xml:space="preserve"><value>Save changes</value></data>
+  <data name="LogManageCancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="LogManagePrevious" xml:space="preserve"><value>← Previous</value></data>
+  <data name="LogManageNext" xml:space="preserve"><value>Next →</value></data>
+  <data name="LogManageEdit" xml:space="preserve"><value>Edit</value></data>
+  <data name="LogManageDelete" xml:space="preserve"><value>Delete</value></data>
+  <data name="LogManageImport" xml:space="preserve"><value>Import ADIF</value></data>
+  <data name="LogManageExport" xml:space="preserve"><value>Export results</value></data>
+  <data name="LogManageBackups" xml:space="preserve"><value>Backups and recovery</value></data>
+  <data name="LogManageBackupsHint" xml:space="preserve"><value>The station keeps the latest 30 backups. A backup is created before every edit, deletion, import or restore. Export the log to keep a separate copy.</value></data>
+  <data name="LogManageRestore" xml:space="preserve"><value>Restore selected</value></data>
+  <data name="LogManageBackup" xml:space="preserve"><value>Create backup</value></data>
+  <data name="LogManageInvalidDate" xml:space="preserve"><value>Enter UTC date and time as YYYY-MM-DD HH:MM:SS.</value></data>
+  <data name="LogManageInvalidFrequency" xml:space="preserve"><value>Enter a positive frequency in MHz, for example 14.060.</value></data>
+  <data name="LogManageSaved" xml:space="preserve"><value>Changes saved. The previous version is available in backups.</value></data>
+  <data name="LogManageDeleted" xml:space="preserve"><value>QSO deleted. You can restore it from the latest backup.</value></data>
+  <data name="LogManageTooLarge" xml:space="preserve"><value>Choose an ADIF file no larger than 20 MB.</value></data>
+  <data name="LogManageImported" xml:space="preserve"><value>Imported: {0}. Existing QSO skipped: {1}. Existing records were preserved.</value></data>
+  <data name="LogManageExported" xml:space="preserve"><value>Exported {0} matching QSO, across all pages.</value></data>
+  <data name="LogManageBackupSaved" xml:space="preserve"><value>A backup of this station's log has been created.</value></data>
+  <data name="LogManageRestored" xml:space="preserve"><value>Log restored. Its state before restoration is also saved as a backup.</value></data>
+  <data name="LogManageConflict" xml:space="preserve"><value>Another client has changed or deleted this QSO. Cancel editing, refresh the log, and try again.</value></data>
+  <data name="LogManageReadOnly" xml:space="preserve"><value>Your connection allows viewing only. Use an operator connection to change the log.</value></data>
+  <data name="LogManageInvalidData" xml:space="preserve"><value>No changes saved. Check the callsign (A–Z, 0–9, /), UTC date, positive frequency and ADIF file integrity. The edited QSO must not duplicate another entry.</value></data>
+  <data name="LogManageOldServer" xml:space="preserve"><value>This station does not support log management yet. Update the station application.</value></data>
+  <data name="LogManageConnectionError" xml:space="preserve"><value>The station did not confirm the operation. Reconnect and refresh the log before repeating it.</value></data>
+  <data name="LogManageFileError" xml:space="preserve"><value>Could not read or save the file. Check access and free disk space.</value></data>
+  <data name="LogManageChangedWhileEditing" xml:space="preserve"><value>The station log has changed. Your draft is preserved; saving will check for conflicting changes.</value></data>
+  <data name="LogManageLiveDisconnected" xml:space="preserve"><value>Live updates are unavailable. Use Refresh to load the current log.</value></data>
+  <data name="LogManageDiscardPrompt" xml:space="preserve"><value>Close without saving this edit?</value></data>
+  <data name="LogManageDeletePrompt" xml:space="preserve"><value>Delete QSO with {0} at {1:yyyy-MM-dd HH:mm:ss} UTC? A backup will be created first.</value></data>
+  <data name="LogManageImportPrompt" xml:space="preserve"><value>Add QSO from this file to the active station log? Existing QSO will be skipped. A backup will be created first.</value></data>
+  <data name="LogManageRestorePrompt" xml:space="preserve"><value>Replace the current log with the backup from {0:yyyy-MM-dd HH:mm:ss} UTC? The current log will be backed up first.</value></data>
+  <data name="TrainingExercises" xml:space="preserve"><value>Receive exercises</value></data>
+  <data name="TrainingExercisesExplanation" xml:space="preserve"><value>Start reception in the main window. Each exercise creates real CW audio on the training station's current frequency. Repeating the same variant preserves conditions and keying style.</value></data>
+  <data name="TrainingTwoSignals" xml:space="preserve"><value>Two stations · 520 and 940 Hz</value></data>
+  <data name="TrainingDriftingHand" xml:space="preserve"><value>Uneven keying and tone drift</value></data>
+  <data name="TrainingImpulses" xml:space="preserve"><value>Impulse interference</value></data>
+  <data name="TrainingSeed" xml:space="preserve"><value>Variant</value></data>
+  <data name="TrainingPlay" xml:space="preserve"><value>Start exercise</value></data>
+  <data name="TrainingStop" xml:space="preserve"><value>Stop exercise</value></data>
+  <data name="TrainingStopped" xml:space="preserve"><value>Exercise stopped.</value></data>
+  <data name="TrainingInvalidParameters" xml:space="preserve"><value>Enter a speed of 8–40 WPM and an integer variant number.</value></data>
+  <data name="TrainingPlaying" xml:space="preserve"><value>Exercise started · {0:F1} s. Reference text: {1}</value></data>
+  <data name="AudioStopUnconfirmedHelp" xml:space="preserve"><value>Audio did not confirm shutdown. Check the USB audio connection and retry STOP.</value></data>
+  <data name="FollowCurrentStep" xml:space="preserve"><value>Current step</value></data>
+  <data name="LiveUncertainReception" xml:space="preserve"><value>Uncertain reception · automatic reply withheld</value></data>
+  <data name="AudioListen" xml:space="preserve"><value>Listen</value></data>
+  <data name="AudioMute" xml:space="preserve"><value>Mute</value></data>
+  <data name="AudioVolume" xml:space="preserve"><value>Volume on this client</value></data>
+  <data name="AudioRecord" xml:space="preserve"><value>Record audio</value></data>
+  <data name="AudioStopRecording" xml:space="preserve"><value>Finish recording</value></data>
+  <data name="AudioOpenRecording" xml:space="preserve"><value>Open recording</value></data>
+  <data name="AudioRecordingSaved" xml:space="preserve"><value>Recording saved. Open it to listen and decode again.</value></data>
+  <data name="AudioWaitingForReceive" xml:space="preserve"><value>Reception is off. Start station reception first.</value></data>
+  <data name="AudioSoundOff" xml:space="preserve"><value>Sound is off · playback is local to this client.</value></data>
+  <data name="AudioConnecting" xml:space="preserve"><value>Connecting audio…</value></data>
+  <data name="AudioRecordingTime" xml:space="preserve"><value>● Recording · {0}</value></data>
+  <data name="AudioLiveBuffer" xml:space="preserve"><value>Live audio · buffer {0:F0} ms</value></data>
+  <data name="AudioStreamEnded" xml:space="preserve"><value>Audio stream ended. Press Listen to reconnect.</value></data>
+  <data name="AudioStreamFailed" xml:space="preserve"><value>Audio could not be received or played. Check the connection and output device; any recording has been closed.</value></data>
+  <data name="AudioReviewTitle" xml:space="preserve"><value>CWCopilot · Recording review</value></data>
+  <data name="AudioPlayRecording" xml:space="preserve"><value>▶ Play</value></data>
+  <data name="AudioPauseRecording" xml:space="preserve"><value>Pause</value></data>
+  <data name="AudioDecodeRecording" xml:space="preserve"><value>Decode recording</value></data>
+  <data name="AudioDecodeTone" xml:space="preserve"><value>Tone, Hz</value></data>
+  <data name="AudioReviewPosition" xml:space="preserve"><value>Position · {0}</value></data>
+  <data name="AudioReviewFailed" xml:space="preserve"><value>Could not open or process the WAV. Check the file and playback device.</value></data>
+  <data name="AudioInvalidTone" xml:space="preserve"><value>Choose a tone between 300 and 1200 Hz.</value></data>
+  <data name="AudioDecodingRecording" xml:space="preserve"><value>Decoding the recording. The station continues independently.</value></data>
+  <data name="AudioDecodedCount" xml:space="preserve"><value>Decoded fragments: {0}. Double-click a row to seek to its audio.</value></data>
+  <data name="AudioReviewExplanation" xml:space="preserve"><value>Recording opened. Choose a position to listen or a tone to decode again. Results do not enter the robot or change the QSO.</value></data>
+  <data name="AudioNoFreshData" xml:space="preserve"><value>No fresh audio. Check the connection and station reception.</value></data>
+  <data name="AudioGaps" xml:space="preserve"><value>audio gaps: {0}</value></data>
+  <data name="EditorKeyboardHelp" xml:space="preserve"><value>Ctrl+Enter sends immediately. F6 focuses the editor.</value></data>
+  <data name="StopKeyboardHelp" xml:space="preserve"><value>Stop transmission and return to RX. Escape is also available while transmitting.</value></data>
+  <data name="LiveDecoderBand" xml:space="preserve"><value>CW 300–1200 Hz · select a signal</value></data>
+  <data name="TrainingReplayWave" xml:space="preserve"><value>Replay WAV into training air</value></data>
+  <data name="TrainingReplayStarted" xml:space="preserve"><value>Recording is playing in training air only · {0:F1} s.</value></data>
+  <data name="TrainingReplayFailed" xml:space="preserve"><value>Could not replay the recording. Choose a valid WAV up to 60 seconds and check the training connection.</value></data>
+  <data name="AudioServerUpdateNeeded" xml:space="preserve"><value>This server does not support audio streaming yet. Update CWCopilot on the station computer.</value></data>
+  <data name="SettingsRadioTab" xml:space="preserve"><value>Radio</value></data>
+  <data name="SettingsApplicationTab" xml:space="preserve"><value>Application</value></data>
+  <data name="SettingsOperatorScope" xml:space="preserve"><value>Your callsign and operator details are saved in the active station profile on the station computer and shared with its clients. They are separate from radio hardware. You can leave all operator fields empty when only setting up the radio.</value></data>
+  <data name="SettingsHardwareScope" xml:space="preserve"><value>These ports and audio inputs belong to the station computer, including when you connect remotely. Hardware settings and TX limits are saved there and apply to every client.</value></data>
+  <data name="SettingsCwScope" xml:space="preserve"><value>Stations on this computer normally share a CW style. A profile restored from a backup with its own style keeps it separately. QSO and retry preferences belong to the selected station.</value></data>
+  <data name="SettingsApplicationScope" xml:space="preserve"><value>Interface language and notifications apply to this computer. Launch profiles and connection addresses are available through the connection button below.</value></data>
+  <data name="SettingsMonitorScope" xml:space="preserve"><value>Activity monitor: station settings are read-only. You can change your local application preferences.</value></data>
+  <data name="ServerSessionUnavailable" xml:space="preserve"><value>Station QSO state is not updating. Transmission is unavailable until the connection recovers.</value></data>
+  <data name="ServerSessionWaiting" xml:space="preserve"><value>Listening. Select a received message to prepare a reply.</value></data>
+  <data name="ServerSessionRestartPaused" xml:space="preserve"><value>The station restarted. QSO progress was saved; automatic transmission is paused. Start the robot to continue.</value></data>
+  <data name="ServerSessionFaulted" xml:space="preserve"><value>The session stopped after an error. Check the radio state; restarting requires your action.</value></data>
+  <data name="ServerSessionPaused" xml:space="preserve"><value>QSO progress is saved. Edit and send a reply, or resume the robot.</value></data>
+  <data name="ServerSessionRunning" xml:space="preserve"><value>The robot runs on the station. Closing a remote window does not interrupt the session.</value></data>
+  <data name="ServerSessionPausedTitle" xml:space="preserve"><value>Robot paused</value></data>
+  <data name="ServerSessionUnconfirmed" xml:space="preserve"><value>Transmission unconfirmed</value></data>
+  <data name="ServerSessionOtherOperator" xml:space="preserve"><value>Another operator has control. Select Request control.</value></data>
+  <data name="ServerSessionDraftConflict" xml:space="preserve"><value>The station prepared a new reply while you were editing. Your text remains in the field; review it before sending.</value></data>
+  <data name="ServerSessionDraftUnsaved" xml:space="preserve"><value>The text remains in this window but has not been saved on the station. Check the connection.</value></data>
+  <data name="ServerSessionMessageExpired" xml:space="preserve"><value>The message is no longer in the station history. Refresh and select a current message.</value></data>
+  <data name="ServerAiProvider" xml:space="preserve"><value>Station AI provider</value></data>
+  <data name="ServerSessionStarting" xml:space="preserve"><value>Starting the robot on the station</value></data>
+  <data name="ServerSessionCannotStart" xml:space="preserve"><value>Starting requires station control, robot access and up-to-date QSO state.</value></data>
+  <data name="SettingsReviewHint" xml:space="preserve"><value>Choose a section. Apply your changes with Save.</value></data>
+  <data name="AiSettingsServerScope" xml:space="preserve"><value>AI settings and credentials are stored on the station server. The API test runs there. Changes apply at the next robot start.</value></data>
+  <data name="AiSettingsLocalScope" xml:space="preserve"><value>AI settings are stored on this computer for compatibility with the previous station version.</value></data>
+  <data name="AiServerKeyCheck" xml:space="preserve"><value>An existing key for this provider on the station will be used. Run the API test.</value></data>
+  <data name="AiServerKeySaved" xml:space="preserve"><value>The key is stored on the station; this window never receives it.</value></data>
+  <data name="AiServerNotEnabled" xml:space="preserve"><value>In the station AI settings, enable the AI robot and allow sending received text to the provider.</value></data>
+  <data name="SettingsConnectionButton" xml:space="preserve"><value>Connection…</value></data>
+  <data name="ServerSessionStationSettingsInvalid" xml:space="preserve"><value>Station settings are damaged or unavailable. Open Station to recover the profile. Transmission is blocked.</value></data>
+  <data name="ServerSessionRecoveryNotice" xml:space="preserve"><value>QSO state is unavailable. You can archive it for diagnostics and start a new session. The logbook will be preserved.</value></data>
+  <data name="ServerSessionRecovering" xml:space="preserve"><value>Session recovery</value></data>
+  <data name="ServerSessionRecoveryConfirm" xml:space="preserve"><value>The current session will be saved in the station’s private diagnostic archive. A new manual session will be created without transmitting. An unfinished QSO will need to be restarted. The logbook and radio settings will be preserved. Continue?</value></data>
+  <data name="SettingsValidatingAll" xml:space="preserve"><value>Checking all settings</value></data>
+  <data name="ServerSessionRecoverButton" xml:space="preserve"><value>Recover session</value></data>
+  <data name="SettingsSavedOperating" xml:space="preserve"><value>QSO preferences on this computer</value></data>
+  <data name="SettingsSavedHardware" xml:space="preserve"><value>radio connection</value></data>
+  <data name="WorkspaceRoleLocal" xml:space="preserve"><value>station on this computer</value></data>
+  <data name="SettingsAiScopeInvalid" xml:space="preserve"><value>Select a valid GigaChat access scope.</value></data>
+  <data name="WorkspaceStationFallback" xml:space="preserve"><value>My station</value></data>
+  <data name="SettingsSavedAi" xml:space="preserve"><value>AI settings</value></data>
+  <data name="SettingsPartiallySaved" xml:space="preserve"><value>Saved: {0}. An error occurred: {1}</value></data>
+  <data name="WorkspaceRoleRemote" xml:space="preserve"><value>remote client</value></data>
+  <data name="SettingsSavedOperator" xml:space="preserve"><value>operator</value></data>
+  <data name="SettingsSavedCwStyle" xml:space="preserve"><value>CW speed and timing on this computer</value></data>
+  <data name="SettingsSavedTxLimits" xml:space="preserve"><value>transmit bands and power limits</value></data>
+  <data name="SettingsNothingChanged" xml:space="preserve"><value>Settings are already saved; nothing changed.</value></data>
+  <data name="SettingsSavedAiCredential" xml:space="preserve"><value>AI key</value></data>
+  <data name="SettingsSavedSections" xml:space="preserve"><value>Saved: {0}.</value></data>
+  <data name="WorkspaceRoleMonitor" xml:space="preserve"><value>activity monitor</value></data>
+  <data name="SettingsAiInputInvalid" xml:space="preserve"><value>Check the AI fields and key length. The key must not contain line breaks.</value></data>
+  <data name="SavedSessionDraftTitle" xml:space="preserve"><value>Unsaved draft available</value></data>
+  <data name="SavedSessionDraftRestore" xml:space="preserve"><value>Restore to editor</value></data>
+  <data name="SavedSessionDraftDiscard" xml:space="preserve"><value>Discard draft</value></data>
+  <data name="AiSettingsMigrationFailed" xml:space="preserve"><value>Previous AI settings could not be imported. Enter and save them here; the original file and credentials have been preserved.</value></data>
+  <data name="UsbCwOutput" xml:space="preserve"><value>X6100 USB audio output for CW transmission</value></data>
+  <data name="UsbCwReceiveOnly" xml:space="preserve"><value>Receive only</value></data>
+  <data name="UsbCwUnavailable" xml:space="preserve"><value>Saved output is unavailable</value></data>
+  <data name="UsbCwHint" xml:space="preserve"><value>Select the radio USB output used in WSJT-X. The station transmits in U-DIG. The display shows the CW signal frequency. SPLIT remains off after the return to receive.</value></data>
+  <data name="UsbCwLevel" xml:space="preserve"><value>Tone level</value></data>
+  <data name="UsbCwReady" xml:space="preserve"><value>X6100 · USB audio CW transmit</value></data>
+  <data name="UsbCwSetup" xml:space="preserve"><value>X6100 · receive available. Select a USB audio output in radio settings to transmit.</value></data>
+  <data name="ServerOpenBrowser" xml:space="preserve"><value>Open browser operator panel</value></data>
+  <data name="ServerCopyBrowserAddress" xml:space="preserve"><value>Copy browser panel address</value></data>
+  <data name="ServerBrowserUnavailable" xml:space="preserve"><value>Could not open the browser. Copy the panel address and open it manually.</value></data>
+  <data name="AutomationPolicyTitle" xml:space="preserve"><value>Robot schedule and rules</value></data>
+  <data name="AutomationUseSchedule" xml:space="preserve"><value>Limit automatic transmission to scheduled times</value></data>
+  <data name="AutomationTimeZone" xml:space="preserve"><value>Schedule time zone</value></data>
+  <data name="AutomationFrom" xml:space="preserve"><value>From</value></data>
+  <data name="AutomationUntil" xml:space="preserve"><value>Until</value></data>
+  <data name="AutomationRemoveWindow" xml:space="preserve"><value>Remove interval</value></data>
+  <data name="AutomationAddWindow" xml:space="preserve"><value>Add interval</value></data>
+  <data name="AutomationWindowHint" xml:space="preserve"><value>The schedule applies for the duration of a session you start. The robot listens between intervals. An earlier end time falls on the following day. Equal times give a full day.</value></data>
+  <data name="AutomationPriority" xml:space="preserve"><value>Who to answer first · callsigns in priority order</value></data>
+  <data name="AutomationExcluded" xml:space="preserve"><value>Callsigns to skip · separate with spaces or new lines</value></data>
+  <data name="AutomationAllBands" xml:space="preserve"><value>Check all bands for repeat contacts</value></data>
+  <data name="AutomationTransmitLimit" xml:space="preserve"><value>Maximum transmissions per robot session</value></data>
+  <data name="AutomationLimitInvalid" xml:space="preserve"><value>Enter a transmission limit between 1 and {0}.</value></data>
+  <data name="AutomationTimeInvalid" xml:space="preserve"><value>Enter a time such as 09:30.</value></data>
+  <data name="AutomationReadOnly" xml:space="preserve"><value>Rules are available for viewing. Changes require an idle robot and operator control.</value></data>
+  <data name="AutomationChanged" xml:space="preserve"><value>The station settings changed. Reopen the rules to load the latest values.</value></data>
+  <data name="AutomationTakeControlSave" xml:space="preserve"><value>Take control and save</value></data>
+  <data name="AutomationDecisions" xml:space="preserve"><value>Recent robot decisions</value></data>
+  <data name="AutomationDecisionsEmpty" xml:space="preserve"><value>After startup, this list shows why the robot selected or skipped a call.</value></data>
+  <data name="AutomationWaiting" xml:space="preserve"><value>Waiting for the scheduled interval</value></data>
+  <data name="AutomationWaitingDetail" xml:space="preserve"><value>Reception is active. The robot listens until the interval opens.</value></data>
+  <data name="AutomationWindowOpens" xml:space="preserve"><value>Scheduled interval opens</value></data>
+  <data name="AutomationListenBeforeTx" xml:space="preserve"><value>Before calling, the robot checks whether the frequency is clear.</value></data>
+  <data name="TrainingReadFailed" xml:space="preserve"><value>Could not load the training station state. Check the connection and click Refresh.</value></data>
+  <data name="BrowserAdditionalHost" xml:space="preserve"><value>Additional panel hostname for VPN / reverse proxy (optional, no port)</value></data>
+  <data name="AiConversationStyleLabel" xml:space="preserve"><value>Conversation style</value></data>
+  <data name="AiStyleFormal" xml:space="preserve"><value>Standard QSO · works offline</value></data>
+  <data name="AiStyleChat" xml:space="preserve"><value>Conversation</value></data>
+  <data name="AiStyleCustom" xml:space="preserve"><value>Conversation with my instructions</value></data>
+  <data name="AiInstructionsLabel" xml:space="preserve"><value>What to talk about and how to reply</value></data>
+  <data name="AiStyleInvalid" xml:space="preserve"><value>Describe the conversation in up to 1000 characters or choose a different style.</value></data>
+  <data name="AiLimitsLabel" xml:space="preserve"><value>Request limits per session</value></data>
+  <data name="AiLimitsHint" xml:space="preserve"><value>Retries also count. When the limit is reached, the robot pauses transmission and keeps listening.</value></data>
+  <data name="AiRequestsLabel" xml:space="preserve"><value>Requests per session (1–100)</value></data>
+  <data name="AiTokensLabel" xml:space="preserve"><value>Tokens per reply (64–2048)</value></data>
+  <data name="AiRetriesLabel" xml:space="preserve"><value>Retries on failure (0–2)</value></data>
+  <data name="AiLimitsInvalid" xml:space="preserve"><value>Enter 1–100 requests, 64–2048 tokens per reply and 0–2 retries.</value></data>
+  <data name="AiEnableAtStation" xml:space="preserve"><value>Open the station AI settings and enable the robot.</value></data>
+  <data name="AiRequestCount" xml:space="preserve"><value>AI requests this session: {0} used, {1} left.</value></data>
+  <data name="AiRequestLimitReached" xml:space="preserve"><value>The session has used all AI requests. Transmission is paused and the station is listening.</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="ServerAiSettingsUnavailable" xml:space="preserve"><value>Could not load the station AI settings. Check the connection and reopen settings.</value></data>
+  <data name="JumpToAir" xml:space="preserve"><value>On air</value></data>
+  <data name="JumpToRadio" xml:space="preserve"><value>Radio</value></data>
+  <data name="JumpToDraft" xml:space="preserve"><value>CW text</value></data>
+  <data name="ServerTxNotConfirmed" xml:space="preserve"><value>The station has not confirmed completion of this transmission.</value></data>
+  <data name="ProfileBackupCreate" xml:space="preserve"><value>Back up profile…</value></data>
+  <data name="ProfileBackupOpen" xml:space="preserve"><value>Open profile backup…</value></data>
+  <data name="ProfileBackupSaveFirst" xml:space="preserve"><value>Save the profile first. A backup contains only its saved settings.</value></data>
+  <data name="ProfileBackupFilter" xml:space="preserve"><value>CWCopilot profile backup (*.cwprofile)|*.cwprofile</value></data>
+  <data name="ProfileBackupSaved" xml:space="preserve"><value>Backup saved. On another computer, use Open profile backup.</value></data>
+  <data name="ProfileBackupImportedClient" xml:space="preserve"><value>A new client profile was created. Check the address and enter the password if needed. No connection was made; existing profiles are unchanged.</value></data>
+  <data name="ProfileBackupImportedStation" xml:space="preserve"><value>A new profile was created. Select CAT and audio devices before operating. Network access and autostart are off. Nothing was started or transmitted; existing profiles are unchanged.</value></data>
+  <data name="ProfileBackupWorking" xml:space="preserve"><value>Preparing profile backup…</value></data>
+  <data name="ProfileBackupFailed" xml:space="preserve"><value>Transfer failed. Check the file, free space and folder access. The profile list may have changed in another window; reopen it. Existing profiles are unchanged.</value></data>
+  <data name="ProfileBackupHardware" xml:space="preserve"><value>Radio station</value></data>
+  <data name="ProfileBackupSummary" xml:space="preserve"><value>Profile: {0}&#10;Purpose: {1} · {2}&#10;Backup date: {3:g}&#10;Station configurations: {4}&#10;Logbook contacts: {5}</value></data>
+  <data name="ProfileBackupClientScope" xml:space="preserve"><value>Included: this client's saved connection (address, observer mode, RustDesk compatibility), language and CW style. Remote server settings and logbook are not included.</value></data>
+  <data name="ProfileBackupStationScope" xml:space="preserve"><value>Included when present: station configurations, operator details, radio and decoder settings, automation settings and schedule, ADIF logbooks, language, CW style and band preferences.</value></data>
+  <data name="ProfileBackupExclusions" xml:space="preserve"><value>Excluded: passwords, AI and notification keys, external services, CAT/audio device bindings, active session and drafts, control permissions, autostart, diagnostic files and older individual logbook backups.</value></data>
+  <data name="ProfileBackupImportSafety" xml:space="preserve"><value>A separate new profile will be created. Existing data will not be replaced. Station identities will be new and network access disabled. There will be no connection or transmission. Review the settings before opening the profile.</value></data>
+  <data name="ProfileBackupPrivate" xml:space="preserve"><value>The backup contains saved operator details and contact logs. Choose your own folder and share the file only with people you trust. Unsaved changes in this window are not included.</value></data>
+  <data name="ProfileBackupImportNew" xml:space="preserve"><value>Create new profile</value></data>
+  <data name="ProfileBackupChooseFile" xml:space="preserve"><value>Choose file…</value></data>
+  <data name="UpdateVersionsTitle" xml:space="preserve"><value>Versions and update</value></data>
+  <data name="UpdateThisComputerHelp" xml:space="preserve"><value>This updates the program on this computer. Open the same window on the station computer. Transfer the package through RustDesk; it contains only changed EXE parts.</value></data>
+  <data name="UpdateOpenPackage" xml:space="preserve"><value>Open update package…</value></data>
+  <data name="UpdateInstallRestart" xml:space="preserve"><value>Install and restart</value></data>
+  <data name="UpdateRestorePrevious" xml:space="preserve"><value>Restore previous build</value></data>
+  <data name="UpdateCloseInstancesHelp" xml:space="preserve"><value>Profiles and logbook are preserved. Finish transmitting and close other CWCopilot windows from this installation. Servers exit only after confirmed receive. A blocked update leaves the EXE unchanged.</value></data>
+  <data name="UpdateThisComputer" xml:space="preserve"><value>This computer</value></data>
+  <data name="UpdateLegacyBuildId" xml:space="preserve"><value>older server: build ID unavailable</value></data>
+  <data name="UpdateStationUnavailable" xml:space="preserve"><value>Station unavailable</value></data>
+  <data name="UpdateSignatureHelp" xml:space="preserve"><value>The signature and build IDs are verified before installation.</value></data>
+  <data name="UpdatePublishedExeRequired" xml:space="preserve"><value>Run the published single CWCopilot.exe to install updates.</value></data>
+  <data name="UpdateInstalledResult" xml:space="preserve"><value>Update installed. Profiles and logbook preserved.</value></data>
+  <data name="UpdateRolledBackResult" xml:space="preserve"><value>Previous build restored. Profiles and logbook preserved.</value></data>
+  <data name="UpdateNotInstalledResult" xml:space="preserve"><value>Update not installed. Close other windows, check TX state and retry. The current program was preserved.</value></data>
+  <data name="UpdateReadingPackage" xml:space="preserve"><value>Checking package signature and data…</value></data>
+  <data name="UpdateAlreadyInstalled" xml:space="preserve"><value>This build is already installed. No reinstall is needed.</value></data>
+  <data name="UpdateSignatureMatches" xml:space="preserve"><value>Signature verified. Package matches this build.</value></data>
+  <data name="UpdateWrongPackage" xml:space="preserve"><value>Package for a different build. Equal version numbers may have different build IDs.</value></data>
+  <data name="UpdatePreparingRestart" xml:space="preserve"><value>Checking station state and preparing restart…</value></data>
+  <data name="UpdateConfirmReceiveFirst" xml:space="preserve"><value>Finish TX and confirm station receive before updating.</value></data>
+  <data name="UpdateVerificationFailed" xml:space="preserve"><value>Package verification failed. Use a signed release for this build.</value></data>
+  <data name="UpdateStationStateUnavailable" xml:space="preserve"><value>Could not confirm station state. Check the connection and retry.</value></data>
+  <data name="UpdateInstallFailure" xml:space="preserve"><value>Update not completed. Check the package, close other program windows and ensure the folder is writable.</value></data>
+  <data name="UpdateWindowTitle" xml:space="preserve"><value>Updating CWCopilot</value></data>
+  <data name="UpdateWaitForWindow" xml:space="preserve"><value>Waiting for the operator window to close…</value></data>
+  <data name="UpdateVerifyInstalled" xml:space="preserve"><value>Verifying signature and installed build…</value></data>
+  <data name="UpdateFileInUse" xml:space="preserve"><value>The program file is still in use</value></data>
+  <data name="UpdateInstalling" xml:space="preserve"><value>Installing the verified build…</value></data>
+  <data name="UpdateRestarting" xml:space="preserve"><value>Done. Starting CWCopilot…</value></data>
+  <data name="UpdateNotCompleted" xml:space="preserve"><value>Update was not completed</value></data>
+  <data name="UpdateWaitForInstances" xml:space="preserve"><value>Finish transmitting and close other windows from this installation. A server with active TX or unconfirmed receive keeps running. The maximum wait is 90 seconds.</value></data>
+  <data name="UpdateKeepComputerOn" xml:space="preserve"><value>Profiles and logbook stay in place. Keep the computer on until this finishes.</value></data>
+  <data name="UpdateWaitTimedOut" xml:space="preserve"><value>The program remained in use for 90 seconds. The current EXE was not replaced. Close other windows, check TX and retry.</value></data>
+  <data name="UpdateDirectoryDenied" xml:space="preserve"><value>Windows denied writing to the program folder. The current build was preserved. Check folder permissions.</value></data>
+  <data name="UpdateDataInvalid" xml:space="preserve"><value>The signature, package or base build failed verification. The current program was preserved; use a matching signed package.</value></data>
+  <data name="UpdateFileReplaceFailed" xml:space="preserve"><value>The program file could not be replaced. Check free space and folder access. The current or previous verified build remains available in this installation.</value></data>
+  <data name="UpdateExecutableUnknown" xml:space="preserve"><value>The installed program could not be located.</value></data>
+  <data name="UpdateSingleExeOnly" xml:space="preserve"><value>Run the published CWCopilot.exe to install an update.</value></data>
+  <data name="UpdatePreviousUnavailable" xml:space="preserve"><value>There is no verified previous build.</value></data>
+  <data name="UpdateBaseMismatch" xml:space="preserve"><value>The package is for a different build.</value></data>
+  <data name="UpdateHelperStartFailed" xml:space="preserve"><value>The updater could not start.</value></data>
+  <data name="UpdateRequestEmpty" xml:space="preserve"><value>The update request is empty.</value></data>
+  <data name="UpdateRequestInvalid" xml:space="preserve"><value>The update request is invalid.</value></data>
+  <data name="SessionDraftCloseUnconfirmed" xml:space="preserve"><value>The station did not confirm saving the draft before the window closed.</value></data>
+  <data name="OperatorBrowserButton" xml:space="preserve"><value>Browser</value></data>
+  <data name="CwReplyAudioOff"><value>Receive audio is off. Check the station’s audio input to hear the reply.</value></data>
+  <data name="CwReceivePreparationFailed"><value>Reception could not start. No text was sent. Check the radio connection and the station’s audio input.</value></data>
+  <data name="CwTextNotSent"><value>No text was sent.</value></data>
+  <data name="AutomaticReceive"><value>Start RX and reconnect idle devices automatically</value></data>
+  <data name="DraftTools" xml:space="preserve"><value>Long text and templates (F4)</value></data>
+  <data name="DraftHelp" xml:space="preserve"><value>Split the text, select a part and load it into the editor. Send each part separately with Ctrl+Enter.</value></data>
+  <data name="DraftSplit" xml:space="preserve"><value>Split</value></data>
+  <data name="DraftLatin" xml:space="preserve"><value>Transliterate</value></data>
+  <data name="DraftUse" xml:space="preserve"><value>Load into editor</value></data>
+  <data name="DraftRepeat" xml:space="preserve"><value>Repeat (F7)</value></data>
+  <data name="DraftInvalid" xml:space="preserve"><value>Check characters and word length. Shorten long words or increase the speed.</value></data>
+  <data name="DraftReplace" xml:space="preserve"><value>Replace the current transmit draft?</value></data>
+  <data name="DraftNoRepeat" xml:space="preserve"><value>No confirmed manual transmission yet.</value></data>
+  <data name="ServerAlerts" xml:space="preserve"><value>Send fault, STOP and QSO alerts from the server with the window closed</value></data>
+  <data name="AlertLogged" xml:space="preserve"><value>QSO logged</value></data>
+  <data name="AlertStop" xml:space="preserve"><value>STOP requested</value></data>
+  <data name="AlertCat" xml:space="preserve"><value>Radio disconnected</value></data>
+  <data name="AlertAudio" xml:space="preserve"><value>Audio input disconnected</value></data>
+  <data name="AlertWarning" xml:space="preserve"><value>Station warning</value></data>
+  <data name="WindowsStartupUnavailable" xml:space="preserve"><value>Windows startup settings are unavailable. The existing startup entry will be preserved.</value></data>
+  <data name="SecretStoreUnavailable" xml:space="preserve"><value>Windows Credential Manager is unavailable. Check access before using the key.</value></data>
+  <data name="ProductFirstProfile" xml:space="preserve"><value>Your first profile is open. Complete the form on the right and select Save and open.</value></data>
+  <data name="ProductTunnelOnly" xml:space="preserve"><value>This computer and RustDesk TCP tunnel</value></data>
+  <data name="TunnelServerHint" xml:space="preserve"><value>Forward the RustDesk tunnel to 127.0.0.1, remote port {0}. Direct LAN and VPN access is off.</value></data>
+  <data name="TunnelClientHint" xml:space="preserve"><value>Use http://127.0.0.1 followed by a colon and the local RustDesk port, e.g. http://127.0.0.1:17310.</value></data>
+  <data name="TunnelTrustedHint" xml:space="preserve"><value>Anyone with access to this computer or tunnel can connect without a password.</value></data>
+  <data name="StationTuning" xml:space="preserve"><value>Training</value></data>
+  <data name="CatReadback" xml:space="preserve"><value>CAT confirmed</value></data>
+  <data name="ReceiveTargetBand" xml:space="preserve"><value>Target band</value></data>
+  <data name="OutsideBand" xml:space="preserve"><value>Outside listed bands</value></data>
+  <data name="TuningPending" xml:space="preserve"><value>Changes not applied yet. The current station frequency is shown above.</value></data>
+  <data name="FollowStation" xml:space="preserve"><value>Use station values</value></data>
+  <data name="ToneTraceHelp" xml:space="preserve"><value>Selected CW tone level over the last 4 seconds, including background noise.</value></data>
+  <data name="ReceiveBlockedTitle" xml:space="preserve"><value>RX off · control in use</value></data>
+  <data name="RequestControl" xml:space="preserve"><value>Request control</value></data>
+  <data name="HandoffWaiting" xml:space="preserve"><value>Awaiting reply</value></data>
+  <data name="HandoffWaitingForOwner" xml:space="preserve"><value>Waiting for approval in the other window ({0}).</value></data>
+  <data name="ReceiveOwned" xml:space="preserve"><value>Another window has control ({0}). Request control here or select Release in that window.</value></data>
+  <data name="ReceiveOwnedReadOnly" xml:space="preserve"><value>Another window has control ({0}). The operator sets up reception.</value></data>
+  <data name="ReceiveAutomationBusy" xml:space="preserve"><value>The robot has control. Select Take control for manual tuning.</value></data>
+  <data name="ReceiveControlChanged" xml:space="preserve"><value>Control was in use during RX startup. You can try again now.</value></data>
+  <data name="ReceiveNotConfirmed" xml:space="preserve"><value>The station did not confirm reception at the requested frequency and mode. Check the radio status.</value></data>
+  <data name="OwnerRemote" xml:space="preserve"><value>Remote client</value></data>
+  <data name="OwnerAtStation" xml:space="preserve"><value>Station panel</value></data>
+  <data name="TunnelAccessHelp" xml:space="preserve"><value>Use the same sign-in method in the client. For RustDesk, enter the local tunnel port and select Connect via RustDesk TCP tunnel.</value></data>
+  <data name="ReceiveOtherOwner" xml:space="preserve"><value>Control is in use. Request control or release it in the other window.</value></data>
+  <data name="RadioResponseTimeout" xml:space="preserve"><value>{0} timed out. Check power, CAT port and baud rate.</value></data>
+  <data name="RadioPortBusy" xml:space="preserve"><value>The CAT port for {0} is unavailable or in use by another application.</value></data>
+  <data name="RadioPortOpen" xml:space="preserve"><value>Could not open the CAT port for {0}.</value></data>
+  <data name="RadioPortFailed" xml:space="preserve"><value>CAT communication with {0} failed. Check the cable and port settings.</value></data>
+  <data name="RadioOpenFailed" xml:space="preserve"><value>Could not connect to {0}. Check power and CAT settings.</value></data>
+  <data name="AudioDeviceBusy" xml:space="preserve"><value>Another application is using the USB audio input.</value></data>
+  <data name="AudioFormatUnsupported" xml:space="preserve"><value>The USB audio input format is unsupported.</value></data>
+  <data name="AudioInputFailed" xml:space="preserve"><value>No input audio. Check the selected USB audio device.</value></data>
+  <data name="AudioReconnectFailed" xml:space="preserve"><value>Could not resume reception. Check CAT and USB audio.</value></data>
+  <data name="AudioReconnected" xml:space="preserve"><value>Automatic reception is active.</value></data>
+  <data name="EventMessageTooLong" xml:space="preserve"><value>CW length limit reached. Decoding resumes after a pause.</value></data>
+  <data name="EventSignalBreak" xml:space="preserve"><value>Audio gap detected. The incomplete CW message was discarded.</value></data>
+  <data name="EventRadioDisconnected" xml:space="preserve"><value>Radio disconnected.</value></data>
+  <data name="EventAudioStopped" xml:space="preserve"><value>Audio reception stopped.</value></data>
+  <data name="ErrorTimeout" xml:space="preserve"><value>Station timed out. Check the connection and refresh the status.</value></data>
+  <data name="ErrorConflict" xml:space="preserve"><value>The station state changed. Refresh and check who has control.</value></data>
+  <data name="ErrorReadOnly" xml:space="preserve"><value>Insufficient permissions. Check the profile role and sign-in method.</value></data>
+  <data name="ErrorService" xml:space="preserve"><value>Request rejected (HTTP {0}). Check the settings and station status.</value></data>
+  <data name="ErrorInput" xml:space="preserve"><value>Check the input values and settings.</value></data>
+  <data name="ErrorFiles" xml:space="preserve"><value>Could not read or save data. Check file permissions.</value></data>
+  <data name="ErrorDesktop" xml:space="preserve"><value>Operation failed. Check the settings and station status.</value></data>
+  <data name="OperationError" xml:space="preserve"><value>{0} failed. {1}</value></data>
+  <data name="OperationFailedReason" xml:space="preserve"><value>Error. {0}</value></data>
+  <data name="ProtocolIssue" xml:space="preserve"><value>Could not read the station response. {0}</value></data>
+  <data name="RestoreError" xml:space="preserve"><value>Could not restore the station after STOP. {0}</value></data>
+  <data name="HandoffRefused" xml:space="preserve"><value>Control request from {0} denied.</value></data>
+  <data name="AudioDbLevels" xml:space="preserve"><value>RMS {0:F1} dBFS · peak {1:F1} dBFS</value></data>
+  <data name="RobotTxArmed" xml:space="preserve"><value>QSO robot TX enabled until {0}. Messages remaining - {1}.</value></data>
+  <data name="AdifWriteError" xml:space="preserve"><value>QSO finished, but ADIF logging failed. {0}</value></data>
+  <data name="AiReviewBeforeSend" xml:space="preserve"><value>The reply passed CW checks. You can edit it before sending.</value></data>
+  <data name="DigestTitle" xml:space="preserve"><value>CWCopilot digest</value></data>
+  <data name="NotifyDecoderTitle" xml:space="preserve"><value>CWCopilot decoder</value></data>
+  <data name="NotifyCompleteTitle" xml:space="preserve"><value>CWCopilot · QSO complete</value></data>
+  <data name="NotifyTranscriptTitle" xml:space="preserve"><value>CWCopilot · QSO transcript</value></data>
+  <data name="NotifyDisconnectedTitle" xml:space="preserve"><value>CWCopilot · station disconnected</value></data>
+  <data name="NotifyConnectingBody" xml:space="preserve"><value>The client is reconnecting.</value></data>
+  <data name="NotifyStartTitle" xml:space="preserve"><value>CWCopilot · QSO started</value></data>
+  <data name="NotifyStartBody" xml:space="preserve"><value>QSO with {0} started.</value></data>
+  <data name="ReceiveErrorDetail" xml:space="preserve"><value>Reception did not start. {0}</value></data>
+  <data name="AiPreviewAudit" xml:space="preserve"><value>{0} · {1} characters received, {2} prepared · {3}. No transmission.</value></data>
+  <data name="AiStepSummary" xml:space="preserve"><value>AI step {0} · {1} · {2} · {3}</value></data>
+  <data name="RobotStepSummary" xml:space="preserve"><value>Robot step {0} · {1} characters · {2} · {3}</value></data>
+  <data name="TxAccepted" xml:space="preserve"><value>TX request accepted</value></data>
+  <data name="TxNotAccepted" xml:space="preserve"><value>TX not confirmed</value></data>
+  <data name="RestoreConfirmed" xml:space="preserve"><value>settings restored</value></data>
+  <data name="RestoreUnconfirmed" xml:space="preserve"><value>restoration unconfirmed</value></data>
+  <data name="RobotTimeout" xml:space="preserve"><value>session timed out</value></data>
+  <data name="RobotTxLimit" xml:space="preserve"><value>transmission limit reached</value></data>
+  <data name="RobotAttemptLimit" xml:space="preserve"><value>call attempts exhausted</value></data>
+  <data name="RobotFinished" xml:space="preserve"><value>session finished</value></data>
+  <data name="RobotInterrupted" xml:space="preserve"><value>session interrupted</value></data>
+  <data name="StateTrue" xml:space="preserve"><value>yes</value></data>
+  <data name="StateFalse" xml:space="preserve"><value>no</value></data>
+  <data name="RadioBaudDescription" xml:space="preserve"><value>{0} · {1} · {2} baud</value></data>
+  <data name="RobotReviewing" xml:space="preserve"><value>Checking reply</value></data>
+  <data name="AudioFileType" xml:space="preserve"><value>WAV recording (*.wav)|*.wav</value></data>
+  <data name="UpdateFileType" xml:space="preserve"><value>CWCopilot update (*.cwupdate)|*.cwupdate</value></data>
+  <data name="PolicyAllowed" xml:space="preserve"><value>allowed</value></data>
+  <data name="PolicyBlocked" xml:space="preserve"><value>blocked</value></data>
+  <data name="NotificationCheckSettings" xml:space="preserve"><value>check the destination and credentials</value></data>
+  <data name="AgentRoleViewer" xml:space="preserve"><value>observer</value></data>
+  <data name="AgentRoleOperator" xml:space="preserve"><value>operator</value></data>
+  <data name="AgentRoleRobot" xml:space="preserve"><value>operator with automation</value></data>
+  <data name="AgentRoleUnknown" xml:space="preserve"><value>unknown</value></data>
+  <data name="SendDraftHint" xml:space="preserve"><value>Select Send to transmit.</value></data>
+  <data name="DecisionScheduleNoWindow" xml:space="preserve"><value>No operating window remains in this session.</value></data>
+  <data name="DecisionScheduleWaiting" xml:space="preserve"><value>Waiting for the next operating window.</value></data>
+  <data name="DecisionScheduleWindowOpen" xml:space="preserve"><value>Operating window open. The robot checks the remaining time before each transmission.</value></data>
+  <data name="DecisionScheduleWindowClosed" xml:space="preserve"><value>Operating window closed. Any unfinished QSO has been reset.</value></data>
+  <data name="DecisionScheduleTxDeferred" xml:space="preserve"><value>Too little time left in this window to transmit. Reception continues.</value></data>
+  <data name="DecisionOutsideTimeWindow" xml:space="preserve"><value>The schedule currently prevents transmission.</value></data>
+  <data name="DecisionCorrespondentExcluded" xml:space="preserve"><value>The callsign is excluded. The robot will not reply.</value></data>
+  <data name="DecisionRepeatQsoSkipped" xml:space="preserve"><value>Skipped a repeat QSO due to logbook rules or another active session.</value></data>
+  <data name="DecisionCorrespondentSelected" xml:space="preserve"><value>The robot selected a station from the calls received.</value></data>
+  <data name="DecisionTxConfirmed" xml:space="preserve"><value>Transmission complete. Return to RX confirmed.</value></data>
+  <data name="DecisionAiTxConfirmed" xml:space="preserve"><value>AI reply sent. Return to RX confirmed.</value></data>
+  <data name="DecisionTxRejected" xml:space="preserve"><value>The station did not confirm successful transmission. Check the radio status.</value></data>
+  <data name="DecisionAiDecision" xml:space="preserve"><value>Transmission of the AI reply was not confirmed.</value></data>
+  <data name="DecisionStopRequested" xml:space="preserve"><value>The robot stopped on STOP or server shutdown.</value></data>
+  <data name="DecisionModeHandoff" xml:space="preserve"><value>The robot returned control to the operator.</value></data>
+  <data name="DecisionOperatorLock" xml:space="preserve"><value>Automatic transmission is disabled by the operator or station settings.</value></data>
+  <data name="DecisionOperatorProfileMissing" xml:space="preserve"><value>Save the operator callsign in station settings.</value></data>
+  <data name="DecisionRadioNotReady" xml:space="preserve"><value>The radio did not confirm the frequency, CW mode or readiness to transmit.</value></data>
+  <data name="DecisionReceivePipelineUnhealthy" xml:space="preserve"><value>Audio reception failed. Automatic transmission stopped.</value></data>
+  <data name="DecisionFrequencyOutsideCwSegment" xml:space="preserve"><value>Frequency outside the recommended CW segment.</value></data>
+  <data name="DecisionRfPowerLimit" xml:space="preserve"><value>Power exceeds the station limit.</value></data>
+  <data name="DecisionMessageLengthLimit" xml:space="preserve"><value>The reply is too long for one transmission.</value></data>
+  <data name="DecisionMessageDurationLimit" xml:space="preserve"><value>Estimated transmission time exceeds the limit.</value></data>
+  <data name="DecisionAttemptLimit" xml:space="preserve"><value>Automatic transmission limit reached.</value></data>
+  <data name="DecisionMessageLimitReached" xml:space="preserve"><value>AI message limit reached. Confirm transmission again to restart.</value></data>
+  <data name="DecisionSessionTimeout" xml:space="preserve"><value>The robot session timed out.</value></data>
+  <data name="DecisionEmptyReply" xml:space="preserve"><value>AI returned an empty reply. Nothing was sent.</value></data>
+  <data name="DecisionAiRequestStarted" xml:space="preserve"><value>Request counted against the session limit. Waiting for the AI reply.</value></data>
+  <data name="DecisionAiRequestRetry" xml:space="preserve"><value>Retrying the AI request. This attempt also counts toward the session limit.</value></data>
+  <data name="DecisionAiRequestLimitReached" xml:space="preserve"><value>AI request limit reached. The robot stopped and reception continues.</value></data>
+  <data name="DecisionAuthenticationFailed" xml:space="preserve"><value>AI authentication failed. Check the key on the station server.</value></data>
+  <data name="DecisionEndpointNotFound" xml:space="preserve"><value>Check the endpoint and model in AI provider settings.</value></data>
+  <data name="DecisionRateLimited" xml:space="preserve"><value>The AI provider temporarily limited the request rate.</value></data>
+  <data name="DecisionProviderTimeout" xml:space="preserve"><value>AI response timed out. Nothing was sent.</value></data>
+  <data name="DecisionNetworkFailure" xml:space="preserve"><value>The AI provider is unavailable. No reply was sent.</value></data>
+  <data name="DecisionProviderRejectedRequest" xml:space="preserve"><value>The AI provider did not return a valid reply. Nothing was sent.</value></data>
+  <data name="DecisionResponseTooLarge" xml:space="preserve"><value>The AI request or response exceeds the size limit.</value></data>
+  <data name="DecisionRedirectBlocked" xml:space="preserve"><value>Connection blocked. Check the AI provider address.</value></data>
+  <data name="DecisionNotAddressedToSession" xml:space="preserve"><value>The message was addressed to another station. No reply was sent.</value></data>
+  <data name="DecisionUnsupportedCharacter" xml:space="preserve"><value>The reply contains characters unsupported by the selected CW encoding.</value></data>
+  <data name="DecisionCallsignInBody" xml:space="preserve"><value>AI included an unexpected callsign. Reply rejected.</value></data>
+  <data name="DecisionRadioRestoreNotConfirmed" xml:space="preserve"><value>Return to RX is unconfirmed. Check the radio status.</value></data>
+  <data name="DecisionQsoCompleted" xml:space="preserve"><value>QSO completed and logged.</value></data>
+  <data name="DecisionFormalQsoCompleted" xml:space="preserve"><value>Formal exchange complete.</value></data>
+  <data name="DecisionSoftStopCompleted" xml:space="preserve"><value>The robot stopped at the operator's request.</value></data>
+  <data name="DecisionTransmissionCancelled" xml:space="preserve"><value>Transmission cancelled.</value></data>
+  <data name="DecisionStaleContact" xml:space="preserve"><value>QSO details are out of date. Check the station and reply before continuing.</value></data>
+  <data name="DecisionReservationLost" xml:space="preserve"><value>The station reservation expired. No reply was sent.</value></data>
+  <data name="DecisionEventStreamEnded" xml:space="preserve"><value>Automation was interrupted. Check the station status.</value></data>
+  <data name="DecisionAiServerNotConfigured" xml:space="preserve"><value>Configure and enable AI on the station server.</value></data>
+  <data name="DecisionAiPrivacyPermissionRequired" xml:space="preserve"><value>Allow sharing received text with the provider in AI settings.</value></data>
+  <data name="DecisionOperatorProfileChanged" xml:space="preserve"><value>The operator profile changed. Confirm a new start to continue.</value></data>
+  <data name="DecisionUnknown" xml:space="preserve"><value>No description available for this decision. Check the station status.</value></data>
+  <data name="ErrorAiChanged" xml:space="preserve"><value>AI settings have changed. Reopen them before saving.</value></data>
+  <data name="ErrorAiInvalid" xml:space="preserve"><value>Check AI settings and access to the settings file on the station server.</value></data>
+  <data name="ErrorContactStale" xml:space="preserve"><value>The reply is too old or reception was interrupted. Continue manually or reset the QSO before starting the robot.</value></data>
+  <data name="ErrorContactChanged" xml:space="preserve"><value>Frequency or callsign differs from the current QSO. Check both before starting the robot.</value></data>
+  <data name="ErrorManualCall" xml:space="preserve"><value>The selected call requires a manual reply. Reset the QSO to start a new contact.</value></data>
+  <data name="ErrorEditedReply" xml:space="preserve"><value>The reply was edited. Review and send it manually before starting the robot.</value></data>
+  <data name="ErrorRobotTxBusy" xml:space="preserve"><value>Transmission is in progress. Wait for RX before starting the robot.</value></data>
+  <data name="ErrorSessionAction" xml:space="preserve"><value>The station rejected this action. Check the mode, QSO settings and robot status.</value></data>
+  <data name="EventLogbookChanged" xml:space="preserve"><value>The station logbook was updated.</value></data>
+  <data name="EventReceptionUpdated" xml:space="preserve"><value>CW reception updated.</value></data>
+  <data name="OwnerAutomation" xml:space="preserve"><value>Station automation</value></data>
+  <data name="OwnerBrowser" xml:space="preserve"><value>Browser panel</value></data>
+  <data name="OwnerSettings" xml:space="preserve"><value>Station settings</value></data>
+  <data name="OwnerQsoRobot" xml:space="preserve"><value>QSO robot</value></data>
+  <data name="OwnerAiRobot" xml:space="preserve"><value>AI robot</value></data>
+  <data name="MeterSplitOff" xml:space="preserve"><value>SPLIT off</value></data>
+  <data name="MeterSplitUnknown" xml:space="preserve"><value>SPLIT/DUP unknown</value></data>
+  <data name="MeterOffset" xml:space="preserve"><value>{0} · TX frequency may differ</value></data>
+  <data name="MeterActive" xml:space="preserve"><value>TX active · peaks</value></data>
+  <data name="MeterLast" xml:space="preserve"><value>Last TX · peaks</value></data>
+  <data name="MeterValues" xml:space="preserve"><value>Po {0} · SWR {1}</value></data>
+  <data name="MeterNoData" xml:space="preserve"><value>Po and SWR unavailable</value></data>
+  <data name="MeterZero" xml:space="preserve"><value>Po 0% · no RF detected</value></data>
+  <data name="MeterSamples" xml:space="preserve"><value>Po / SWR samples · {0} / {1}</value></data>
+  <data name="MeterHelp" xml:space="preserve"><value>Po shows relative output on the radio meter. Peaks are sampled during CW. Gaps can produce zero samples. SWR is sampled only after nonzero Po. Check reception separately.</value></data>
+</root>

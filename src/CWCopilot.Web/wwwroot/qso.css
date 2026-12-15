@@ -1,0 +1,26 @@
+.qso-panel {
+  grid-column: 1 / -1;
+}
+
+.qso-state {
+  display: grid;
+  grid-template-columns: minmax(150px, .7fr) minmax(180px, 1fr) minmax(260px, 2fr);
+  gap: 12px;
+  align-items: center;
+}
+
+#qso-received {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#qso-explanation {
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .qso-state {
+    grid-template-columns: 1fr;
+  }
+}

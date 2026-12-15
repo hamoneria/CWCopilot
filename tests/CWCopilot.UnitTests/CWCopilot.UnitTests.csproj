@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CWCopilot.AI\CWCopilot.AI.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Agent\CWCopilot.Agent.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Agent.Client\CWCopilot.Agent.Client.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Application\CWCopilot.Application.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Cli\CWCopilot.Cli.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Runtime\CWCopilot.Runtime.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Desktop\CWCopilot.Desktop.csproj" />
+    <PackageReference Include="coverlet.collector" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <Using Include="System.Net.Http" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CWCopilot.Audio\CWCopilot.Audio.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Domain\CWCopilot.Domain.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Radio\CWCopilot.Radio.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Storage\CWCopilot.Storage.csproj" />
+    <ProjectReference Include="..\..\src\CWCopilot.Web\CWCopilot.Web.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\TestProcessCulture.cs" Link="TestProcessCulture.cs" />
+  </ItemGroup>
+</Project>

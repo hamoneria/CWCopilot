@@ -1,0 +1,81 @@
+{
+  "stationProfileId": "synthetic-station",
+  "revision": 42,
+  "mode": "SemiAutomatic",
+  "runState": "Idle",
+  "phase": "AwaitingExchangeConfirmation",
+  "stage": "ready_to_send",
+  "remoteCallsign": "XX1TEST",
+  "draftText": "XX1TEST DE XX0TEST R UR RST 599 599 BK",
+  "receivedRst": "579",
+  "sentRst": "599",
+  "qsoStartedAtUtc": "2026-01-02T03:04:05\u002B00:00",
+  "deadlineUtc": "2026-01-02T03:06:30\u002B00:00",
+  "logged": false,
+  "history": [
+    {
+      "sequence": 1,
+      "timestampUtc": "2026-01-02T03:04:05\u002B00:00",
+      "isReceived": true,
+      "text": "XX0TEST DE XX1TEST RST 579 BK",
+      "confirmed": true,
+      "frequencyHz": 14060000
+    }
+  ],
+  "expectations": [
+    {
+      "isReceived": true,
+      "text": "XX0TEST DE XX1TEST TU 73 SK"
+    },
+    {
+      "isReceived": false,
+      "text": "XX1TEST DE XX0TEST TU 73 SK"
+    }
+  ],
+  "errorCode": null,
+  "serverTimeUtc": "2026-01-02T03:06:05\u002B00:00",
+  "automation": {
+    "frequencyHz": 14060000,
+    "rfPowerLevel": 13,
+    "wordsPerMinute": 20,
+    "sessionDurationSeconds": 3600,
+    "initiateCq": false,
+    "maximumCqCalls": 3,
+    "listenBeforeTransmitSeconds": 60,
+    "replyWaitSeconds": 25,
+    "listenBetweenCqCyclesSeconds": 300,
+    "maximumTotalTransmissions": 60,
+    "continueAfterCompletedQso": true,
+    "humanizedTiming": false,
+    "timingSeed": 0,
+    "workedBeforeWindowHours": 24,
+    "exchangeTimeoutSeconds": 40,
+    "closingTimeoutSeconds": 30,
+    "maximumPhaseRetries": 2,
+    "cooldownSeconds": 15,
+    "maximumAiMessages": 3,
+    "maximumAiHistoryTurns": 6,
+    "remoteCallsign": null,
+    "schedule": null,
+    "correspondents": null
+  },
+  "stageStartedAtUtc": null,
+  "cqCallsSent": 0,
+  "cqCycleNumber": 1,
+  "stageDetail": null,
+  "transmitStartedAtUtc": null,
+  "transmitText": null,
+  "decisions": [
+    {
+      "sequence": 1,
+      "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+      "code": "synthetic_decision",
+      "explanation": "Synthetic decision.",
+      "callsign": "XX1TEST"
+    }
+  ],
+  "automaticTransmitAttempts": 0,
+  "aiRequestsUsed": 2,
+  "aiRequestsRemaining": 18,
+  "aiConversationStyle": "chat"
+}

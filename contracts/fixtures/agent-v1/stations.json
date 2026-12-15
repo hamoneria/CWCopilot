@@ -1,0 +1,14 @@
+{
+  "activeProfileId": "synthetic-station",
+  "profiles": [
+    {
+      "id": "synthetic-station",
+      "name": "Synthetic station",
+      "radioModelId": "simulator",
+      "radioModelName": "SIMULATOR",
+      "isActive": true,
+      "callsign": "XX0TEST",
+      "hardwareConfigured": true
+    }
+  ]
+}

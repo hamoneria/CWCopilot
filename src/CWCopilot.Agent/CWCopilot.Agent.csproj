@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>..\..\assets\branding\CWCopilot.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CWCopilot.UnitTests" />
+    <EmbeddedResource Include="OperatorWeb\*" LogicalName="CWCopilot.OperatorWeb.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\..\assets\branding\CWCopilot.ico" LogicalName="CWCopilot.Branding.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CWCopilot.Audio\CWCopilot.Audio.csproj" />
+    <ProjectReference Include="..\CWCopilot.Contracts\CWCopilot.Contracts.csproj" />
+    <ProjectReference Include="..\CWCopilot.Radio\CWCopilot.Radio.csproj" />
+    <ProjectReference Include="..\CWCopilot.Runtime\CWCopilot.Runtime.csproj" />
+    <ProjectReference Include="..\CWCopilot.Storage\CWCopilot.Storage.csproj" />
+  </ItemGroup>
+</Project>

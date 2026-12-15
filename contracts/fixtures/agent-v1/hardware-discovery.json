@@ -1,0 +1,18 @@
+{
+  "serialPorts": [
+    "COM999"
+  ],
+  "audioInputs": [
+    {
+      "id": "synthetic-input",
+      "displayName": "Synthetic audio input",
+      "isDefault": true
+    }
+  ],
+  "savedPortName": "COM999",
+  "savedBaudRate": 19200,
+  "savedAudioInputId": "synthetic-input",
+  "cwAudioOutputs": null,
+  "savedCwAudioOutputId": null,
+  "savedCwAudioOutputLevelPercent": 10
+}

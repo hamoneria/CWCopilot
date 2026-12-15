@@ -1,0 +1,7 @@
+{
+  "requestId": "synthetic-request",
+  "requesterClientName": "Android synthetic client",
+  "requestedAtUtc": "2026-01-02T03:04:05\u002B00:00",
+  "expiresAtUtc": "2026-01-02T03:09:05\u002B00:00",
+  "state": "Approved"
+}

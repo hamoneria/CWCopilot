@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CWCopilot Web</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="qso.css">
+  <link rel="stylesheet" href="robot.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <h1>CWCopilot</h1>
+      <p id="role" data-i18n="connecting">Connecting…</p>
+    </div>
+    <div class="header-station" aria-live="polite">
+      <span data-i18n="connected_station">Connected station</span>
+      <strong id="header-station-name">—</strong>
+      <span id="header-station-detail">—</span>
+    </div>
+    <nav>
+      <label for="language" data-i18n="language">Language</label>
+      <select id="language" aria-label="Language"><option value="en">English</option><option value="ru">Russian</option><option value="de">Deutsch</option></select>
+      <button class="secondary" id="approve" data-i18n="handoff_approve" hidden>Transfer</button>
+      <button class="secondary" id="deny" data-i18n="handoff_deny" hidden>Deny</button>
+      <button class="secondary" id="take" data-i18n="control_take">Take control</button>
+      <button class="secondary" id="release" data-i18n="control_release">Release</button>
+      <button class="danger" id="stop">STOP</button>
+    </nav>
+  </header>
+  <main>
+    <section class="operation-strip" aria-labelledby="operation-heading">
+      <h2 id="operation-heading" data-i18n="station_operation">Station operation</h2>
+      <div class="operation-step current">
+        <span data-i18n="now">Now</span>
+        <strong id="operation-now">—</strong>
+        <small id="operation-now-detail">—</small>
+      </div>
+      <div class="operation-step next">
+        <span data-i18n="next">Next</span>
+        <strong id="operation-next">—</strong>
+        <small id="operation-next-detail">—</small>
+      </div>
+      <div class="operation-step deadline">
+        <span data-i18n="deadline">Deadline</span>
+        <strong id="operation-deadline">—</strong>
+        <small id="operation-deadline-detail" data-i18n="no_deadline">No scheduled deadline</small>
+      </div>
+    </section>
+    <section class="station-panel"><h2 data-i18n="station">Station</h2><strong id="station-name">—</strong><span id="station-callsign">—</span><span id="station-agent">—</span><p data-i18n="client_scope">Web and Desktop clients connected to this Agent are control panels of the same station.</p></section>
+    <section><h2>Agent</h2><strong id="agent">—</strong><span id="lease">—</span></section>
+    <section><h2 data-i18n="radio">Radio</h2><strong id="radio">—</strong><span id="frequency">—</span></section>
+    <section><h2 data-i18n="audio">Audio</h2><strong id="audio">—</strong><span id="activity">—</span></section>
+    <section><h2>Robot</h2><strong id="robot">—</strong><span id="updated">—</span></section>
+    <section class="rx-panel"><h2 data-i18n="rx_control">RX control</h2><div class="actual-state"><span data-i18n="agent_actual">Agent actual</span><strong id="rx-actual">—</strong></div><p id="rx-draft-state" data-i18n="rx_draft_matches">The editor matches the Agent.</p><label><span data-i18n="frequency_hz">Frequency, Hz</span><input id="rx-frequency" value="144550000" inputmode="numeric"></label><label><span data-i18n="mode">Mode</span><select id="rx-mode"><option>Fm</option><option>Cw</option><option>Usb</option><option>Lsb</option></select></label><label>SQL<input id="rx-squelch" value="0" inputmode="numeric"></label><div class="actions"><button class="secondary" id="rx-start" data-i18n="apply_rx">Apply and start RX</button><button class="secondary" id="rx-stop" data-i18n="rx_stop">Stop RX</button></div></section>
+    <section class="qso-panel"><h2 data-i18n="semi_qso">Semi-automatic QSO</h2><div class="qso-state"><strong id="qso-phase" data-i18n="disabled">Disabled</strong><span id="qso-remote">Correspondent: —</span><span id="qso-received">Last RX: —</span></div><p id="qso-explanation" data-i18n="qso_help">The assistant analyzes locally decoded CW and never starts TX by itself.</p><div class="actions"><button class="secondary" id="qso-enable" data-i18n="assistant_enable">Enable assistant</button><button class="secondary" id="qso-cq" data-i18n="cq_prepare" disabled>Prepare CQ</button><button class="secondary" id="qso-reset" data-i18n="qso_reset" disabled>Reset QSO</button></div></section>
+    <section class="robot-panel"><h2>QSO robot</h2><div class="robot-settings"><label><span data-i18n="strategy">Strategy</span><select id="robot-strategy"><option value="wait" data-i18n="strategy_wait">Wait for incoming CQ only</option><option value="cq" data-i18n="strategy_cq">Wait and transmit CQ periodically</option></select></label><label><span data-i18n="session_s">Session, s</span><input id="robot-session" value="3600" inputmode="numeric"></label><label><span data-i18n="cq_per_series">CQ per series</span><input id="robot-calls" value="3" inputmode="numeric"></label><label><span data-i18n="quiet_s">Quiet interval, s</span><input id="robot-quiet" value="60" inputmode="numeric"></label><label><span data-i18n="reply_s">Reply window, s</span><input id="robot-reply" value="25" inputmode="numeric"></label><label><span data-i18n="rx_cycle_s">RX cycle, s</span><input id="robot-cycle" value="300" inputmode="numeric"></label></div><div class="robot-state"><strong id="robot-activity" data-i18n="inactive">INACTIVE</strong><span id="robot-stage" data-i18n="check_parameters">Check parameters</span><span id="robot-countdown">—</span><span id="robot-counters">TX 0 · CQ 0/3 · cycle 1</span></div><p id="robot-next" data-i18n="robot_help">The robot is disabled. Frequency, WPM, and RF use the regular RX/TX fields.</p><div class="actions"><button class="secondary" id="robot-preview">ARM preview</button><button id="robot-start" data-i18n="robot_start">Start robot</button><button id="robot-stop" data-i18n="robot_stop" disabled>STOP robot</button></div></section>
+    <section class="tx-panel"><h2 data-i18n="cw_transmission">CW transmission</h2><label for="tx-text"><span data-i18n="prepared_draft">Prepared message (draft)</span></label><textarea id="tx-text" maxlength="120" rows="2" spellcheck="false">CQ DE </textarea><div class="tx-settings"><label>WPM<input id="tx-wpm" value="20" inputmode="numeric"></label><label><span data-i18n="rf_power">RF power, 0–255; Agent enforces the limit</span><input id="tx-power" value="13" inputmode="numeric"></label><button class="secondary" id="tx-preview" data-i18n="preview">Preview</button><button id="tx-send" data-i18n="send">Send</button></div><div class="actual-state"><span data-i18n="actual_air">Actual on-air transmission</span><strong id="tx-actual">—</strong></div><div id="tx-live"><div class="tx-sequence"><span id="tx-done"></span><b id="tx-current"></b><span id="tx-pending" data-i18n="no_tx">No transmission</span></div><div class="tx-sequence morse"><span id="morse-done"></span><b id="morse-current"></b><span id="morse-pending">—</span></div><div class="tx-progress"><i id="tx-progress-bar"></i><span id="tx-progress-text">RX · 0.0 / 0.0 s</span></div></div></section>
+    <section class="timeline"><h2 data-i18n="timeline">Channel and events</h2><div id="events" aria-live="polite"><p data-i18n="waiting_events">Waiting for events…</p></div></section>
+  </main>
+  <p id="message" role="status" data-i18n="local_client_notice">The web client runs locally and never receives the Agent token.</p>
+  <script src="locales.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

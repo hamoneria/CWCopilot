@@ -1,0 +1,17 @@
+[
+  {
+    "Path": "android/gradle/wrapper/gradle-wrapper.jar",
+    "Sha256": "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3",
+    "Purpose": "Gradle wrapper"
+  },
+  {
+    "Path": "assets/branding/CWCopilot.ico",
+    "Sha256": "cd3444dc88bf47a6f02f647db59b818b598158792f681b68752f39131c50fe58",
+    "Purpose": "CWCopilot branding"
+  },
+  {
+    "Path": "assets/branding/CWCopilot.png",
+    "Sha256": "e6103fafffe4497d4d7f0ac5208f6b024bef6f785e3f16c09fc3d8545b504055",
+    "Purpose": "CWCopilot branding"
+  }
+]

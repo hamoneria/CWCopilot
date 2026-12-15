@@ -1,0 +1,13 @@
+{
+  "totalCount": 1,
+  "entries": [
+    {
+      "startedAtUtc": "2026-01-02T03:04:05\u002B00:00",
+      "callsign": "XX1TEST",
+      "frequencyMegahertz": 7.03,
+      "mode": "CW",
+      "rstSent": "599",
+      "rstReceived": "579"
+    }
+  ]
+}

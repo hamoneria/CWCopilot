@@ -1,0 +1,9 @@
+{
+  "capabilityEnabled": true,
+  "isArmed": true,
+  "expiresAtUtc": "2026-01-02T03:09:05\u002B00:00",
+  "frequencyHz": 7030000,
+  "rfPowerLevel": 13,
+  "wordsPerMinute": 18,
+  "remainingMessages": 2
+}

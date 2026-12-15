@@ -1,0 +1,16 @@
+{
+  "sequence": 24,
+  "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+  "type": "FutureEvent",
+  "message": "Synthetic future event.",
+  "statusRevision": 99,
+  "decodedCw": null,
+  "audioVisualization": null,
+  "code": "future.event",
+  "loggedQso": null,
+  "cwReception": null,
+  "uncertainCw": null,
+  "futurePayload": {
+    "enabled": true
+  }
+}

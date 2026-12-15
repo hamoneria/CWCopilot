@@ -1,0 +1,25 @@
+{
+  "protocolVersion": "1.0",
+  "revision": 10,
+  "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+  "runMode": "Manual",
+  "activity": "Idle",
+  "radio": {
+    "model": "SIMULATOR",
+    "connectionState": "Disconnected",
+    "frequencyHz": null,
+    "mode": null,
+    "isTransmitting": false,
+    "transmitInterlockEnabled": true,
+    "lastError": null
+  },
+  "audio": {
+    "connectionState": "Disconnected",
+    "inputDisplayName": null,
+    "isMonitoring": false,
+    "lastError": null,
+    "signalRmsDbfs": null,
+    "signalPeakDbfs": null
+  },
+  "operatorLease": null
+}

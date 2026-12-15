@@ -1,0 +1,20 @@
+{
+  "sequence": 21,
+  "timestampUtc": "2026-01-02T03:06:05\u002B00:00",
+  "type": "CwDecoded",
+  "message": "Synthetic CW decoded.",
+  "statusRevision": 11,
+  "decodedCw": {
+    "text": "CQ CQ DE XX1TEST",
+    "toneFrequencyHz": 700,
+    "wordsPerMinute": 18,
+    "envelopeContrastDb": 14.5,
+    "radioFrequencyHz": 7030000,
+    "confidence": 1
+  },
+  "audioVisualization": null,
+  "code": "cw.decoded",
+  "loggedQso": null,
+  "cwReception": null,
+  "uncertainCw": null
+}

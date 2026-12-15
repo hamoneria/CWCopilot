@@ -1,0 +1,111 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        culture: [ru-RU, en-US]
+    env:
+      CWCOPILOT_TEST_CULTURE: ${{ matrix.culture }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Check repository privacy
+        shell: pwsh
+        run: ./scripts/Test-PublicRepository.ps1
+
+      - name: Self-test the privacy scanner
+        shell: pwsh
+        run: ./scripts/Test-PublicSourceScanner.ps1
+
+      - name: Verify language catalogs
+        shell: pwsh
+        run: ./scripts/Test-VerificationContour.ps1
+
+      - name: Verify reproducible source export
+        shell: pwsh
+        run: ./scripts/Test-PublicSourceRoundTrip.ps1
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Check operator panel audio, protocol and sending
+        run: node --test tests/operator-web/audio.test.mjs tests/operator-web/protocol.test.mjs tests/operator-web/send.test.mjs
+
+      - name: Restore
+        run: dotnet restore
+
+      - name: Verify formatting
+        run: dotnet format --verify-no-changes --no-restore
+
+      - name: Build
+        run: dotnet build --no-restore --configuration Release
+
+      - name: Test
+        run: dotnet test CWCopilot.sln --no-build --configuration Release --filter "FullyQualifiedName!~AnyInterfaceServerTests" --collect:"XPlat Code Coverage"
+
+      - name: Build synthetic decoder benchmark
+        run: dotnet build tests/CWCopilot.DecoderBench -c Release
+
+      - name: Run synthetic decoder benchmark
+        run: dotnet run --project tests/CWCopilot.DecoderBench -c Release --no-build
+
+  android-build-and-test:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK 36
+        run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
+
+      - name: Validate Gradle wrapper
+        uses: gradle/actions/wrapper-validation@v4
+
+      - name: Android lint and unit tests
+        working-directory: android
+        run: ./gradlew.bat lint test --no-daemon --max-workers=1 --stacktrace
+
+      - name: Publish unified training product
+        shell: pwsh
+        run: |
+          dotnet publish src/CWCopilot/CWCopilot.csproj -c Release -r win-x64 --self-contained true `
+            -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
+            -p:EnableCompressionInSingleFile=true -p:DebugType=None -p:DebugSymbols=false `
+            --nologo -o "$env:RUNNER_TEMP/cwcopilot-product"
+          if ($LASTEXITCODE -ne 0) { throw 'Не удалось собрать единый продукт.' }
+
+      - name: Android to actual training station acceptance
+        shell: pwsh
+        run: ./scripts/Test-AndroidTrainingAcceptance.ps1 -Executable "$env:RUNNER_TEMP/cwcopilot-product/CWCopilot.exe"

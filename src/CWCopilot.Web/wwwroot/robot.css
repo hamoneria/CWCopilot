@@ -1,0 +1,34 @@
+.robot-panel {
+  grid-column: 1 / -1;
+  border-color: #493238;
+}
+
+.robot-settings,
+.robot-state {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+}
+
+.robot-settings label:first-child {
+  min-width: 260px;
+}
+
+.robot-state {
+  padding: 10px;
+  border-radius: 7px;
+  background: #0d151c;
+}
+
+.robot-panel.active {
+  border-color: #bd3742;
+  box-shadow: 0 0 0 1px #67272d inset;
+}
+
+.robot-panel.active #robot-activity {
+  color: #ff5964;
+}
+
+#robot-next {
+  margin: 0;
+}
