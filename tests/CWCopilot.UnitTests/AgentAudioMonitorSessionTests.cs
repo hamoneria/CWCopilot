@@ -73,20 +73,20 @@ public sealed class AgentAudioMonitorSessionTests
                 leases,
                 events,
                 NullLogger<AgentAudioMonitorSession>.Instance);
-            // Полный suite одновременно нагружает CPU декодерами и WPF-тестами.
-            // Запас относится только к синтетическому тесту и не меняет runtime timeout.
-            using CancellationTokenSource timeout = new(TimeSpan.FromSeconds(30));
-            await using IAsyncEnumerator<AgentEvent> subscription = events
-                .Subscribe(timeout.Token)
-                .GetAsyncEnumerator(timeout.Token);
-            Task<bool> firstEvent = subscription.MoveNextAsync().AsTask();
-            await Task.Yield();
-
-            AgentStatusResponse started = await session.StartAsync(timeout.Token);
-            AgentEvent decoded = await ReadUntilReceptionAsync(
-                subscription,
-                firstEvent,
-                timeout.Token);
+            // При параллельном сборе покрытия на CI прежнего лимита в 30 с не всегда хватает.
+            using CancellationTokenSource timeout = new(TimeSpan.FromMinutes(2));
+            Task<AgentEvent> reception = ReadUntilReceptionAsync(events, timeout.Token);
+            AgentStatusResponse started;
+            try
+            {
+                started = await session.StartAsync(timeout.Token);
+            }
+            catch
+            {
+                await timeout.CancelAsync();
+                throw;
+            }
+            AgentEvent decoded = await reception;
 
             Assert.Equal(AgentActivity.Receiving, started.Activity);
             Assert.True(started.Audio.IsMonitoring);
@@ -121,20 +121,32 @@ public sealed class AgentAudioMonitorSessionTests
         }
     }
 
+    [Fact]
+    public async Task CancellingPendingReceptionCompletesTheSubscription()
+    {
+        using CancellationTokenSource cancellation = new();
+        Task<AgentEvent> reception = ReadUntilReceptionAsync(
+            new AgentEventHub(TimeProvider.System),
+            cancellation.Token);
+        Assert.False(reception.IsCompleted);
+
+        await cancellation.CancelAsync();
+
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(
+            () => reception.WaitAsync(TimeSpan.FromSeconds(5)));
+    }
+
     private static async Task<AgentEvent> ReadUntilReceptionAsync(
-        IAsyncEnumerator<AgentEvent> subscription,
-        Task<bool> pendingMove,
+        AgentEventHub events,
         CancellationToken cancellationToken)
     {
-        bool hasEvent = await pendingMove.WaitAsync(cancellationToken);
-        while (hasEvent)
+        // Отмена должна завершить чтение до DisposeAsync у перечислителя.
+        await foreach (AgentEvent current in events.Subscribe(cancellationToken))
         {
-            if (subscription.Current.DecodedCw is not null || subscription.Current.UncertainCw is not null)
+            if (current.DecodedCw is not null || current.UncertainCw is not null)
             {
-                return subscription.Current;
+                return current;
             }
-
-            hasEvent = await subscription.MoveNextAsync().AsTask().WaitAsync(cancellationToken);
         }
 
         throw new InvalidOperationException("Synthetic decoded event was not published.");

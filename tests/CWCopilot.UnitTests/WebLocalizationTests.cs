@@ -7,7 +7,7 @@ public sealed partial class WebLocalizationTests
     [Fact]
     public void WebCatalogsHaveIdenticalSemanticKeys()
     {
-        string catalog = File.ReadAllText(Path.Combine(WebRoot(), "locales.js"));
+        string catalog = ReadCatalog();
         string[] english = CatalogKeys(catalog, "en", "de");
         string[] german = CatalogKeys(catalog, "de", "ru");
         string[] russian = CatalogKeys(catalog, "ru", null);
@@ -23,7 +23,7 @@ public sealed partial class WebLocalizationTests
     public void WebMarkupAndScriptReferenceKnownLocalizationKeys()
     {
         string webRoot = WebRoot();
-        string catalog = File.ReadAllText(Path.Combine(webRoot, "locales.js"));
+        string catalog = ReadCatalog();
         HashSet<string> keys = CatalogKeys(catalog, "en", "de")
             .ToHashSet(StringComparer.Ordinal);
         string index = File.ReadAllText(Path.Combine(webRoot, "index.html"));
@@ -130,7 +130,7 @@ public sealed partial class WebLocalizationTests
     [Fact]
     public void LongestSupportedTranslationsCanWrapInsteadOfHidingControls()
     {
-        string catalog = File.ReadAllText(Path.Combine(WebRoot(), "locales.js"));
+        string catalog = ReadCatalog();
         string css = File.ReadAllText(Path.Combine(WebRoot(), "app.css"));
         string[] languages = ["en", "de", "ru"];
         int longestTranslation = languages
@@ -198,7 +198,7 @@ public sealed partial class WebLocalizationTests
     public void PressedButtonStatesRemainVisibleForEverySupportedLanguage(
         string language)
     {
-        string catalog = File.ReadAllText(Path.Combine(WebRoot(), "locales.js"));
+        string catalog = ReadCatalog();
         string css = File.ReadAllText(Path.Combine(WebRoot(), "app.css"));
         string? nextLanguage = language switch
         {
@@ -228,6 +228,9 @@ public sealed partial class WebLocalizationTests
         Assert.True(ContrastRatio("#ffffff", "#182732") >= 4.5);
         Assert.True(ContrastRatio("#ffffff", "#741522") >= 4.5);
     }
+
+    private static string ReadCatalog() =>
+        File.ReadAllText(Path.Combine(WebRoot(), "locales.js")).ReplaceLineEndings("\n");
 
     private static string[] CatalogKeys(string catalog, string language, string? nextLanguage)
     {

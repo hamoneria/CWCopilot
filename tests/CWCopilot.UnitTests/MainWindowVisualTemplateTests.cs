@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Threading;
 using System.Windows;
 using System.Windows.Controls;
@@ -21,6 +22,13 @@ public sealed class MainWindowVisualTemplateTests
         "EmergencyStopButton"
     ];
 
+    // У каждого окна свой STA-поток. Язык соседних тестов и системные настройки не меняем.
+    private static void SetWindowThreadLanguage(string language)
+    {
+        UiText.UseCurrentCultureForTests();
+        CultureInfo.CurrentCulture = CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(language);
+    }
+
     [Fact]
     public void CopyableOperatorLogTemplatesMaterializeOnStaThread()
     {
@@ -30,6 +38,7 @@ public sealed class MainWindowVisualTemplateTests
             MainWindow? window = null;
             try
             {
+                SetWindowThreadLanguage("ru-RU");
                 window = new MainWindow();
                 ListBox timeline = Assert.IsType<ListBox>(window.FindName("TimelineList"));
                 ListBox traffic = Assert.IsType<ListBox>(window.FindName("TrafficList"));
@@ -143,7 +152,7 @@ public sealed class MainWindowVisualTemplateTests
             try
             {
                 DesktopInstanceContext.Configure([]);
-                UiText.ApplyLanguage(language);
+                SetWindowThreadLanguage(language);
                 window = new MainWindow
                 {
                     Width = width,
@@ -167,7 +176,6 @@ public sealed class MainWindowVisualTemplateTests
             {
                 window?.Dispose();
                 DesktopInstanceContext.Configure([]);
-                UiText.ApplyLanguage("system");
             }
         });
         thread.SetApartmentState(ApartmentState.STA);
