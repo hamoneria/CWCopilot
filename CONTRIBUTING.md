@@ -1,6 +1,8 @@
 # Contributing
 
-Keep changes focused. Use only synthetic identifiers such as `XX0TEST`, fictional locations and temporary paths. Keep hardware, paid providers, notification recipients and personal profiles out of automated tests. See [security policy](SECURITY.md) for private disclosure. The private channel is pending verification. Keep sensitive details out of public issues and pull requests.
+Keep changes focused. Use only synthetic identifiers such as `XX0TEST`, fictional locations and temporary paths. Keep hardware, paid providers, notification recipients and personal profiles out of automated tests.
+
+For ordinary bugs, [open an issue](https://github.com/hamoneria/CWCopilot/issues/new) with the version, platform, steps to reproduce in training mode, expected result and actual result. Remove personal and station data. Follow the [security policy](SECURITY.md) to report vulnerabilities privately.
 
 ## Windows and browser checks
 

@@ -6,8 +6,8 @@ During the preview period, fixes target the latest release candidate on the 1.0 
 
 ## Private disclosure
 
-A private reporting channel has not yet been verified. GitHub Private Vulnerability Reporting is the preferred channel once the repository owner confirms availability, enables it and verifies a private report end to end. This policy must be updated with the confirmed route before public access is enabled.
+Use [GitHub's private vulnerability report form](https://github.com/hamoneria/CWCopilot/security/advisories/new). Sign in to GitHub and select **Report a vulnerability** in the repository's security section if the link does not open the form.
 
-Until then, keep the details private. Do not file a public issue or pull request containing vulnerability details, unsafe transmission steps, credentials, personal information or station data. If a credential was exposed, revoke it at its provider. If you have an established private channel to the maintainer, ask for a secure reporting route without disclosing sensitive details.
+Keep vulnerability details out of public issues and pull requests. If the private form is unavailable, you may open an issue asking for a private contact method without describing the vulnerability. Revoke any exposed credentials at their provider.
 
-Once the route is verified, include the affected version, platform, impact and minimal steps using an isolated training station and synthetic identifiers. Omit keys, raw logs, recordings, operator details, network addresses and device identifiers. Do not attempt on-air reproduction.
+Include the affected version, platform, impact and minimal steps using an isolated training station and synthetic identifiers. Omit keys, raw logs, recordings, operator details, network addresses and device identifiers. Do not attempt on-air reproduction.

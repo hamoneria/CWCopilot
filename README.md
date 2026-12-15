@@ -2,6 +2,8 @@
 
 [Русская версия](README.ru.md) · [RC6 notes](docs/RC6.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
+[Download RC6 for Windows and Android](https://github.com/hamoneria/CWCopilot/releases/tag/v1.0.0-rc.6) · [Report a bug](https://github.com/hamoneria/CWCopilot/issues/new)
+
 CWCopilot is a Windows 10/11 x64 application for amateur Morse radio. It decodes CW from USB audio, displays the waterfall, tone, timing and speed, guides a contact and records completed QSOs in ADIF. The Windows station owns CAT and audio. The desktop, browser and [Android client](android/README.md) share its session.
 
 ## Try a contact without radio hardware
