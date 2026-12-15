@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-[Скачать RC6 для Windows и Android](https://github.com/hamoneria/CWCopilot/releases/tag/v1.0.0-rc.6) · [Сообщить об ошибке](https://github.com/hamoneria/CWCopilot/issues/new)
+[Скачать RC7 для Windows и Android](https://github.com/hamoneria/CWCopilot/releases/tag/v1.0.0-rc.7) · [Сообщить об ошибке](https://github.com/hamoneria/CWCopilot/issues/new)
 
 CWCopilot - программа для любительской телеграфной связи под Windows 10 и 11. Она принимает CW через USB-аудио, декодирует сигнал, готовит ответы и управляет трансивером по CAT. На водопаде можно выбрать сигнал и следить за тоном, скоростью, огибающей, точками и тире. Во время QSO видны позывной корреспондента, принятые и переданные реплики, следующий шаг и результат записи в журнал.
 
@@ -61,10 +61,10 @@ dotnet run --project src/CWCopilot
 Для Windows 10 и 11 x64 используйте PowerShell 7, Git и .NET SDK 10.0.301 с политикой из [global.json](global.json). Для веб-тестов нужен Node.js 24. Для Android 6.0 и новее укажите `JAVA_HOME` для JDK 21 и `ANDROID_HOME` для Android SDK 36 с Build Tools 36.0.0. Нужен доступ к зависимостям или заполненный локальный кэш. Для отладочной сборки профиль оператора и ключ выпуска не требуются.
 
 ```powershell
-./scripts/Publish-LocalPortable.ps1 -ReleaseVersion 1.0.0-rc.6 -BuildInstaller -InstallerVersion 0.99.6 -SkipDelivery
+./scripts/Publish-LocalPortable.ps1 -ReleaseVersion 1.0.0-rc.7 -BuildInstaller -InstallerVersion 0.99.7 -SkipDelivery
 ./android/gradlew.bat -p android :app:assembleDebug
 ```
 
 APK появится в `android/app/build/outputs/apk/debug`. В каталоге поставки выполните `Get-FileHash -Algorithm SHA256 .\CWCopilot.exe` и сравните всю строку хеша с записью для этого файла в доверенной копии `SHA256SUMS.txt`. Аналогично проверьте используемые архивы, MSI и APK. Контрольная сумма проверяет целостность. У Windows-пакетов нет подписи Authenticode. Проверка подписи обновлений приложения выполняется отдельно.
 
-RC6 предназначена для испытаний. Учебная связь не подтверждает качество декодирования в эфире, работу конкретного комплекта оборудования или длительную стабильность. Внешние [AI-сервисы](docs/AI_ROBOT.md) и [уведомления](docs/NOTIFICATIONS.md) могут передавать содержимое сообщений провайдерам и требовать оплаты. Для учебного запуска они не нужны. [Изменения RC6](docs/RC6.md) · [Проверки](CONTRIBUTING.md) · [Безопасность](SECURITY.md)
+RC7 предназначена для испытаний. Учебная связь не подтверждает качество декодирования в эфире, работу конкретного комплекта оборудования или длительную стабильность. Внешние [AI-сервисы](docs/AI_ROBOT.md) и [уведомления](docs/NOTIFICATIONS.md) могут передавать содержимое сообщений провайдерам и требовать оплаты. Для учебного запуска они не нужны. [Изменения RC7](docs/RC7.md) · [Проверки](CONTRIBUTING.md) · [Безопасность](SECURITY.md)

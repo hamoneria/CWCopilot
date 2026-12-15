@@ -1,8 +1,8 @@
 # CWCopilot
 
-[Русская версия](README.ru.md) · [RC6 notes](docs/RC6.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+[Русская версия](README.ru.md) · [RC7 notes](docs/RC7.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-[Download RC6 for Windows and Android](https://github.com/hamoneria/CWCopilot/releases/tag/v1.0.0-rc.6) · [Report a bug](https://github.com/hamoneria/CWCopilot/issues/new)
+[Download RC7 for Windows and Android](https://github.com/hamoneria/CWCopilot/releases/tag/v1.0.0-rc.7) · [Report a bug](https://github.com/hamoneria/CWCopilot/issues/new)
 
 CWCopilot is a Windows 10/11 x64 application for amateur Morse radio. It decodes CW from USB audio, displays the waterfall, tone, timing and speed, guides a contact and records completed QSOs in ADIF. The Windows station owns CAT and audio. The desktop, browser and [Android client](android/README.md) share its session.
 
@@ -29,7 +29,7 @@ Use Git, PowerShell 7 and .NET SDK 10.0.301 with the roll-forward policy in [glo
 ```powershell
 dotnet restore CWCopilot.sln
 dotnet build CWCopilot.sln -c Release --no-restore
-./scripts/Publish-LocalPortable.ps1 -ReleaseVersion 1.0.0-rc.6 -BuildInstaller -InstallerVersion 0.99.6 -SkipDelivery
+./scripts/Publish-LocalPortable.ps1 -ReleaseVersion 1.0.0-rc.7 -BuildInstaller -InstallerVersion 0.99.7 -SkipDelivery
 ./android/gradlew.bat -p android :app:assembleDebug
 ```
 
@@ -39,6 +39,6 @@ Look in `artifacts/product-unified/win-x64` and `android/app/build/outputs/apk/d
 
 Run `Get-FileHash -Algorithm SHA256 .\CWCopilot.exe` in the download folder. Compare the entire hash with the matching filename in a trusted copy of `SHA256SUMS.txt`. Repeat for the installer, ZIP or APK you intend to use. Windows packages lack Authenticode signatures. Checksums check integrity only. The application's [update signature checks](docs/UPDATES.md) are separate.
 
-RC6 is a preview. Simulated tests do not establish on-air decoder accuracy, hardware compatibility or long-term reliability. Verify each target setup separately. External [AI](docs/AI_ROBOT.md) and [notification](docs/NOTIFICATIONS.md) services are optional. Providers can receive message content and charge for usage. Leave them disabled for training.
+RC7 is a preview. Simulated tests do not establish on-air decoder accuracy, hardware compatibility or long-term reliability. Verify each target setup separately. External [AI](docs/AI_ROBOT.md) and [notification](docs/NOTIFICATIONS.md) services are optional. Providers can receive message content and charge for usage. Leave them disabled for training.
 
 [Privacy](docs/PRIVACY.md) · [MIT license](LICENSE)
