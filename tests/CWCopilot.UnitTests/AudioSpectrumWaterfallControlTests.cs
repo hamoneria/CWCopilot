@@ -1,3 +1,5 @@
+using System.Diagnostics;
+using System.Runtime.ExceptionServices;
 using System.Windows;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
@@ -29,7 +31,7 @@ public sealed class AudioSpectrumWaterfallControlTests
                     Title = "Synthetic rendering check"
                 };
                 window.Show();
-                Pump(TimeSpan.FromMilliseconds(30));
+                WaitForLoadState(control, loaded: true);
                 AgentAudioVisualizationFrame frame = new(-50, -40, 0, 3000, [-60, -40, -60]);
                 control.Frame = frame;
                 Assert.True(control.IsAnimationSubscribed);
@@ -38,7 +40,7 @@ public sealed class AudioSpectrumWaterfallControlTests
                 control.Frame = frame with { RmsDbfs = -49 };
                 Assert.True(control.IsAnimationSubscribed);
                 window.Content = null;
-                Pump(TimeSpan.FromMilliseconds(30));
+                WaitForLoadState(control, loaded: false);
                 Assert.False(control.IsAnimationSubscribed);
             }
             catch (Exception exception) { failure = exception; }
@@ -47,7 +49,15 @@ public sealed class AudioSpectrumWaterfallControlTests
         thread.SetApartmentState(ApartmentState.STA);
         thread.Start();
         Assert.True(thread.Join(TimeSpan.FromSeconds(10)));
-        if (failure is not null) throw failure;
+        if (failure is not null) ExceptionDispatchInfo.Throw(failure);
+    }
+
+    private static void WaitForLoadState(FrameworkElement control, bool loaded)
+    {
+        Stopwatch timer = Stopwatch.StartNew();
+        while (control.IsLoaded != loaded && timer.Elapsed < TimeSpan.FromSeconds(2))
+            Pump(TimeSpan.FromMilliseconds(10));
+        Assert.Equal(loaded, control.IsLoaded);
     }
 
     private static void Pump(TimeSpan duration)
@@ -89,6 +99,6 @@ public sealed class AudioSpectrumWaterfallControlTests
         thread.SetApartmentState(ApartmentState.STA);
         thread.Start();
         Assert.True(thread.Join(TimeSpan.FromSeconds(10)));
-        if (failure is not null) throw failure;
+        if (failure is not null) ExceptionDispatchInfo.Throw(failure);
     }
 }

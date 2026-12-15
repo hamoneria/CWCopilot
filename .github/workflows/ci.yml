@@ -59,7 +59,11 @@ jobs:
         run: dotnet build --no-restore --configuration Release
 
       - name: Test
-        run: dotnet test CWCopilot.sln --no-build --configuration Release --filter "FullyQualifiedName!~AnyInterfaceServerTests" --collect:"XPlat Code Coverage"
+        # Разделяем по времени тесты WPF, аудиодекодирования и учебных станций.
+        run: >-
+          dotnet test CWCopilot.sln --no-build --configuration Release -m:1
+          --filter "FullyQualifiedName!~AnyInterfaceServerTests" --collect:"XPlat Code Coverage"
+          -- xUnit.MaxParallelThreads=2
 
       - name: Build synthetic decoder benchmark
         run: dotnet build tests/CWCopilot.DecoderBench -c Release

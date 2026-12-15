@@ -22,7 +22,7 @@ $previous = $env:CWCOPILOT_TEST_CULTURE
 try {
     foreach ($language in 'ru-RU', 'en-US') {
         $env:CWCOPILOT_TEST_CULTURE = $language
-        dotnet test CWCopilot.sln -c Release --no-build --filter "FullyQualifiedName!~AnyInterfaceServerTests"
+        dotnet test CWCopilot.sln -c Release --no-build -m:1 --filter "FullyQualifiedName!~AnyInterfaceServerTests" -- xUnit.MaxParallelThreads=2
     }
 } finally { $env:CWCOPILOT_TEST_CULTURE = $previous }
 node --test tests/operator-web/audio.test.mjs tests/operator-web/protocol.test.mjs tests/operator-web/send.test.mjs
